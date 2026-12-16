@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labels and limits · Covalent</title>
+<meta name="description" content="Labels and limits · Covalent: Labels and Limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* tokens. --u = one "1440 pixel" (the site scales every size with window width); --m = one "375 pixel" on phones */
+:root{--u:clamp(.25px,calc(100vw / 1440),1.34px);--m:clamp(1px,calc(100vw / 375),1.5px);
+ --black:#070707;--panel:#0a0d12;--card:#151a22;--card-line:#1d2630;--hair:#1d2630;
+ --sub:#bfc6ce;--label:#8d98a6;--stat:#bfc6ce;--foot:#8d98a6;--cap:#8d98a6;
+ --blue:#1a74bf;--rule:#1a74bf;--g1:#acd0f4;--g2:#5da1e6;--hi1:#0e2a4a;
+ --light1:#e9edf1;--light2:#d5dae0;--dark-ink:#070707;--dark-sub:#2d2925;--footer:#1d2630;--slate:#1d2630;
+ --fig-bg:#0a0d12;--fig-cell:#121a24;--fig-a:#5da1e6;--fig-b:#acd0f4;--fig-deep:#0e2a4a;--fig-hot:#e8a23a;--fig-ink:#bfc6ce;--fig-line:#2a3340}
+.t-dark{color-scheme:dark;--bg:#070707;--ink:#ffffff;--nav:#070707;--head:initial;--sub:#bfc6ce;--label:#8d98a6;--cap:#8d98a6;--fig-bg:#0a0d12;--fig-cell:#121a24;--fig-deep:#0e2a4a;--fig-ink:#bfc6ce;--fig-line:#2a3340;--font:"Noto Sans SC","Source Sans 3","Segoe UI",sans-serif}
+.t-light{color-scheme:light;--bg:#f5f6f7;--ink:#2d2925;--head:#2d2925;--nav:#1d2630;--font:"Roboto Flex","Roboto","Segoe UI",Arial,sans-serif;
+ --sub:#2d2925;--label:#6f7984;--cap:#6f7984;--fig-bg:#e9edf1;--fig-cell:#e9edf1;--fig-deep:#d6e7f9;--fig-ink:#3a4654;--fig-line:#bfc6ce}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--font);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,h4,p,dl,dd,dt,figure,ul,ol{margin:0}
+canvas{display:block;width:100%;aspect-ratio:16/9}
+.skip{position:absolute;left:-9999px}
+.pill{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:999px;background:var(--blue);color:#ffffff;border:1px solid var(--blue);cursor:pointer;font-family:inherit}
+.pill.ghost{background:transparent;border-color:#ffffff}
+.pill:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+.accent{font-weight:700;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:calc(1160*var(--u));margin:0 auto}          /* content width 1160 of 1440 */
+.scroll{overflow-x:auto}
+.ph{display:flex;align-items:center;justify-content:center;aspect-ratio:var(--r,16/9);width:100%;font-size:13px;letter-spacing:.04em;color:#6f7984;text-align:center;padding:8px;
+ background:repeating-linear-gradient(135deg,rgba(141,152,166,.16) 0 12px,rgba(141,152,166,.08) 12px 24px)}
+.t-light .ph{color:#6f7984}
+img.fill{display:block;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* top bar: 65 px, fixed, mark left, up to 7 links centred, one pill right. Black on Revo 3, slate #1d2630 elsewhere */
+.nav{position:fixed;inset:0 0 auto 0;z-index:10;height:max(56px,calc(65*var(--u)));background:var(--nav);color:#ffffff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(16px,calc(144*var(--u)))}
+.nav .mark{font-weight:700;font-size:max(17px,calc(19*var(--u)));text-decoration:none;letter-spacing:.01em}
+.nav .links{display:flex;gap:max(18px,calc(36*var(--u)));overflow-x:auto;scrollbar-width:none}
+.nav .links a{flex:none;text-decoration:none;font-size:max(14px,calc(15*var(--u)));line-height:44px}
+.nav .links a:hover{color:var(--g1)}
+.nav .pill{flex:none;font-size:max(13.5px,calc(13.5*var(--u)));min-height:max(36px,calc(35*var(--u)));padding:0 max(18px,calc(22.5*var(--u)))}
+.nav .burger{display:none}
+main{padding-top:max(56px,calc(65*var(--u)))}
+@media(max-width:760px){   /* phone, measured: 52 px bar, mark left, menu icon right, links in a drop-down */
+ .nav{height:calc(50*var(--m));padding:0 calc(24*var(--m))}.nav .links,.nav>.pill{display:none}
+ .nav .burger{display:block;position:relative}
+ .nav .burger summary{list-style:none;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:4px;cursor:pointer}
+ .nav .burger summary::-webkit-details-marker{display:none}
+ .nav .burger summary i{display:block;width:24px;height:3px;background:#e9edf1}
+ .nav .menu{position:absolute;right:calc(-24*var(--m));top:calc(47*var(--m));width:100vw;background:var(--nav);padding:6px calc(24*var(--m)) 16px;border-top:1px solid rgba(255,255,255,.12)}
+ .nav .menu a{display:block;text-decoration:none;font-size:16px;line-height:46px;border-bottom:1px solid rgba(255,255,255,.1)}
+ main{padding-top:calc(50*var(--m))}
+}
+
+/* footer: slate #1d2630, four columns inside 1008 px, then a darker #1d2630 copyright bar */
+footer{background:var(--footer);padding:max(32px,calc(52.5*var(--u))) 0 0;color:#d5dae0;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.2fr .8fr 1fr 1fr;gap:max(20px,calc(30*var(--u)));padding:0 max(16px,calc(216*var(--u))) max(28px,calc(48*var(--u)))}
+footer h3{font-size:14px;font-weight:500;color:#ffffff;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:10px}
+footer a{display:block;text-decoration:none;line-height:32px}
+footer a:hover{color:var(--g1)}
+footer p{line-height:1.55;color:#bfc6ce}
+footer li{line-height:1.5;margin-bottom:6px;color:#bfc6ce}
+footer ul{list-style:none;padding:0;margin:0}
+footer .contacts{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}footer .contacts p{font-size:13px;line-height:2}
+footer .copy{text-align:center;color:#6f7984;font-size:14px;padding:18px 16px;background:#1d2630}
+@media(max-width:760px){   /* phone, measured: one column, 25 px side padding, 18 px bold column titles */
+ footer{padding-top:calc(26*var(--m))}
+ footer .cols{grid-template-columns:minmax(0,1fr);gap:calc(22*var(--m));padding:0 calc(24*var(--m)) calc(30*var(--m))}
+ footer h3{font-size:18px;font-weight:700;border-bottom:0;padding-bottom:4px}
+ footer a{line-height:38px;border-bottom:1px solid rgba(255,255,255,.1)}
+}
+
+/* prose (legal pages): one 762 px column (1050 px box, 90 px / 144 px padding); h1 36 px / 600; "last updated" 15 px #6f7984;
+   h2 24 px / 600 with 30 px above; text 13.5 px / 21.6 #2d2925, 11 px apart; lists indented 22.5 px */
+.prose{max-width:1050px;margin:0 auto;padding:max(40px,calc(90*var(--u))) max(18px,calc(144*var(--u)));text-align:left;color:#2d2925}
+.prose h1{font-size:max(26px,calc(36*var(--u)));font-weight:600;line-height:1.6;margin-bottom:15px}
+.prose .upd{font-size:15px;color:#6f7984;margin-bottom:30px}
+.prose h2{font-size:max(19px,calc(24*var(--u)));font-weight:600;line-height:1.6;margin:30px 0 15px}
+.prose p{font-size:max(13.5px,calc(13.5*var(--u)));line-height:1.6;margin-bottom:11px}
+.prose ul{padding-left:22.5px;margin:15px 0}.prose li{font-size:max(13.5px,calc(13.5*var(--u)));line-height:1.6;margin-bottom:7.5px}
+
+</style>
+</head>
+<body class="t-light">
+<header class="nav"><a class="mark" href="index.html">Covalent</a><nav class="links" aria-label="Sections"><a href="index.html">Home</a><a href="grids.html">Grids</a><a href="battery.html">Battery</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="company.html">Company</a><a href="investors.html">Investors</a></nav><a class="pill" href="data-room.html">Data Room</a><details class="burger"><summary aria-label="Menu"><i></i><i></i><i></i></summary><div class="menu"><a href="index.html">Home</a><a href="grids.html">Grids</a><a href="battery.html">Battery</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="company.html">Company</a><a href="investors.html">Investors</a><a href="data-room.html">Data Room</a></div></details></header><a class="skip" href="#main">Skip to content</a><main id="main"><article class="prose"><h1>Labels and Limits</h1><p class="upd">Last updated: December 15, 2026</p><section><h2>Every number names its baseline</h2><p>A multiple means nothing without the thing it is measured against. Each one on this site says what it is compared with, for example HiGHS solving each hour from scratch, HiGHS reusing the last hour&#x27;s answer, or the best batched CPU version.</p></section><section><h2>Three labels</h2><ul><li>Real test: it ran on the chip or the CPU, and the result was measured.</li><li>Illustration: a figure that shows the rule. It is not a recording of a chip run.</li><li>Analogy: a mapping from one problem to another that has not been tested yet.</li></ul></section><section><h2>Device and power</h2><p>Each timing says which device it ran on. Seconds were measured on the charger and joules on battery, as energy above idle, unless a line says otherwise.</p></section><section><h2>Single sessions</h2><p>Most figures come from one session on one laptop. They need repeat sessions and a second machine before they are treated as settled.</p></section><section><h2>Updated numbers</h2><p>When a stronger baseline replaces an older one, the number is marked as updated and both comparisons stay visible, each with its baseline.</p></section><section><h2>Kept separate</h2><p>Power grids, battery scheduling, outage screening and markets are separate applications. A result in one is never used as evidence for another.</p></section><section><h2>Left out on purpose</h2><p>Patent detail is not on this site. The method is described only as far as the published notes already do.</p></section></article></main><footer><div class="cols"><div><h3>Applications</h3><a href="grids.html">Power grids</a><a href="battery.html">Battery scheduling</a><a href="screening.html">Outage screening</a><a href="markets.html">Markets</a></div><div><h3>Company</h3><a href="method.html">Ripple and Certify</a><a href="technology.html">Technology</a><a href="company.html">Company and team</a><a href="investors.html">Investors</a><a href="about.html">About</a><a href="data-room.html">Data room</a></div><div><h3>About</h3><p>NPU-first software for problems shaped like grids. Every test ran on one laptop NPU, Dec 4 to Dec 15, 2026.</p></div><div><h3>Reading the numbers</h3><a href="results.html">Results</a><a href="labels.html">Labels and limits</a><a href="deck.pdf">Pitch deck (PDF)</a></div><div class="contacts"><p>Contact: masghar@alumni.colgate.edu · New York City</p><p>Real test: ran on the chip or CPU. Illustration: shows the rule, not a recorded run. Analogy: a mapping, not yet tested.</p></div></div><div class="copy">Covalent · New York City · December 2026 · Method detail is held back until the patent is filed. Contact masghar@alumni.colgate.edu</div></footer>
+
+</body>
+</html>

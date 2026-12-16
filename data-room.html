@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Room · Covalent</title>
+<meta name="description" content="Data Room · Covalent: Everything behind the numbers, in seven folders.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* tokens. --u = one "1440 pixel" (the site scales every size with window width); --m = one "375 pixel" on phones */
+:root{--u:clamp(.25px,calc(100vw / 1440),1.34px);--m:clamp(1px,calc(100vw / 375),1.5px);
+ --black:#070707;--panel:#0a0d12;--card:#151a22;--card-line:#1d2630;--hair:#1d2630;
+ --sub:#bfc6ce;--label:#8d98a6;--stat:#bfc6ce;--foot:#8d98a6;--cap:#8d98a6;
+ --blue:#1a74bf;--rule:#1a74bf;--g1:#acd0f4;--g2:#5da1e6;--hi1:#0e2a4a;
+ --light1:#e9edf1;--light2:#d5dae0;--dark-ink:#070707;--dark-sub:#2d2925;--footer:#1d2630;--slate:#1d2630;
+ --fig-bg:#0a0d12;--fig-cell:#121a24;--fig-a:#5da1e6;--fig-b:#acd0f4;--fig-deep:#0e2a4a;--fig-hot:#e8a23a;--fig-ink:#bfc6ce;--fig-line:#2a3340}
+.t-dark{color-scheme:dark;--bg:#070707;--ink:#ffffff;--nav:#070707;--head:initial;--sub:#bfc6ce;--label:#8d98a6;--cap:#8d98a6;--fig-bg:#0a0d12;--fig-cell:#121a24;--fig-deep:#0e2a4a;--fig-ink:#bfc6ce;--fig-line:#2a3340;--font:"Noto Sans SC","Source Sans 3","Segoe UI",sans-serif}
+.t-light{color-scheme:light;--bg:#f5f6f7;--ink:#2d2925;--head:#2d2925;--nav:#1d2630;--font:"Roboto Flex","Roboto","Segoe UI",Arial,sans-serif;
+ --sub:#2d2925;--label:#6f7984;--cap:#6f7984;--fig-bg:#e9edf1;--fig-cell:#e9edf1;--fig-deep:#d6e7f9;--fig-ink:#3a4654;--fig-line:#bfc6ce}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--font);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,h4,p,dl,dd,dt,figure,ul,ol{margin:0}
+canvas{display:block;width:100%;aspect-ratio:16/9}
+.skip{position:absolute;left:-9999px}
+.pill{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:999px;background:var(--blue);color:#ffffff;border:1px solid var(--blue);cursor:pointer;font-family:inherit}
+.pill.ghost{background:transparent;border-color:#ffffff}
+.pill:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+.accent{font-weight:700;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:calc(1160*var(--u));margin:0 auto}          /* content width 1160 of 1440 */
+.scroll{overflow-x:auto}
+.ph{display:flex;align-items:center;justify-content:center;aspect-ratio:var(--r,16/9);width:100%;font-size:13px;letter-spacing:.04em;color:#6f7984;text-align:center;padding:8px;
+ background:repeating-linear-gradient(135deg,rgba(141,152,166,.16) 0 12px,rgba(141,152,166,.08) 12px 24px)}
+.t-light .ph{color:#6f7984}
+img.fill{display:block;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.btn{width:max(150px,calc(198*var(--u)));height:max(48px,calc(68*var(--u)));font-size:max(17px,calc(22.5*var(--u)))}   /* 198 x 68, 22.5 px */
+.btn.sm{width:max(140px,calc(195*var(--u)));height:max(44px,calc(61*var(--u)));font-size:max(16px,calc(19.5*var(--u)))} /* 195 x 61, 19.5 px (light pages) */
+@media(max-width:760px){.btn,.btn.sm{width:calc(130*var(--m));height:calc(38.5*var(--m));font-size:calc(13*var(--m))}}  /* phone: 135 x 40 at 390 */
+
+/* top bar: 65 px, fixed, mark left, up to 7 links centred, one pill right. Black on Revo 3, slate #1d2630 elsewhere */
+.nav{position:fixed;inset:0 0 auto 0;z-index:10;height:max(56px,calc(65*var(--u)));background:var(--nav);color:#ffffff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(16px,calc(144*var(--u)))}
+.nav .mark{font-weight:700;font-size:max(17px,calc(19*var(--u)));text-decoration:none;letter-spacing:.01em}
+.nav .links{display:flex;gap:max(18px,calc(36*var(--u)));overflow-x:auto;scrollbar-width:none}
+.nav .links a{flex:none;text-decoration:none;font-size:max(14px,calc(15*var(--u)));line-height:44px}
+.nav .links a:hover{color:var(--g1)}
+.nav .pill{flex:none;font-size:max(13.5px,calc(13.5*var(--u)));min-height:max(36px,calc(35*var(--u)));padding:0 max(18px,calc(22.5*var(--u)))}
+.nav .burger{display:none}
+main{padding-top:max(56px,calc(65*var(--u)))}
+@media(max-width:760px){   /* phone, measured: 52 px bar, mark left, menu icon right, links in a drop-down */
+ .nav{height:calc(50*var(--m));padding:0 calc(24*var(--m))}.nav .links,.nav>.pill{display:none}
+ .nav .burger{display:block;position:relative}
+ .nav .burger summary{list-style:none;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:4px;cursor:pointer}
+ .nav .burger summary::-webkit-details-marker{display:none}
+ .nav .burger summary i{display:block;width:24px;height:3px;background:#e9edf1}
+ .nav .menu{position:absolute;right:calc(-24*var(--m));top:calc(47*var(--m));width:100vw;background:var(--nav);padding:6px calc(24*var(--m)) 16px;border-top:1px solid rgba(255,255,255,.12)}
+ .nav .menu a{display:block;text-decoration:none;font-size:16px;line-height:46px;border-bottom:1px solid rgba(255,255,255,.1)}
+ main{padding-top:calc(50*var(--m))}
+}
+
+/* footer: slate #1d2630, four columns inside 1008 px, then a darker #1d2630 copyright bar */
+footer{background:var(--footer);padding:max(32px,calc(52.5*var(--u))) 0 0;color:#d5dae0;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.2fr .8fr 1fr 1fr;gap:max(20px,calc(30*var(--u)));padding:0 max(16px,calc(216*var(--u))) max(28px,calc(48*var(--u)))}
+footer h3{font-size:14px;font-weight:500;color:#ffffff;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:10px}
+footer a{display:block;text-decoration:none;line-height:32px}
+footer a:hover{color:var(--g1)}
+footer p{line-height:1.55;color:#bfc6ce}
+footer li{line-height:1.5;margin-bottom:6px;color:#bfc6ce}
+footer ul{list-style:none;padding:0;margin:0}
+footer .contacts{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}footer .contacts p{font-size:13px;line-height:2}
+footer .copy{text-align:center;color:#6f7984;font-size:14px;padding:18px 16px;background:#1d2630}
+@media(max-width:760px){   /* phone, measured: one column, 25 px side padding, 18 px bold column titles */
+ footer{padding-top:calc(26*var(--m))}
+ footer .cols{grid-template-columns:minmax(0,1fr);gap:calc(22*var(--m));padding:0 calc(24*var(--m)) calc(30*var(--m))}
+ footer h3{font-size:18px;font-weight:700;border-bottom:0;padding-bottom:4px}
+ footer a{line-height:38px;border-bottom:1px solid rgba(255,255,255,.1)}
+}
+
+/* picture banner with white text centred near the bottom. Height 600 (TE, AB), 530 (BL, CO), 495 (NW), 346 (CA), 810 (OX, EA, HM).
+   Title 36 px / 700, line 24 px / 400, 36 px apart, 54 px above the bottom edge. NW and CA use a larger title (48 / 52 px) and NW an eyebrow. */
+.banner{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:max(10px,calc(20*var(--u)));text-align:center;color:#ffffff;background:#1d2630;overflow:hidden;
+ height:max(260px,calc(var(--h,600)*var(--u)));padding:0 max(16px,calc(288*var(--u))) max(24px,calc(54*var(--u)))}
+.banner .bm{position:absolute;inset:0}.banner .bm>*{height:100%;aspect-ratio:auto}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(18,26,36,.15),rgba(29,38,48,.82));pointer-events:none}   /* NW overlay; BL uses rgba(7,7,7,.5) to clear */
+.banner>*:not(.bm){position:relative;z-index:1}
+.banner h1{font-weight:700;font-size:max(26px,calc(36*var(--u)));line-height:1.15}
+.banner.large h1{font-size:max(30px,calc(48*var(--u)))}
+.banner p{font-size:max(15px,calc(24*var(--u)));line-height:1.6}
+.banner.large p{font-size:max(15px,calc(19.5*var(--u)))}
+.banner .eyebrow{font-size:13px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:rgba(255,255,255,.76)}
+.banner .note{position:absolute!important;right:14px;bottom:10px;font-size:13px;color:rgba(255,255,255,.72)}   /* ours: says what the picture is */
+.banner .tabs{display:flex;gap:max(16px,calc(52.5*var(--u)));list-style:none;padding:0;margin-top:max(10px,calc(30*var(--u)))}
+.banner .tabs li{font-size:max(14px,calc(18*var(--u)));font-weight:600;min-width:max(110px,calc(236*var(--u)))}
+.banner .tabs li::after{content:"";display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.5);margin-top:13.5px}
+.banner .tabs li:first-child::after{background:#ffffff}
+@media(max-width:760px){.banner{height:auto;min-height:calc(var(--h,600)*.45*var(--m));padding:calc(60*var(--m)) calc(20*var(--m)) calc(28*var(--m))}.banner h1,.banner.large h1{font-size:calc(22*var(--m))}.banner p,.banner.large p{font-size:15px}}
+
+/* section heading on light pages: 36 px / 600 #2d2925, optional blue eyebrow (12 px / 600, 1.8 px tracking), optional line, optional count badge */
+.band{padding:max(36px,calc(67.5*var(--u))) max(16px,calc(216*var(--u)));background:var(--band,transparent)}
+.band.white{--band:#ffffff}.band.tint{--band:#f5f6f7}.band.mint{--band:#e7f2f2}.band.lilac{--band:#e2e1ef}.band.night{--band:#121a24;color:#ffffff}
+.band>*+*:not(.shead){margin-top:max(18px,calc(30*var(--u)))}
+.shead{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:max(20px,calc(42*var(--u)))}
+.shead.c{justify-content:center;text-align:center}
+.shead h2{font-weight:600;font-size:max(26px,calc(36*var(--u)));line-height:1.15;color:var(--head,inherit)}
+.band.night .shead h2{color:#ffffff}
+.shead .eyebrow{font-size:13px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:var(--blue);margin-bottom:10.5px}
+.shead .sub{font-size:16px;color:#4a5563;margin-top:8px}
+.badge{flex:none;background:#e9edf1;color:#4a5563;font-size:13px;font-weight:500;padding:5px 12px;border-radius:24px}
+@media(max-width:760px){.band{padding:calc(36*var(--m)) calc(20*var(--m))}.shead{flex-direction:column;align-items:flex-start}.shead.c{align-items:center}.shead h2{font-size:calc(22*var(--m))}}
+
+/* centred text: 18 px paragraphs (AB intro), 12 px apart, inside 1008 px */
+.ctext{max-width:calc(1008*var(--u));margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:12px}
+.ctext p{font-size:max(15px,calc(18*var(--u)));line-height:1.55}
+.ctext.left{text-align:left}.ctext.small p{font-size:max(14px,calc(15*var(--u)));line-height:1.6}   /* AB statement: 15 px / 24 */
+
+/* labelled list (About: Mission, Vision, Values): 24 px / 600 label, 18 px text, 12 px between them, 30 px between items */
+.llist{display:flex;flex-direction:column;gap:max(16px,calc(30*var(--u)))}
+.llist dt{font-weight:600;font-size:max(18px,calc(24*var(--u)));color:var(--head,inherit)}.llist dd{font-size:max(15px,calc(18*var(--u)));margin-top:12px;line-height:1.4}
+
+/* numbered steps (Easleep app): cards #e2e1ef, radius 18, 30 px padding, a 24 px / 600 #a3acb7 number, joined by arrows; two per row */
+.steps{display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));gap:max(16px,calc(48*var(--u))) max(28px,calc(60*var(--u)));list-style:none;padding:0;counter-reset:s;text-align:left}
+.steps li{position:relative;background:#e2e1ef;border-radius:18px;padding:max(18px,calc(30*var(--u)));display:grid;grid-template-columns:auto 1fr;gap:12px;color:#2d2925;counter-increment:s}
+.steps li::before{content:counter(s);font-size:max(18px,calc(24*var(--u)));font-weight:600;color:#a3acb7}
+.steps li:not(:last-child)::after{content:"→";position:absolute;right:calc(-1*max(24px,calc(46*var(--u))));top:50%;transform:translateY(-50%);font-size:22px;color:#a3acb7}
+.steps h3{font-size:max(18px,calc(24*var(--u)));font-weight:600}.steps p{font-size:max(14px,calc(15*var(--u)));margin-top:10px;line-height:1.45}
+.steps .sp{grid-column:2;margin-top:12px}
+.steps.c2 li:nth-child(2n)::after{display:none}   /* no arrow off the end of a row */
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.steps.c2 li:nth-child(2n):not(:last-child)::after{display:block}.steps li:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-30px;transform:none}}
+
+/* a single centred blue button closes the light pages: 195 x 61, radius 74, 19.5 px; 42 px above, 60 px below */
+.cta{display:flex;justify-content:center;padding:max(24px,calc(42*var(--u))) 16px max(32px,calc(60*var(--u)));background:var(--band,transparent)}
+.cta.white{--band:#ffffff}
+
+/* ours: a data room file list in the light-page type scale (18 px names, 15 px lines, 1 px #d5dae0 rules) */
+.files{max-width:calc(1008*var(--u));margin:0 auto;text-align:left}
+.files .fgroup{margin-top:max(22px,calc(36*var(--u)))}
+.files h3{font-size:max(17px,calc(20*var(--u)));font-weight:600;color:var(--head);margin-bottom:6px}
+.files h3 small{font-weight:400;font-size:14px;color:var(--cap);margin-left:8px}
+.files a,.files .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:16px;align-items:baseline;padding:12px 0;border-top:1px solid #d5dae0;color:inherit;text-decoration:none}
+.files a:hover b{color:var(--blue)}
+.files b{font-weight:600;font-size:max(15px,calc(16*var(--u)))}
+.files span{font-size:max(14px,calc(15*var(--u)));color:#4a4541;line-height:1.5}
+.files em{font-style:normal;font-size:13px;color:var(--cap);white-space:nowrap}
+@media(max-width:760px){.files a,.files .row{grid-template-columns:1fr;gap:4px}}
+
+</style>
+</head>
+<body class="t-light">
+<header class="nav"><a class="mark" href="index.html">Covalent</a><nav class="links" aria-label="Sections"><a href="index.html">Home</a><a href="grids.html">Grids</a><a href="battery.html">Battery</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="company.html">Company</a><a href="investors.html">Investors</a></nav><a class="pill" href="data-room.html">Data Room</a><details class="burger"><summary aria-label="Menu"><i></i><i></i><i></i></summary><div class="menu"><a href="index.html">Home</a><a href="grids.html">Grids</a><a href="battery.html">Battery</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="company.html">Company</a><a href="investors.html">Investors</a><a href="data-room.html">Data Room</a></div></details></header><a class="skip" href="#main">Skip to content</a><main id="main"><section class="banner" style="--h:530"><div class="bm"><canvas role="img" aria-label="Illustration: the lattice rule on the tiles" data-fig='{&quot;kind&quot;: &quot;tiles-lattice&quot;}'></canvas></div><p class="eyebrow">For investors</p><h1>Data Room</h1><p>Everything behind the numbers, in seven folders</p><span class="note">Illustration: the lattice rule on the tiles</span></section><section class="band mint"><div class="shead c"><div><h2>Start Here</h2><p class="sub">Four files answer most questions</p></div></div><ol class="steps c2" style="--n:2"><li><div><h3>The two-page summary or the film</h3><p>The company in two pages or 76 seconds</p></div></li><li><div><h3>The website PDF</h3><p>The whole story, page by page</p></div></li><li><div><h3>The evidence ledger</h3><p>Every number with its label, its baseline and its record</p></div></li><li><div><h3>Questions and answers</h3><p>The weaknesses as well as the strengths</p></div></li></ol></section><section class="band"><div class="shead c"><div><h2>What Is Inside</h2><p class="sub">Shared on request (masghar@alumni.colgate.edu), as one folder or one zip file</p></div></div><div class="files"><div class="fgroup"><h3>00 Start here</h3><div class="row"><b>Data room index</b><span>What is in each folder and how to read every number</span><em>PDF</em></div></div><div class="fgroup"><h3>01 Overview</h3><div class="row"><b>Two-page summary</b><span>The company on one page: results with baselines, why now, business, round, team</span><em>PDF</em></div><div class="row"><b>Website</b><span>Every page of this site in one PDF, with a guide to each page</span><em>PDF</em></div><div class="row"><b>Overview film</b><span>The 76-second film on the home page</span><em>MP4</em></div><a href="deck.pdf"><b>Pitch deck</b><span>The latest fundraising deck, also public at deck.pdf</span><em>PDF</em></a></div><div class="fgroup"><h3>02 Evidence</h3><div class="row"><b>Evidence ledger</b><span>Every headline number: what ran, on which device, against which baseline, and its record</span><em>PDF + CSV</em></div><div class="row"><b>Test conditions</b><span>The machine, the baselines, the data, how time and energy are measured, known limits</span><em>PDF</em></div><div class="row"><b>Raw records</b><span>Dec 14 run files exactly as written: energy, conditions, hashes, infeasibility checks</span><em>JSON + MD</em></div></div><div class="fgroup"><h3>03 Method</h3><div class="row"><b>Method overview</b><span>What Ripple and Certify does and proves; the recipe waits for the patent filing</span><em>PDF</em></div></div><div class="fgroup"><h3>04 Business</h3><div class="row"><b>Company and market</b><span>Problem, why now, market, business model, team</span><em>PDF</em></div><div class="row"><b>Use of funds</b><span>The $10M case by line item and by month, from the budget model</span><em>CSV</em></div></div><div class="fgroup"><h3>05 Diligence</h3><div class="row"><b>Questions and answers</b><span>The hard questions first, each answered from the records, weaknesses included</span><em>PDF</em></div></div><div class="fgroup"><h3>06 After an NDA<small>and the patent filing</small></h3><div class="row"><b>Recipe, code and replays</b><span>Build-to-print recipe, engine guide, code package, 25 chip-run replays, full test logs</span><em>Listed only</em></div></div></div></section><section class="band tint"><div class="shead c"><div><h2>Two Tiers</h2></div></div><dl class="llist"><div><dt>Tier 1, now</dt><dd>Folders 00 to 05: overview, evidence, method at the level of what it does and proves, business, diligence</dd></div><div><dt>Tier 2, later</dt><dd>After an NDA and the provisional patent filing: the step-by-step recipe, the code package, replays and full logs</dd></div><div><dt>Never</dt><dd>Personal data and the patent draft itself, which stays with counsel until it is filed</dd></div></dl></section><section class="band"><div class="shead c"><div><h2>How the Numbers Are Kept</h2></div></div><div class="ctext"><p>Every multiple names its baseline. When a stronger baseline arrives, the older result keeps its own baseline and the new comparison is added beside it.</p><p>Each application keeps its own numbers: power grids, outage screening, battery scheduling and markets are never mixed.</p></div></section><div class="cta white"><a class="pill btn sm" href="results.html">See the Results</a></div></main><footer><div class="cols"><div><h3>Applications</h3><a href="grids.html">Power grids</a><a href="battery.html">Battery scheduling</a><a href="screening.html">Outage screening</a><a href="markets.html">Markets</a></div><div><h3>Company</h3><a href="method.html">Ripple and Certify</a><a href="technology.html">Technology</a><a href="company.html">Company and team</a><a href="investors.html">Investors</a><a href="about.html">About</a><a href="data-room.html">Data room</a></div><div><h3>About</h3><p>NPU-first software for problems shaped like grids. Every test ran on one laptop NPU, Dec 4 to Dec 15, 2026.</p></div><div><h3>Reading the numbers</h3><a href="results.html">Results</a><a href="labels.html">Labels and limits</a><a href="deck.pdf">Pitch deck (PDF)</a></div><div class="contacts"><p>Contact: masghar@alumni.colgate.edu · New York City</p><p>Real test: ran on the chip or CPU. Illustration: shows the rule, not a recorded run. Analogy: a mapping, not yet tested.</p></div></div><div class="copy">Covalent · New York City · December 2026 · Method detail is held back until the patent is filed. Contact masghar@alumni.colgate.edu</div></footer>
+<script>
+/* Shared figure library. Each canvas carries data-fig='{"kind":...}'. Colours come from the
+   style's --fig-* CSS variables, so the same figure takes on any style's look.
+   Every figure here illustrates a rule; none replays a recorded chip run. */
+{
+const root = getComputedStyle(document.documentElement);
+const v = (n, d) => (root.getPropertyValue(n).trim() || d);
+const P = { bg: v('--fig-bg', '#0a0d12'), cell: v('--fig-cell', '#121a24'), a: v('--fig-a', '#5da1e6'), b: v('--fig-b', '#acd0f4'),
+  deep: v('--fig-deep', '#0e2a4a'), hot: v('--fig-hot', '#e8a23a'), ink: v('--fig-ink', '#bfc6ce'), line: v('--fig-line', '#2a3340') };
+const FONT = getComputedStyle(document.body).fontFamily;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hex = c => { c = c.replace('#', ''); if (c.length === 3) c = c.replace(/./g, '$&$&'); return [0, 2, 4].map(i => parseInt(c.substr(i, 2), 16)); };
+const mix = (c1, c2, t) => { const a = hex(c1), b = hex(c2); t = Math.max(0, Math.min(1, t)); return 'rgb(' + a.map((x, i) => Math.round(x + (b[i] - x) * t)).join(',') + ')'; };
+const N8 = [[1, 0, 1], [-1, 0, 1], [0, 1, 1], [0, -1, 1], [1, 1, 1.41], [-1, 1, 1.41], [1, -1, 1.41], [-1, -1, 1.41]];
+
+/* ---- the 4 x 8 tile grid, k cells per tile side ---- */
+function tiles(spec, mode, k) {
+  const TX = 8, TY = 4, W = TX * k, H = TY * k, N = W * H;
+  let A, B, wall, tick = 0, done = 0, cur = mode, hold = new Int16Array(TX * TY);
+  const modes = ['lattice', 'ripple', 'lp'];
+  const rnd = n => Math.floor(Math.random() * n);
+  function init() {
+    tick = 0; done = 0; A = new Float32Array(N); B = new Float32Array(N); wall = new Uint8Array(N);
+    if (cur === 'lattice') { A.fill(1e9); for (let y = 2; y < H - 2; y++) { wall[y * W + Math.round(W * .31)] = 1; wall[(H - 1 - y) * W + Math.round(W * .66)] = 1; } A[(H >> 1) * W + 2] = 0; }
+    if (cur === 'lp') A.fill(35);
+    if (cur === 'batch') { A.fill(1e9); for (let t = 0; t < TX * TY; t++) seed(t); }
+  }
+  function seed(t) {
+    const x0 = (t % TX) * k, y0 = Math.floor(t / TX) * k;
+    for (let y = 0; y < k; y++) for (let x = 0; x < k; x++) { const i = (y0 + y) * W + x0 + x; A[i] = 1e9; wall[i] = Math.random() < .16 ? 1 : 0; }
+    const i = (y0 + rnd(k)) * W + x0 + rnd(k); wall[i] = 0; A[i] = 0; hold[t] = 0;
+  }
+  function relax(x0, y0, x1, y1) {
+    let ch = 0; const n = Float32Array.from(A);
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const i = y * W + x; if (wall[i]) continue;
+      for (const [dx, dy, c] of N8) { const X = x + dx, Y = y + dy; if (X < x0 || Y < y0 || X >= x1 || Y >= y1) continue; const j = Y * W + X; if (wall[j]) continue; if (A[j] + c < n[i]) { n[i] = A[j] + c; ch = 1; } } }
+    A = n; return ch;
+  }
+  function step() {
+    tick++;
+    if (cur === 'lattice') { if (!relax(0, 0, W, H)) done++; }
+    if (cur === 'batch') { for (let t = 0; t < TX * TY; t++) { if ((tick + t) % 3) continue; const x0 = (t % TX) * k, y0 = Math.floor(t / TX) * k; if (!relax(x0, y0, x0 + k, y0 + k)) { if (++hold[t] > 8 + (t * 7) % 9) seed(t); } } }
+    if (cur === 'ripple') { if (tick % 60 === 1) A[(2 + rnd(H - 4)) * W + 2 + rnd(W - 4)] = 9;
+      const n = new Float32Array(N); for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) { const i = y * W + x; n[i] = (2 * A[i] - B[i] + .25 * (A[i - 1] + A[i + 1] + A[i - W] + A[i + W] - 4 * A[i])) * .992; } B = A; A = n; }
+    if (cur === 'lp') { const n = Float32Array.from(A); let res = 0, mid = W >> 1;
+      for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = y * W + x; let s = 0, c = 0;
+        for (const [dx, dy] of N8.slice(0, 4)) { const X = x + dx, Y = y + dy; if (X < 0 || Y < 0 || X >= W || Y >= H) continue; const cut = (x === mid - 1 && dx === 1) || (x === mid && dx === -1); s += cut ? A[i] : A[Y * W + X]; c++; }
+        let t = s / c; if (x <= 1) t = 20; if (x >= W - 2) t = 50; n[i] = A[i] + .9 * (t - A[i]); res += Math.abs(n[i] - A[i]); }
+      A = n; if (res < .4 * (N / 512)) done++; }
+    if (spec.cycle) { const lim = cur === 'ripple' ? 230 : cur === 'lp' ? 110 : 45; if ((cur === 'ripple' ? tick : done) > lim) { cur = modes[(modes.indexOf(cur) + 1) % 3]; init(); } }
+    else if ((cur === 'lattice' && done > 45) || (cur === 'lp' && done > 110)) init();
+  }
+  function draw(cx, CW, CH) {
+    cx.fillStyle = P.bg; cx.fillRect(0, 0, CW, CH);
+    const availH = CH * (spec.top || 1), gapF = .4, s = Math.min(CW * .94 / (W + (TX - 1) * gapF), availH * .9 / (H + (TY - 1) * gapF)), g = s * gapF;
+    const ox = (CW - (W * s + (TX - 1) * g)) / 2, oy = (availH - (H * s + (TY - 1) * g)) / 2, far = W * .9, pad = Math.max(.5, s * .08);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = y * W + x, a = A[i]; let f = P.cell;
+      if (cur === 'lattice' || cur === 'batch') { if (wall[i]) f = P.line; else if (a < 1e8) f = mix(P.b, P.deep, a / (cur === 'batch' ? k * 1.5 : far)); }
+      if (cur === 'ripple') { const t = Math.max(-1, Math.min(1, a / 1.4)); if (Math.abs(t) > .03) f = t > 0 ? mix(P.cell, P.a, t) : mix(P.cell, P.hot, -t); }
+      if (cur === 'lp') f = mix(P.a, P.hot, (a - 20) / 30);
+      cx.fillStyle = f; cx.fillRect(ox + x * s + Math.floor(x / k) * g + pad, oy + y * s + Math.floor(y / k) * g + pad, s - 2 * pad, s - 2 * pad); }
+    cx.strokeStyle = P.line; cx.lineWidth = Math.max(1, s * .06);
+    for (let r = 0; r < TY; r++) for (let c = 0; c < TX; c++) cx.strokeRect(ox + c * (k * s + g), oy + r * (k * s + g), k * s, k * s);
+    if (cur === 'lp' && done > 30) { const t = 'Exact finish, then certificate', fs = Math.max(12, CW / 52); cx.font = '500 ' + fs + 'px ' + FONT; const w = cx.measureText(t).width + fs * 2, h = fs * 2.2, x = (CW - w) / 2, y = oy + (H * s + (TY - 1) * g) / 2 - h / 2;
+      cx.fillStyle = 'rgba(7,7,7,.78)'; cx.beginPath(); cx.roundRect(x, y, w, h, h / 2); cx.fill(); cx.fillStyle = '#ffffff'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(t, CW / 2, y + h / 2); }
+  }
+  init(); return { step, draw, settle: mode === 'ripple' ? 70 : 150 };
+}
+
+/* ---- race: lanes move at their measured speed ---- */
+function race(spec) {
+  const L = spec.lanes, sorted = L.map(l => l.seconds).sort((a, b) => a - b), period = sorted[Math.max(0, sorted.length - 2)] * 1.18;
+  let t = 0; const dt = period / 150;
+  return { settle: 149, step() { t += dt; if (t > period) t = 0; },
+    draw(cx, W, H) { cx.fillStyle = P.bg; cx.fillRect(0, 0, W, H);
+      const m = W * .06, lh = (H * .86) / L.length, fs = Math.max(11, Math.min(W / 46, lh * .24)), y0 = H * .07;
+      L.forEach((l, i) => { const y = y0 + i * lh, p = Math.min(1, t / l.seconds), ty = y + fs * 2.3, th = Math.max(6, lh * .2), tw = W - 2 * m;
+        cx.textBaseline = 'alphabetic'; cx.textAlign = 'left'; cx.font = '500 ' + fs + 'px ' + FONT; cx.fillStyle = l.ours ? P.b : P.ink; cx.fillText(l.name, m, y + fs * 1.5);
+        const nw = cx.measureText(l.name + '  ').width; cx.font = '400 ' + fs * .86 + 'px ' + FONT; cx.fillStyle = '#8d98a6'; cx.fillText(l.sub, m + nw, y + fs * 1.5);
+        cx.textAlign = 'right'; cx.font = '600 ' + fs + 'px ' + FONT; cx.fillStyle = l.ours ? P.b : P.ink; cx.fillText(l.label || (l.seconds + ' s'), W - m, y + fs * 1.5);
+        cx.fillStyle = P.cell; cx.beginPath(); cx.roundRect(m, ty, tw, th, th / 2); cx.fill();
+        if (p > .004) { cx.fillStyle = l.ours ? P.a : mix(P.cell, P.ink, .55); cx.beginPath(); cx.roundRect(m, ty, Math.max(th, tw * p), th, th / 2); cx.fill(); } }); } };
+}
+
+/* ---- battery: a real min-plus sweep over a time x charge grid ---- */
+function battery() {
+  const T = 48, L = 16; let price, best, from, col, path, phase, hold;
+  function scenario() { const sh = Math.random() * 5 - 2.5; price = Array.from({ length: T }, (_, t) => 50 + 22 * Math.sin((t + sh) / T * 2 * Math.PI * 2 - 1.2) + 12 * Math.sin((t + sh) / T * 2 * Math.PI - .6) + (Math.random() - .5) * 8);
+    best = Array.from({ length: T }, () => new Float32Array(L).fill(-1e9)); from = Array.from({ length: T }, () => new Int8Array(L)); best[0][0] = 0; col = 0; path = null; phase = 0; hold = 0; }
+  function step() {
+    if (phase === 0) { col++; if (col >= T) { phase = 1; let l = 0; for (let j = 1; j < L; j++) if (best[T - 1][j] > best[T - 1][l]) l = j; path = [l]; for (let t = T - 1; t > 0; t--) { l -= from[t][l]; path.unshift(l); } hold = 0; return; }
+      for (let l = 0; l < L; l++) for (const a of [-1, 0, 1]) { const pl = l - a; if (pl < 0 || pl >= L || best[col - 1][pl] < -1e8) continue; const val = best[col - 1][pl] - price[col] * a; if (val > best[col][l]) { best[col][l] = val; from[col][l] = a; } } }
+    else if (++hold > 95) scenario();
+  }
+  function draw(cx, W, H) { cx.fillStyle = P.bg; cx.fillRect(0, 0, W, H);
+    const mx = W * .05, top = H * .1, ph = H * .2, gy = top + ph + H * .06, gh = H * .88 - gy, cw = (W - 2 * mx) / T, chh = gh / L, fs = Math.max(11, W / 54);
+    cx.font = '400 ' + fs + 'px ' + FONT; cx.fillStyle = '#8d98a6'; cx.textAlign = 'left'; cx.textBaseline = 'alphabetic'; cx.fillText('Price through the day', mx, top - fs * .4); cx.fillText('Charge level', mx, gy - fs * .4);
+    cx.strokeStyle = P.hot; cx.lineWidth = Math.max(1.5, W / 480); cx.beginPath(); price.forEach((p, t) => { const x = mx + (t + .5) * cw, y = top + ph - (p - 10) / 80 * ph; t ? cx.lineTo(x, y) : cx.moveTo(x, y); }); cx.stroke();
+    let lo = 0, hi = 1; for (let t = 0; t <= Math.min(col, T - 1); t++) for (let l = 0; l < L; l++) if (best[t][l] > -1e8) { lo = Math.min(lo, best[t][l]); hi = Math.max(hi, best[t][l]); }
+    for (let t = 0; t < T; t++) for (let l = 0; l < L; l++) { const ok = t <= col && best[t][l] > -1e8; cx.fillStyle = ok ? mix(P.deep, P.a, (best[t][l] - lo) / (hi - lo)) : P.cell; cx.fillRect(mx + t * cw + .6, gy + (L - 1 - l) * chh + .6, cw - 1.2, chh - 1.2); }
+    if (path) { const n = Math.min(T, Math.round(hold * 1.6) + 2); cx.strokeStyle = '#ffffff'; cx.lineWidth = Math.max(2, W / 300); cx.lineJoin = 'round'; cx.beginPath(); for (let t = 0; t < n; t++) { const x = mx + (t + .5) * cw, y = gy + (L - 1 - path[t] + .5) * chh; t ? cx.lineTo(x, y) : cx.moveTo(x, y); } cx.stroke(); }
+    cx.fillStyle = '#8d98a6'; cx.textAlign = 'right'; cx.fillText(path ? 'Best plan traced back' : 'Min-plus sweep', W - mx, gy - fs * .4); }
+  scenario(); return { step, draw, settle: 110 };
+}
+
+/* ---- ring: each market's close ripples into the next market's open ---- */
+function ring(spec) {
+  const M = spec.nodes, n = M.length, glow = new Float32Array(n); let t = 0;
+  return { settle: 40, step() { t += .035; const i = Math.floor(t) % n; glow[i] = Math.max(glow[i], 1 - (t % 1)); for (let j = 0; j < n; j++) glow[j] *= .965; },
+    draw(cx, W, H) { cx.fillStyle = P.bg; cx.fillRect(0, 0, W, H); const cxm = W / 2, cym = H / 2, rx = W * .36, ry = H * .36, r = Math.min(W, H) * .075, fs = r * .62;
+      const pos = M.map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cxm + rx * Math.cos(a), cym + ry * Math.sin(a)]; }), seg = Math.floor(t) % n, f = t % 1;
+      pos.forEach(([x, y], i) => { const [x2, y2] = pos[(i + 1) % n]; cx.strokeStyle = i === seg ? P.a : P.line; cx.lineWidth = i === seg ? Math.max(2, r * .09) : Math.max(1, r * .04); cx.beginPath(); cx.moveTo(x, y); cx.lineTo(x2, y2); cx.stroke(); });
+      const [ax, ay] = pos[seg], [bx, by] = pos[(seg + 1) % n]; cx.fillStyle = P.b; cx.beginPath(); cx.arc(ax + (bx - ax) * f, ay + (by - ay) * f, r * .16, 0, 7); cx.fill();
+      pos.forEach(([x, y], i) => { const gl = glow[i]; if (gl > .05) { cx.strokeStyle = mix(P.bg, P.a, gl * .8); cx.lineWidth = r * .08; cx.beginPath(); cx.arc(x, y, r * (1.15 + (1 - gl) * .9), 0, 7); cx.stroke(); }
+        cx.fillStyle = mix(P.cell, P.a, gl * .85); cx.beginPath(); cx.arc(x, y, r, 0, 7); cx.fill(); cx.strokeStyle = P.line; cx.lineWidth = 1; cx.stroke();
+        cx.fillStyle = '#ffffff'; cx.font = '600 ' + fs + 'px ' + FONT; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(M[i], x, y); });
+      cx.fillStyle = P.ink; cx.font = '500 ' + fs * .9 + 'px ' + FONT; cx.fillText('One close feeds', cxm, cym - fs * .6); cx.fillText('the next open', cxm, cym + fs * .6); } };
+}
+
+const KINDS = {
+  'tiles-cycle': s => tiles(Object.assign({ cycle: 1, top: .62 }, s), 'lattice', 4),
+  'tiles-lattice': s => tiles(s, 'lattice', 4), 'tiles-ripple': s => tiles(s, 'ripple', 4), 'tiles-lp': s => tiles(s, 'lp', 4),
+  'tiles-batch': s => tiles(s, 'batch', 8), race, battery, ring };
+
+function mount(cv) {
+  let spec; try { spec = JSON.parse(cv.dataset.fig); } catch (e) { return; }
+  const make = KINDS[spec.kind]; if (!make) return;
+  const f = make(spec), cx = cv.getContext('2d'); let W = 2, H = 2, vis = false, last = 0;
+  const fit = () => { const r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1); W = Math.max(2, Math.round(r.width * d)); H = Math.max(2, Math.round(r.height * d)); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } f.draw(cx, W, H); };
+  if (reduce) for (let i = 0; i < f.settle; i++) f.step();
+  const sizeWatch = new ResizeObserver(fit); sizeWatch.observe(cv);
+  if (reduce) return;
+  const seen = new IntersectionObserver(es => { vis = es[0].isIntersecting; }); seen.observe(cv);
+  const loop = ts => { if (vis && ts - last > 45) { f.step(); f.draw(cx, W, H); last = ts; } requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+}
+document.querySelectorAll('canvas[data-fig]').forEach(mount);
+}
+
+</script>
+</body>
+</html>
