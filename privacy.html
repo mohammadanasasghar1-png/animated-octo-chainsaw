@@ -93,10 +93,16 @@ footer .copy{text-align:center;color:#6f7984;font-size:14px;padding:18px 16px;ba
 <p>This site keeps a simple visit log so Covalent can see which pages are read and stop automated copying. Nothing is sold or shared with advertisers, and there are no third-party trackers.</p>
 <h2>What is logged</h2>
 <ul>
-<li>For each request: time, IP address, the page asked for, the referring page, browser, device type and language, campaign tags in the link, and the approximate place and network that the IP address points to.</li>
-<li>One first-party cookie (<code>cv_vid</code>) with a random id, so a return visit counts once. If you opened a link with a code in it, a second cookie (<code>cv_ref</code>) keeps that code.</li>
-<li>While a page is open: how long it is on screen, how far it is scrolled, which sections are in view, where the pointer moves and clicks (recorded only as cells of a coarse grid laid over the page, never keystrokes or form text), which links are clicked, whether text is copied or the page printed, and basic screen and device settings (size, dark mode, connection type).</li>
+<li>For each request: time, IP address, the page asked for, the referring page, browser, device type and language, campaign tags in the link, and the approximate place and network that the IP address points to. Technical details of the connection are kept too (which browser headers were sent, the connection's encryption settings, response time to the nearest network edge); these are used to tell browsers from automated tools.</li>
+<li>One first-party cookie (<code>cv_vid</code>) with a random id, so a return visit counts once. If you opened a link with a code in it, a second cookie (<code>cv_ref</code>) keeps that code. The browser's own storage keeps a visit count and the date of the first visit.</li>
+<li>While a page is open: how long it is on screen and when the tab is left or idle, how far it is scrolled and whether it is scrolled back, which sections are in view and for how long, where the pointer moves and clicks (recorded only as cells of a coarse grid laid over the page), and which links and files are opened.</li>
+<li>Actions on the page: whether text is selected or copied (the length and the section, never the text), whether the page is printed, saved or searched with the browser's find shortcut (the fact only, never the search words), right-clicks, and window resizing. Nothing typed is ever recorded.</li>
+<li>Film: whether the overview film is played, paused, skipped through, muted or finished, and how far it was watched.</li>
+<li>Device settings the browser reports: screen and window size, languages, time zone, platform, dark mode and other display preferences, connection type, rounded memory and processor count, whether cookies are on, whether Do Not Track or Global Privacy Control is set, whether an ad blocker is active, and whether the browser says it is being driven by automation software.</li>
+<li>Quality: how fast the page loaded on your device and any script error it hit.</li>
 </ul>
+<p>From these the site works out summaries such as time per section, an overall interest score for a visit, and a score for how likely a visitor is an automated tool. No fingerprinting techniques (canvas, audio, fonts) are used, and no visitor is looked up in outside databases.</p>
+<p>Each page also carries one hidden link that people cannot see or reach. Automated tools that follow it are marked as crawlers.</p>
 <h2>Why</h2>
 <p>To count visits, learn which material is useful, and detect and block scraping.</p>
 <h2>How long</h2>
@@ -107,5 +113,6 @@ footer .copy{text-align:center;color:#6f7984;font-size:14px;padding:18px 16px;ba
 </main><footer><div class="cols"><div><h3>Applications</h3><a href="grids.html">Power grids</a><a href="battery.html">Battery scheduling</a><a href="screening.html">Outage screening</a><a href="markets.html">Markets</a></div><div><h3>Company</h3><a href="method.html">Ripple and Certify</a><a href="technology.html">Technology</a><a href="company.html">Company and team</a><a href="investors.html">Investors</a><a href="founder.html">Founder</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="data-room.html">Data room</a></div><div><h3>About</h3><p>NPU-first software for problems shaped like grids. Every test ran on AMD Ryzen AI 300 hardware, Dec 4 to Dec 15, 2026.</p></div><div><h3>Reading the numbers</h3><a href="results.html">Results</a><a href="labels.html">Labels and limits</a><a href="worklog.html">Work log</a><a href="deck.pdf">Pitch deck (PDF)</a></div><div class="contacts"><p>Contact: masghar@alumni.colgate.edu · New York City</p><p>Real test: ran on the chip or CPU. Illustration: shows the rule, not a recorded run. Analogy: a mapping, not yet tested.</p></div></div><div class="copy">Covalent · New York City · December 2026 · Method detail is held back until the patent is filed. Contact masghar@alumni.colgate.edu</div></footer>
 
 <script src="cv.js" defer></script>
+<a href="/_cv/t" rel="nofollow" aria-hidden="true" tabindex="-1" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">.</a>
 </body>
 </html>
