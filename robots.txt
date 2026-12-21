@@ -1,3 +1,69 @@
+# robots.txt for https://covalentnpu.com/ (written by covalent_website.agent_ready.robots)
+# Search engines, AI search and AI assistants fetching a page for a person are welcome.
+
+User-agent: Googlebot
+Disallow: /_cv
+Allow: /
+
+User-agent: Bingbot
+Disallow: /_cv
+Allow: /
+
+User-agent: OAI-SearchBot
+Disallow: /_cv
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /_cv
+Allow: /
+
+User-agent: Claude-SearchBot
+Disallow: /_cv
+Allow: /
+
+User-agent: Claude-User
+Disallow: /_cv
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /_cv
+Allow: /
+
+User-agent: Perplexity-User
+Disallow: /_cv
+Allow: /
+
+User-agent: Applebot
+Disallow: /_cv
+Allow: /
+
+User-agent: DuckAssistBot
+Disallow: /_cv
+Allow: /
+
+# Model-training crawlers: allowed (owner's choice; everything here is public).
+User-agent: GPTBot
+Disallow: /_cv
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /_cv
+Allow: /
+
+User-agent: Google-Extended
+Disallow: /_cv
+Allow: /
+
+User-agent: Applebot-Extended
+Disallow: /_cv
+Allow: /
+
+User-agent: CCBot
+Disallow: /_cv
+Allow: /
+
 User-agent: *
 Disallow: /_cv
 Allow: /
+
+Sitemap: https://covalentnpu.com/sitemap.xml

@@ -1,0 +1,52 @@
+# Covalent (Covalent NPU / covalentnpu.com)
+
+> NPU software that solves grid-shaped problems (power-grid dispatch and prices, battery schedules, outage screening) exactly, with a certificate for every answer.
+
+Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds Ripple and Certify, software that solves problems shaped like grids on the NPU, the AI chip built into new PCs, and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
+
+Every number on the site names its baseline (what it was compared with) and is labelled real test, illustration or analogy. Each page below also has a markdown version (same address, .md instead of .html; home: https://covalentnpu.com/index.md). All pages in one file: https://covalentnpu.com/llms-full.txt
+
+## Start here
+
+- [Covalent in Plain Questions](https://covalentnpu.com/questions.md): Short answers about Covalent (covalentnpu.com): NPU software that solves power-grid, battery and outage problems exactly, with every number shown next to its baseline.
+- [Grid Problems, Solved on the NPU](https://covalentnpu.com/index.md): Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU, the AI chip in new PCs: up to 18.4x faster than HiGHS solving each hour from scratch.
+- [Company](https://covalentnpu.com/company.md): Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
+- [From Lahore to a Solo NPU Company](https://covalentnpu.com/founder.md): Mohammad (Mo) Asghar, founder of Covalent: from Lahore to Colgate, Deutsche Bank and EY-Parthenon, to a solo NPU company.
+
+## Applications
+
+- [Power Grids](https://covalentnpu.com/grids.md): Every grid-hour certified exact on the NPU: 25,200 hours of real French demand, up to 18.4x faster and 23.9x less energy than HiGHS solving each hour from scratch.
+- [Battery Scheduling](https://covalentnpu.com/battery.md): 10,000 exact battery charge plans at once on the NPU, at 2.5x less energy per plan than the best batched CPU version.
+- [Outage Screening](https://covalentnpu.com/screening.md): Every single-line outage on a 9,241-bus grid checked every hour on the NPU: 0 of 162,000 true overloads missed, 1.8x less energy than tuned CPU code.
+- [Markets](https://covalentnpu.com/markets.md): Opening direction read from a ring of eight markets: 85 to 93% right on strong-signal days in a pre-registered held-out test, against 55 to 71% on the placebo.
+
+## Technology
+
+- [Ripple and Certify](https://covalentnpu.com/method.md): How one grid hour is solved on the NPU: prices ripple across 32 tiles, an exact finish lands the answer, and a certificate proves it optimal or infeasible.
+- [Technology](https://covalentnpu.com/technology.md): Three ways Covalent puts a problem on the NPU's 32 tiles: lattice cells for battery schedules, a ripple wave for markets, and a tile LP for power grids.
+- [Three Questions Behind Every Power Trade](https://covalentnpu.com/thesis.md): The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the AI chip in new PCs can carry.
+- [Grid What-If Desk](https://covalentnpu.com/grid-desk.md): Try a what-if on a toy grid (heat wave, windy night, data center, line repair), then see measured results for Covalent's NPU and processor routes, each with its baseline.
+
+## Results and evidence
+
+- [Results](https://covalentnpu.com/results.md): Every Covalent test result in date order, wins, ties and losses alike, each against its own baseline.
+- [Labels and Limits](https://covalentnpu.com/labels.md): What each label means (real test, illustration, analogy), how time and energy were measured, and what the results leave out.
+- [Headlines](https://covalentnpu.com/headlines.md): Covalent daily headlines: the day’s most important results, in plain words.
+- [Work Log](https://covalentnpu.com/worklog.md): Every technical test Covalent has run, dated, with what it showed and its baseline.
+- [Data Room](https://covalentnpu.com/data-room.md): Everything behind Covalent's numbers in seven folders, shared on request: summary, film, website PDF, evidence ledger with every baseline, and questions and answers.
+
+## Articles
+
+- [Covalent's chip scheduler now keeps its records in about 1 ms per job, down from 31 ms](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.md): Covalent's scheduler for CPU, GPU and NPU now records each placement decision in about 1 ms per NPU job, down from about 31 ms before the fix, measured on the same machine the same day, with no jobs lost.
+- [Fixing only the one wrong part of an answer lifts accuracy to 73.8% on a public benchmark](https://covalentnpu.com/story-2026-12-17-per-part-repair-public-benchmark.md): Covalent traced where its wrong answers went wrong, found that most had a single wrong piece, and built a step that repairs just that piece. On 4,209 held-out questions from the WikiSQL public benchmark, exact answers rose from 65.7% to 73.8%.
+- [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster.md): On the same NPU and the same questions, Covalent's 121,000-weight Lattice model answered in 2 milliseconds and got 86% right. Qwen3 1.7B, a popular free model 14,000 times its size, took about 2 seconds and got 16% right.
+- [Three new AI architectures built for the NPU outscore the standard design on a held-out benchmark](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures.md): Covalent wrote its own small AI models from scratch, shaped like the NPU chip, and tested them against a standard model of the same size on 3,000 questions none of them had seen. All three new architectures passed comfortably; the standard design scored well below them.
+- [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu.md): A model built for the NPU should actually live on the NPU. Almost every step of Covalent's models ran there, with the same accuracy as on the computer they were trained on.
+- [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark.md): Covalent's own held-out benchmark is fair, but outsiders trust public benchmarks. The models now sit WikiSQL, a public test of turning questions into database queries.
+- [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget.md): Think of weights as fuel and the score as distance. With every model given roughly the same tank, Covalent's architectures went 82 to 91 percent of the way; the standard design went 34.
+
+## Optional
+
+- [Investors](https://covalentnpu.com/investors.md): Covalent is raising a $10M pre-seed to take Ripple and Certify from AI PCs to grid operators: the deck, use of funds by line item and milestones.
+- [About](https://covalentnpu.com/about.md): About Covalent: NPU-first software for problems shaped like grids, its working rules (fair baselines, labelled results) and where the baseline is stronger.
+- [Privacy](https://covalentnpu.com/privacy.md): How covalentnpu.com logs visits: what is recorded and why, with no third-party trackers and nothing sold or shared with advertisers.
