@@ -1720,7 +1720,7 @@ Patent detail is not on this site. The method is described only as far as the pu
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Sunday, December 20, 2026
+Tuesday, December 22, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -1728,41 +1728,53 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Sunday, December 20, 2026** Today's front page · times are New York time
+**Tuesday, December 22, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-8:20 PM ETReal test · NPU
+8:20 PM ETReal test · scheduler
 
-## [Covalent's chip scheduler now keeps its records in about 1 ms per job, down from 31 ms](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
+## [Covalent's main library now records each scheduling decision in 0.15 ms, down from 4.0 ms](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
 
-Writing down each decision used to take longer than the job itself. After a fix found in a live run, record-keeping adds about one millisecond to each job on the NPU.
+An internal audit of Covalent's own software found where the scheduler wasted time. The fixes are now in the main version of the library, with new tests that run eight threads at once.
 
-Covalent's scheduler is like a dispatcher who sends each job to one of the chips in the machine and writes every decision in a logbook. It was closing and reopening the logbook twice for every job. Now the book stays open.
+The scheduler is the part of Covalent's software that sends each job to a chip and writes the decision down. Writing it down is now about 27 times faster, and no longer slows down as the record grows.
 
-Measured on the NPU and CPU of one AI PC, four Covalent language models. Baseline: the same scheduler before the fix, same machine, same day. NPU job time measured with record-keeping on and off.
+2,000 scheduled jobs, with the decision log growing from 20 to 2,020 lines, on a 4-core server processor. Baseline: the previous main version (Chip Layer 4.4), same machine, same jobs.
 
-One machine, one evening of runs. This makes each decision cheaper; it does not by itself make the scheduler choose better chips, which is still being tested.
+Measures the scheduler's own record-keeping on a 4-core server processor with stand-in chips, not the AI models or the chips.
 
-[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
 
-#### Extra time added to each NPU job by record-keeping (milliseconds, lower is better)
+#### Record-keeping time per scheduled job, median (milliseconds, lower is better)
 
-Before the fixabout 31 ms extra per job
+Previous main version (4.4)re-reads its whole log every job
 
-31.0%
+4.05 ms
 
-After the fixabout 1 ms extra per job
+First audit buildlog read once, but opened twice per job
 
-1.0%
+0.17 ms
 
-**Keep the logbook open** The record file is opened once and kept open, instead of being opened twice for every job.
+Main version now (4.5)log kept open, shared safely
 
-**Remember what was just written** The scheduler keeps its own newest entries in memory rather than reading them back from the file.
+0.15 ms
 
-**Share safely** The chips' timing notes are shared under a lock, which removed a crash seen when two chips worked at once.
+**Read once** The decision log is read once at start, not on every job.
+
+**Keep it open** The log file stays open, so no time is spent opening it again.
+
+**Share safely** Chips running side by side share their timing notes under a lock.
 
 ## Earlier front pages
+
+Sunday, December 20, 2026
+
+Real test · NPU
+
+### [Covalent's chip scheduler now keeps its records in about 1 ms per job, down from 31 ms](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
+
+Writing down each decision used to take longer than the job itself. After a fix found in a live run, record-keeping adds about one millisecond to each job on the NPU. [Read the story →](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
 
 Thursday, December 17, 2026
 
@@ -2142,6 +2154,104 @@ Every multiple names its baseline. When a stronger baseline arrives, the older r
 Each application keeps its own numbers: power grids, outage screening, battery scheduling and markets are never mixed.
 
 [See the Results](https://covalentnpu.com/results.html)
+
+---
+
+# Covalent's main library now records each scheduling decision in 0.15 ms, down from 4.0 ms
+
+> Fixes found by an internal audit are now in the main version of Covalent's library: each scheduling decision is recorded in 0.15 ms instead of 4.0 ms, and the time no longer grows with the log.
+
+Source: https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines.html)  › Tuesday, December 22, 2026 › Real test · scheduler
+
+Real test · scheduler
+
+**Covalent**  · 8:20 PM ET, Tuesday, December 22, 2026 (New York) · 3 min read
+
+## Abstract
+
+Covalent's scheduler sends each AI job to the NPU, CPU or GPU of a computer and writes every decision to a log, so later choices can learn from earlier ones. A December 18 audit found that the main version re-read the whole log before every job, so each decision got slower as the log grew, and a live run on December 20 showed that opening the log file was itself slow on an AI PC. Covalent presents Chip Layer 4.5, now merged into the main library, which reads the log once, keeps the file open, and lets chips running side by side share their timing notes safely. On 2,000 scheduled jobs, with the log growing from 20 to 2,020 lines, the median record-keeping time per job fell from 4.0 ms to 0.15 ms compared with the previous main version on the same server processor, with no file openings during the run instead of two per job. With 50,000 lines in the log, one question to the Ripple language model through the scheduler now takes 1.2 ms, the same as with an empty log, compared with 219 ms for the previous version. Six new tests, one of them running eight threads at once with 150 jobs each, pass on the merged version; four of the six failed on the first audit build.
+
+The main version of Covalent's software library now records each scheduling decision in a median of 0.15 milliseconds, compared with 4.0 milliseconds for the previous main version, measured on the same 2,000 jobs and the same server processor. The old version read its whole decision log again before every job, so the more it had learned, the slower it got. The new one reads the log once and keeps the file open.
+
+| 2,000 jobs, log growing 20 to 2,020 lines | Median per job | Slowest 5% | File openings per job |
+|---|---|---|---|
+| Previous main version (4.4) | 4.05 ms | 7.70 ms | 2 |
+| First audit build | 0.17 ms | 0.22 ms | 2 |
+| Main version now (4.5) | 0.15 ms | 0.19 ms | 0 |
+
+## Flat as the log grows
+
+A second test on the merged version measured one question to Covalent's Ripple language model, sent through the scheduler, with logs of different sizes on the same server the same day. The previous main version took 1.5 ms with an empty log, 4.6 ms with 1,000 lines, 35 ms with 10,000 and 219 ms with 50,000. The main version now takes 1.2 ms at every size. The log is read once when a program starts, which takes 189 ms for 50,000 lines.
+
+| Lines in the log | Previous main version | Main version now |
+|---|---|---|
+| 0 | 1.5 ms | 1.2 ms |
+| 1,000 | 4.6 ms | 1.2 ms |
+| 10,000 | 35 ms | 1.2 ms |
+| 50,000 | 219 ms | 1.2 ms |
+
+## Why it matters on an AI PC
+
+On the server used here, opening a file costs a few millionths of a second, so most of the gain comes from no longer re-reading the log. On an AI PC, opening the same file took about 16 milliseconds, which is why the December 20 live run saw record-keeping fall from about 31 milliseconds per job to about 1 millisecond. Both fixes are now in one version.
+
+## What the live run added
+
+Reading the log once was not the whole story on an AI PC: the first audit build still opened the file twice per job and could crash when two chips wrote at once. The December 20 live run found both faults, and their fixes are carried into today's merge, with six new tests, including eight threads running at once, of which the first build failed four.
+
+## How it was measured
+
+The first test uses stand-in chips that answer instantly, so it shows record-keeping alone. The second runs the real Ripple model on the same 4-core server processor, so its times include the model's own work, a little under 1 ms. One limit seen on the server: if the log file is deleted while a program is running, the program keeps writing to the deleted file until it restarts.
+
+### Key numbers
+
+Per job, previous main version
+
+4.05 ms
+
+Per job, main version now
+
+0.15 ms
+
+One question, 50,000-line log, before
+
+219 ms
+
+One question, 50,000-line log, now
+
+1.2 ms
+
+New tests passing
+
+6 of 6
+
+### Words used here
+
+Scheduler
+
+Software that decides which chip runs each job.
+
+Log
+
+A running record of every decision, used to learn from past choices.
+
+Main version
+
+The current version of Covalent's private software library.
+
+Millisecond (ms)
+
+One thousandth of a second.
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Tuesday, December 22, 2026
 
 ---
 

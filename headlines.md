@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Sunday, December 20, 2026
+Tuesday, December 22, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -13,41 +13,53 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Sunday, December 20, 2026** Today's front page · times are New York time
+**Tuesday, December 22, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-8:20 PM ETReal test · NPU
+8:20 PM ETReal test · scheduler
 
-## [Covalent's chip scheduler now keeps its records in about 1 ms per job, down from 31 ms](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
+## [Covalent's main library now records each scheduling decision in 0.15 ms, down from 4.0 ms](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
 
-Writing down each decision used to take longer than the job itself. After a fix found in a live run, record-keeping adds about one millisecond to each job on the NPU.
+An internal audit of Covalent's own software found where the scheduler wasted time. The fixes are now in the main version of the library, with new tests that run eight threads at once.
 
-Covalent's scheduler is like a dispatcher who sends each job to one of the chips in the machine and writes every decision in a logbook. It was closing and reopening the logbook twice for every job. Now the book stays open.
+The scheduler is the part of Covalent's software that sends each job to a chip and writes the decision down. Writing it down is now about 27 times faster, and no longer slows down as the record grows.
 
-Measured on the NPU and CPU of one AI PC, four Covalent language models. Baseline: the same scheduler before the fix, same machine, same day. NPU job time measured with record-keeping on and off.
+2,000 scheduled jobs, with the decision log growing from 20 to 2,020 lines, on a 4-core server processor. Baseline: the previous main version (Chip Layer 4.4), same machine, same jobs.
 
-One machine, one evening of runs. This makes each decision cheaper; it does not by itself make the scheduler choose better chips, which is still being tested.
+Measures the scheduler's own record-keeping on a 4-core server processor with stand-in chips, not the AI models or the chips.
 
-[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
 
-#### Extra time added to each NPU job by record-keeping (milliseconds, lower is better)
+#### Record-keeping time per scheduled job, median (milliseconds, lower is better)
 
-Before the fixabout 31 ms extra per job
+Previous main version (4.4)re-reads its whole log every job
 
-31.0%
+4.05 ms
 
-After the fixabout 1 ms extra per job
+First audit buildlog read once, but opened twice per job
 
-1.0%
+0.17 ms
 
-**Keep the logbook open** The record file is opened once and kept open, instead of being opened twice for every job.
+Main version now (4.5)log kept open, shared safely
 
-**Remember what was just written** The scheduler keeps its own newest entries in memory rather than reading them back from the file.
+0.15 ms
 
-**Share safely** The chips' timing notes are shared under a lock, which removed a crash seen when two chips worked at once.
+**Read once** The decision log is read once at start, not on every job.
+
+**Keep it open** The log file stays open, so no time is spent opening it again.
+
+**Share safely** Chips running side by side share their timing notes under a lock.
 
 ## Earlier front pages
+
+Sunday, December 20, 2026
+
+Real test · NPU
+
+### [Covalent's chip scheduler now keeps its records in about 1 ms per job, down from 31 ms](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
+
+Writing down each decision used to take longer than the job itself. After a fix found in a live run, record-keeping adds about one millisecond to each job on the NPU. [Read the story →](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html)
 
 Thursday, December 17, 2026
 
