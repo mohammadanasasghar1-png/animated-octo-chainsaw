@@ -1768,6 +1768,14 @@ Main version now (4.5)log kept open, shared safely
 
 ## Earlier front pages
 
+Monday, December 21, 2026
+
+Real test · public benchmark
+
+### [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes.html)
+
+On the text task of Long Range Arena, a standard test of reading long inputs, Ripple scored 78.3% and Lattice 72.3%. A transformer given the same 30 minutes on the same processor scored 58.5%. [Read the story →](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes.html)
+
 Sunday, December 20, 2026
 
 Real test · NPU
@@ -2252,6 +2260,208 @@ Real test: measured, not simulated. Every number names what it is compared again
 ## More from this front page
 
 - [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Tuesday, December 22, 2026
+
+---
+
+# Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark
+
+> Given the same 30 minutes on the same processor, Covalent's Ripple model classified 78.3% of long movie reviews correctly on a standard benchmark, compared with 58.5% for a transformer of similar size.
+
+Source: https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes.html  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines.html)  › Monday, December 21, 2026 › Real test · public benchmark
+
+Real test · public benchmark
+
+**Covalent**  · 8:20 PM ET, Monday, December 21, 2026 (New York) · 2 min read
+
+## Abstract
+
+Small AI models that run on the NPU of an AI PC must learn quickly and read long inputs cheaply, and the standard design, the transformer, grows slow as inputs get longer because every letter looks at every other letter. Long Range Arena is the standard public test of this ability. Covalent ran its two smallest designs, Ripple and Lattice, on three standard benchmarks with time held constant: every model, including a transformer of similar size, got the same 30 minutes on one processor core. On the Long Range Arena text task, Ripple classified 78.3% of movie reviews correctly and Lattice 72.3%, compared with 58.5% for the transformer, which completed only 307 training steps in the time Ripple completed 845. On enwik8, a standard compression test of Wikipedia text, Ripple needed 2.12 bits per letter, compared with 2.20 for the transformer and 2.39 for the xz compressor. On ListOps, a test of nested arithmetic, no model beat guessing in 30 minutes. Within a fixed time budget, the Ripple design learns more per minute than a transformer of its size.
+
+Covalent's Ripple model classified 78.3% of 5,000 long movie reviews correctly on the text task of Long Range Arena, a public benchmark for reading long inputs, after 30 minutes of training. A transformer of similar size, trained for the same 30 minutes on the same processor, reached 58.5%. Covalent's smaller Lattice model, with a quarter of Ripple's weights, reached 72.3%.
+
+| Standard benchmark, 30 minutes each | Ripple | Lattice | Transformer |
+|---|---|---|---|
+| Long Range Arena text (accuracy, higher is better) | 78.3% | 72.3% | 58.5% |
+| enwik8 (bits per letter, lower is better) | 2.12 | 2.54 | 2.20 |
+| ListOps (accuracy; guessing = 17.7%) | 17.7% | 16.3% | 16.8% |
+| Weights (size), text task | 433 thousand | 100 thousand | 695 thousand |
+
+## Why time was held constant
+
+Covalent compares models on a fixed time budget, because time and electricity are what a chip owner pays for. In 30 minutes Ripple completed 845 training steps and the transformer 307: the transformer spends more of each minute comparing every letter with every other letter. That is the gap the benchmark measures, and the reason Covalent's designs exist.
+
+## The other two benchmarks
+
+On enwik8, the first million letters of a standard Wikipedia test set, Ripple predicted the next letter well enough to need 2.12 bits per letter, compared with 2.20 for the transformer. Ordinary file compressors on the same text need 2.39 (xz) and 2.91 (gzip). Lattice, the smallest model, needed 2.54. On ListOps, which asks for the answer to nested sums and minimums, all three models stayed at guessing level after 30 minutes; nobody learned it.
+
+## How fair was it
+
+These runs used a standard server processor. Reviews were cut to 1,024 letters instead of the official 4,000 and scored on a 5,000-review subset, and ListOps was generated with the published recipe rather than taken from the released file, so the scores are not comparable to published leaderboards, where the best systems reach about 90% on the text task after hours on large graphics chips. Each model ran once, and during the text task other jobs shared the machine. The comparison that holds is the one inside this run: same time, same processor, same data.
+
+### Key numbers
+
+Ripple, text task
+
+78.3%
+
+Lattice, text task
+
+72.3%
+
+Transformer, same 30 minutes
+
+58.5%
+
+Training steps in 30 min, Ripple vs transformer
+
+845 and 307
+
+Ripple on enwik8
+
+2.12 bits per letter
+
+### Words used here
+
+Long Range Arena
+
+A public set of benchmarks, from 2020, for models that read long inputs.
+
+Transformer
+
+The standard design behind most AI models today.
+
+enwik8
+
+A standard test: predict the next letter of Wikipedia text.
+
+Bits per letter
+
+How much space the model needs per letter; lower means it predicts better.
+
+Weights
+
+The numbers a model learns; a rough measure of its size.
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids.html) 8:20 PM ET · 1 min read
+- [Four copies of a Covalent model on four cores now keep 85% of a straight four-fold gain, up from 24%](https://covalentnpu.com/story-2026-12-21-four-copies-85-percent.html) 8:20 PM ET · 1 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Monday, December 21, 2026
+
+---
+
+# Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42
+
+> A new version of Covalent's grid solver gives certified answers on 57 of 65 public test grids, up from 42 the version before.
+
+Source: https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids.html  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines.html)  › Monday, December 21, 2026 › Real test · public benchmark
+
+Real test · public benchmark
+
+**Covalent**  · 8:20 PM ET, Monday, December 21, 2026 (New York) · 1 min read
+
+## Abstract
+
+Power-grid operators must find the cheapest way to meet demand every hour, and public test libraries such as PGLib-OPF let any solver be checked on the same grids. The previous version of Covalent's grid solver refused many large grids because their values fell outside the range its tiles handle. Covalent presents version 4.2, which rescales such grids automatically before solving. On the 65 PGLib-OPF typical cases up to 30,000 points, it now returns a certified answer equal to the standard HiGHS solver on 57 grids, compared with 42 for version 4.1, with the largest difference in cost below one part in 100 billion. Solved once from scratch, it was faster than single-thread HiGHS on 18 of the 35 grids with 2,000 points or more (median 1.18 times) and slower on all 22 smaller grids.
+
+Version 4.2 of Covalent's grid solver returned certified answers on 57 of 65 grids in PGLib-OPF, the standard public library of power-grid test cases, compared with 42 for version 4.1. Every certified answer matched the cost found by HiGHS, a standard open-source solver, to within one part in 100 billion.
+
+Eight grids remain: six large French grids still fall outside the solver's range, one fails while it is being set up, and one, with 8,387 points, ends unsolved. Solved once from scratch on a server processor, version 4.2 was faster than single-thread HiGHS on 18 of the 35 grids with 2,000 points or more, with a median of 1.18 times, and slower on every smaller grid.
+
+### Key numbers
+
+Certified grids, version 4.2
+
+57 of 65
+
+Certified grids, version 4.1
+
+42 of 65
+
+Largest grid tested
+
+30,000 points
+
+### Words used here
+
+PGLib-OPF
+
+A public library of power-grid test cases used to compare solvers.
+
+HiGHS
+
+A widely used open-source solver, the reference here.
+
+Certified
+
+Comes with a proof that no cheaper answer exists.
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes.html) 8:20 PM ET · 2 min read
+- [Four copies of a Covalent model on four cores now keep 85% of a straight four-fold gain, up from 24%](https://covalentnpu.com/story-2026-12-21-four-copies-85-percent.html) 8:20 PM ET · 1 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Monday, December 21, 2026
+
+---
+
+# Four copies of a Covalent model on four cores now keep 85% of a straight four-fold gain, up from 24%
+
+> A change in how Covalent's models share processor cores lifted four copies on four cores from 24% to 85% of a straight four-fold gain.
+
+Source: https://covalentnpu.com/story-2026-12-21-four-copies-85-percent.html  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines.html)  › Monday, December 21, 2026 › Real test · scaling
+
+Real test · scaling
+
+**Covalent**  · 8:20 PM ET, Monday, December 21, 2026 (New York) · 1 min read
+
+## Abstract
+
+A model that is cheap per question only pays off if it can be multiplied: four copies on four cores should answer four times as many questions. Covalent's scaling test found that its copies were sharing one pool of cores, so four copies kept only 24% of that four-fold gain. Covalent presents a thread budget that gives each copy its own core. On 960 questions, four copies of the Ripple language model now keep 85% of a straight four-fold gain, answering 2,553 questions a second compared with 1,602 before, and four copies of Lattice keep 90% (960 a second, up from 706).
+
+Four copies of Covalent's Ripple language model now answer 2,553 questions a second on a four-core processor, 1.6 times the 1,602 they managed when all copies shared one pool of cores. That is 85% of a straight four-fold gain, up from 24%. For Lattice the figure is 90%, at 960 questions a second, up from 706.
+
+The old setup let every copy use every core, so the copies spent their time waiting on each other. Giving each copy one core of its own removed the queue. Splitting the cores evenly among copies gave almost the same result. One run, best of five rounds, on a 4-core server processor.
+
+### Key numbers
+
+Share of a four-fold gain, before
+
+24%
+
+After, Ripple / Lattice
+
+85% / 90%
+
+Ripple, questions a second
+
+1,602 to 2,553
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes.html) 8:20 PM ET · 2 min read
+- [Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids.html) 8:20 PM ET · 1 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Monday, December 21, 2026
 
 ---
 

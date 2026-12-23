@@ -53,6 +53,14 @@ Main version now (4.5)log kept open, shared safely
 
 ## Earlier front pages
 
+Monday, December 21, 2026
+
+Real test · public benchmark
+
+### [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes.html)
+
+On the text task of Long Range Arena, a standard test of reading long inputs, Ripple scored 78.3% and Lattice 72.3%. A transformer given the same 30 minutes on the same processor scored 58.5%. [Read the story →](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes.html)
+
 Sunday, December 20, 2026
 
 Real test · NPU
