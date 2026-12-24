@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Tuesday, December 22, 2026
+Wednesday, December 23, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -13,45 +13,49 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Tuesday, December 22, 2026** Today's front page · times are New York time
+**Wednesday, December 23, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-8:20 PM ETReal test · scheduler
+8:20 PM ETReal test · AI PC
 
-## [Covalent's main library now records each scheduling decision in 0.15 ms, down from 4.0 ms](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
+## [Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
 
-An internal audit of Covalent's own software found where the scheduler wasted time. The fixes are now in the main version of the library, with new tests that run eight threads at once.
+Each job was one long input, about the length of a long email, and one answer. Ripple finished a job in 1.75 ms; a transformer of comparable size took 6.40 ms. On the NPU, Ripple used 52.6 mJ per job against 81.1 mJ.
 
-The scheduler is the part of Covalent's software that sends each job to a chip and writes the decision down. Writing it down is now about 27 times faster, and no longer slows down as the record grows.
+Think of a job as reading a long email and answering one question about it. Covalent's design got through each job about four times as quickly, and on the NPU used about a third less energy, than the standard design behind most AI models.
 
-2,000 scheduled jobs, with the decision log growing from 20 to 2,020 lines, on a 4-core server processor. Baseline: the previous main version (Chip Layer 4.4), same machine, same jobs.
+Measured on one AI PC with CPU, GPU and NPU. Baseline: a standard transformer, each model on its own fastest chip for time (Ripple on the GPU, transformer on the NPU) and both on the NPU for energy. Untrained models: speed and energy only.
 
-Measures the scheduler's own record-keeping on a 4-core server processor with stand-in chips, not the AI models or the chips.
+This compares how fast and how frugally each design does a job, not how good its answers are: both models were untrained. On short, text-message-sized jobs the two designs are about even.
 
-[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
 
-#### Record-keeping time per scheduled job, median (milliseconds, lower is better)
+#### Time per long-email-sized job, each design on its fastest chip (milliseconds, lower is better)
 
-Previous main version (4.4)re-reads its whole log every job
+Transformer (on the NPU)the standard design
 
-4.05 ms
+6.40 ms
 
-First audit buildlog read once, but opened twice per job
+Ripple (on the GPU)Covalent
 
-0.17 ms
+1.75 ms
 
-Main version now (4.5)log kept open, shared safely
+**Same job** Every model read the same long input and gave one answer, over and over, on the same machine.
 
-0.15 ms
+**Best chip each** For time, each model ran on whichever chip was fastest for it. For energy, both ran on the NPU.
 
-**Read once** The decision log is read once at start, not on every job.
-
-**Keep it open** The log file stays open, so no time is spent opening it again.
-
-**Share safely** Chips running side by side share their timing notes under a lock.
+**Speed, not quality** Both models were untrained, so the test measures the cost of doing the job, not the answer.
 
 ## Earlier front pages
+
+Tuesday, December 22, 2026
+
+Real test · scheduler
+
+### [Covalent's main library now records each scheduling decision in 0.15 ms, down from 4.0 ms](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
+
+An internal audit of Covalent's own software found where the scheduler wasted time. The fixes are now in the main version of the library, with new tests that run eight threads at once. [Read the story →](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html)
 
 Monday, December 21, 2026
 
