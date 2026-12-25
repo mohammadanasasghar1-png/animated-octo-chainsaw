@@ -55,6 +55,28 @@ Coin flipguessing
 
 **On less energy** About 1.5 times less energy per long job on the NPU.
 
+10:00 PM ETReal test · grid congestion
+
+### [Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
+
+On a public 1,576-bus grid, the same processor went from 1.86 to 0.108 milliseconds per case and landed 5.5 times closer to the best possible answer. On the NPU, the solver beat the AI PC's graphics chip at every grid size tested.
+
+#### Time per congestion case, 1,576-bus grid, same processor (1,080 cases, best of 5)
+
+Before: every line checkedall 2,427 line limits
+
+1.86 ms
+
+After: only lines that can overload132 line limits
+
+0.108 ms
+
+Busy power lines force grid operators to switch on costlier, dirtier plants. Covalent's solver now settles 1,080 what-if cases in about a tenth of a second, and proves how close each answer is to the best one.
+
+This times Covalent's own solving step on the phase-shifter task Google DeepMind described in December 2026. It is not a head-to-head with Google's model, whose test cases are not public. The processor stayed faster than the NPU on the trimmed problems.
+
+[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
+
 ## Earlier front pages
 
 Wednesday, December 23, 2026
