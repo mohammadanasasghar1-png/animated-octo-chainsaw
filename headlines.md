@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Thursday, December 24, 2026
+Friday, December 25, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -13,71 +13,49 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Thursday, December 24, 2026** Today's front page · times are New York time
+**Friday, December 25, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-8:20 PM ETReal test · public benchmark
+3:15 AM ETReal test · electricity markets
 
-## [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
+## [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)
 
-Given the same training, Ripple judged 83.6% of 25,000 unseen movie reviews correctly against 63.9% for a transformer, ran 3.7 times faster on an AI PC and used about 1.5 times less energy on the NPU.
+The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work.
 
-Long reading jobs, such as judging a long email, are what the transformer was built for. Among small models of the same size, Covalent's designs get more answers right, sooner, on less energy.
+A state deciding when to sell power is like a household with a full pantry: selling food next door makes sense at noon, but not if it must buy dinner back at a higher price.
 
-Baseline: a standard transformer of comparable size. Accuracy: Long Range Arena text task, 1,024-character IMDb reviews, 25,000 unseen test reviews, same 22,500 training reviews for every model, average of 3 runs, server processor. Speed and energy: one AI PC, each model on its fastest chip for time, both on the NPU for energy.
+Baseline: the open-source solver HiGHS starting from scratch each hour, on the processor of the same AI PC. Covalent’s time covers the NPU and the exact finish on the main processor. Median week, full year of 2019 French demand, public 9,241-point test grid.
 
-A weight class, not an open contest: these are small models of equal size. Reviews were cut to 1,024 characters, not the official 4,000. The edge grows with the length of the job; on text-message-sized jobs the designs are about even.
+Nevada’s figures come from public filings and federal data. The speed test used French demand on a public test grid, not Nevada’s grid.
 
-[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)
 
-#### Unseen movie reviews judged correctly at equal training (25,000 test reviews, average of 3 runs)
+#### Time for one week of hourly schedules, 9,241-point grid (median over a full year)
 
-Ripple (Covalent)433 thousand weights
+CovalentNPU with exact finish
 
-83.6%
+2.8 s
 
-Lattice (Covalent)100 thousand weights
+HiGHSfrom scratch each hour
 
-82.6%
+49 s
 
-Transformer695 thousand weights
+**Whose cost** Each state answers to its own residents, not to the whole region.
 
-63.9%
+**Which hour** A sale that lowers bills at noon can raise them in the evening.
 
-Coin flipguessing
-
-50.0%
-
-**More right** At equal training, 84 in 100 reviews judged right, against 64 for the transformer.
-
-**Sooner** 3.7 times faster per long job on an AI PC; up to 9.4 times on longer jobs on a server.
-
-**On less energy** About 1.5 times less energy per long job on the NPU.
-
-10:00 PM ETReal test · grid congestion
-
-### [Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
-
-On a public 1,576-bus grid, the same processor went from 1.86 to 0.108 milliseconds per case and landed 5.5 times closer to the best possible answer. On the NPU, the solver beat the AI PC's graphics chip at every grid size tested.
-
-#### Time per congestion case, 1,576-bus grid, same processor (1,080 cases, best of 5)
-
-Before: every line checkedall 2,427 line limits
-
-1.86 ms
-
-After: only lines that can overload132 line limits
-
-0.108 ms
-
-Busy power lines force grid operators to switch on costlier, dirtier plants. Covalent's solver now settles 1,080 what-if cases in about a tenth of a second, and proves how close each answer is to the best one.
-
-This times Covalent's own solving step on the phase-shifter task Google DeepMind described in December 2026. It is not a head-to-head with Google's model, whose test cases are not public. The processor stayed faster than the NPU on the trimmed problems.
-
-[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
+**Which market** The same four questions fit Nevada, California, New York, Massachusetts and Texas.
 
 ## Earlier front pages
+
+Thursday, December 24, 2026
+
+Real test · public benchmark
+
+### [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
+
+Given the same training, Ripple judged 83.6% of 25,000 unseen movie reviews correctly against 63.9% for a transformer, ran 3.7 times faster on an AI PC and used about 1.5 times less energy on the NPU. [Read the story →](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)  [Also that day: grid solver clears congestion cases 17 times faster →](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
 
 Wednesday, December 23, 2026
 

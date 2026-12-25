@@ -1720,7 +1720,7 @@ Patent detail is not on this site. The method is described only as far as the pu
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Thursday, December 24, 2026
+Friday, December 25, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -1728,71 +1728,49 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Thursday, December 24, 2026** Today's front page · times are New York time
+**Friday, December 25, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-8:20 PM ETReal test · public benchmark
+3:15 AM ETReal test · electricity markets
 
-## [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
+## [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)
 
-Given the same training, Ripple judged 83.6% of 25,000 unseen movie reviews correctly against 63.9% for a transformer, ran 3.7 times faster on an AI PC and used about 1.5 times less energy on the NPU.
+The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work.
 
-Long reading jobs, such as judging a long email, are what the transformer was built for. Among small models of the same size, Covalent's designs get more answers right, sooner, on less energy.
+A state deciding when to sell power is like a household with a full pantry: selling food next door makes sense at noon, but not if it must buy dinner back at a higher price.
 
-Baseline: a standard transformer of comparable size. Accuracy: Long Range Arena text task, 1,024-character IMDb reviews, 25,000 unseen test reviews, same 22,500 training reviews for every model, average of 3 runs, server processor. Speed and energy: one AI PC, each model on its fastest chip for time, both on the NPU for energy.
+Baseline: the open-source solver HiGHS starting from scratch each hour, on the processor of the same AI PC. Covalent’s time covers the NPU and the exact finish on the main processor. Median week, full year of 2019 French demand, public 9,241-point test grid.
 
-A weight class, not an open contest: these are small models of equal size. Reviews were cut to 1,024 characters, not the official 4,000. The edge grows with the length of the job; on text-message-sized jobs the designs are about even.
+Nevada’s figures come from public filings and federal data. The speed test used French demand on a public test grid, not Nevada’s grid.
 
-[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)
 
-#### Unseen movie reviews judged correctly at equal training (25,000 test reviews, average of 3 runs)
+#### Time for one week of hourly schedules, 9,241-point grid (median over a full year)
 
-Ripple (Covalent)433 thousand weights
+CovalentNPU with exact finish
 
-83.6%
+2.8 s
 
-Lattice (Covalent)100 thousand weights
+HiGHSfrom scratch each hour
 
-82.6%
+49 s
 
-Transformer695 thousand weights
+**Whose cost** Each state answers to its own residents, not to the whole region.
 
-63.9%
+**Which hour** A sale that lowers bills at noon can raise them in the evening.
 
-Coin flipguessing
-
-50.0%
-
-**More right** At equal training, 84 in 100 reviews judged right, against 64 for the transformer.
-
-**Sooner** 3.7 times faster per long job on an AI PC; up to 9.4 times on longer jobs on a server.
-
-**On less energy** About 1.5 times less energy per long job on the NPU.
-
-10:00 PM ETReal test · grid congestion
-
-### [Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
-
-On a public 1,576-bus grid, the same processor went from 1.86 to 0.108 milliseconds per case and landed 5.5 times closer to the best possible answer. On the NPU, the solver beat the AI PC's graphics chip at every grid size tested.
-
-#### Time per congestion case, 1,576-bus grid, same processor (1,080 cases, best of 5)
-
-Before: every line checkedall 2,427 line limits
-
-1.86 ms
-
-After: only lines that can overload132 line limits
-
-0.108 ms
-
-Busy power lines force grid operators to switch on costlier, dirtier plants. Covalent's solver now settles 1,080 what-if cases in about a tenth of a second, and proves how close each answer is to the best one.
-
-This times Covalent's own solving step on the phase-shifter task Google DeepMind described in December 2026. It is not a head-to-head with Google's model, whose test cases are not public. The processor stayed faster than the NPU on the trimmed problems.
-
-[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
+**Which market** The same four questions fit Nevada, California, New York, Massachusetts and Texas.
 
 ## Earlier front pages
+
+Thursday, December 24, 2026
+
+Real test · public benchmark
+
+### [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
+
+Given the same training, Ripple judged 83.6% of 25,000 unseen movie reviews correctly against 63.9% for a transformer, ran 3.7 times faster on an AI PC and used about 1.5 times less energy on the NPU. [Read the story →](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)  [Also that day: grid solver clears congestion cases 17 times faster →](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
 
 Wednesday, December 23, 2026
 
@@ -2204,6 +2182,117 @@ Every multiple names its baseline. When a stronger baseline arrives, the older r
 Each application keeps its own numbers: power grids, outage screening, battery scheduling and markets are never mixed.
 
 [See the Results](https://covalentnpu.com/results.html)
+
+---
+
+# Cheapest for Whom? Four Questions Behind Every Electricity Market
+
+> The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work.
+
+Source: https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines.html)  › Friday, December 25, 2026 › Real test · electricity markets
+
+Real test · electricity markets
+
+**Covalent**  · 3:15 AM ET, Friday, December 25, 2026 (New York) · 3 min read
+
+## Abstract
+
+Electricity crosses state lines, but the people who pay for it live on one side of them. A schedule that is cheapest for a whole region can still be the wrong one for a single state, because power sold to a neighbor, a full transmission line or a battery emptied too early changes what local residents pay. Covalent presents a way to describe any electricity market with four questions: the goal, local power, trading with neighbors, and battery timing. The answers set up hourly scheduling problems of the kind Covalent’s software solves on the NPU, the low-power AI chip in new computers, with an exact finish on the main processor. On a full year of French demand, one week of hourly schedules for a 9,241-point grid took 2.8 seconds, compared with 49 seconds for the open-source solver HiGHS starting from scratch each hour. Nevada shows how the four questions work.
+
+## The goal decides the answer
+
+Every market has to say whose cost counts. Nevada’s regulators answer to Nevadans, not to the western grid as a whole.
+
+That goal is under pressure. NV Energy, the state’s main utility, reports [about 22 gigawatts of data-center inquiries and about 6 gigawatts of signed agreements](https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf) . The first question is how to serve that growth without passing its cost to households.
+
+## Local power: where matters as much as how much
+
+Nevada [generated 45.5 terawatt-hours in 2024 and sold 40.7](https://www.eia.gov/electricity/state/nevada)  to customers in the state, with natural gas as its largest source. On paper, it makes enough.
+
+The map tells a different story. NV Energy describes its northern system as [“import-constrained”](https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-6.pdf) : the lines into it are limited. A cheap plant on the wrong side of a full line does not lower anyone’s bill.
+
+## Trading: a good sale in one hour is a bad one in the next
+
+In April 2026, Nevada approved NV Energy’s plan to [join California’s day-ahead market](https://www.utilitydive.com/news/nevada-puc-nv-energy-caiso-edam-day-ahead-market/816690/) , starting in fall 2028. The utility estimates benefits of about $93.1 million a year.
+
+That is a yearly total, and power is scheduled by the hour. Selling spare solar at noon can bring money home. Selling the same amount during a hot evening can mean buying it back at a higher price.
+
+## Batteries: the hour is the product
+
+NV Energy’s 2026 plan includes [about 5,405 megawatts of batteries](https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf) . They fill on cheap midday solar and empty in the evening, when [Las Vegas peaks on hot days and California also pays for power](https://newsletter.cleanview.co/p/how-nevada-became-one-of-americas) .
+
+A battery can sell each stored unit only once. Holding it for Las Vegas or selling it to California is a new decision every hour, and it depends on the answers to the first three questions.
+
+## Four questions, one calculation
+
+The four answers describe one schedule: who generates, what crosses the border and what each battery does, hour by hour. Covalent has measured the two building blocks, power schedules across a grid and battery schedules.
+
+Exact: across 25,200 hourly power schedules built on French demand, on grids of up to 9,241 points, every solvable hour matched HiGHS. In the other six, Covalent proved that no valid schedule exists.
+
+Efficient: in a separate battery test on generated prices, the NPU used 2.5 times less energy per schedule than the main processor, at 0.7 times the speed.
+
+## The same questions in other markets
+
+The questions stay the same and the answers change. The last column divides power generated in the state by power sold there; well below 1 means the state leans on imports.
+
+| Market | Question that matters most | Average price, 2024 (¢/kWh) | Generated ÷ sold |
+|---|---|---|---|
+| Nevada | Where new power can be delivered | 11.47 | 1.12 |
+| California | When batteries charge and discharge | 27.04 | 0.87 |
+| New York | How to move power to where people live | 19.66 | 0.92 |
+| Massachusetts | When to import | 23.94 | 0.42 |
+| Texas | How to balance inside the state | 9.79 | 1.12 |
+
+Prices are averages across all customers. Source: [EIA, 2024 data](https://www.eia.gov/electricity/state/) .
+
+The cheapest schedule is not one answer. It depends on who is asking.
+
+### Key numbers
+
+One week of schedules, 9,241-point grid
+
+2.8 seconds
+
+HiGHS from scratch each hour
+
+49 seconds
+
+Hourly schedules checked
+
+25,200
+
+Battery energy on the NPU
+
+2.5x less
+
+### Words used here
+
+Day-ahead market
+
+Where power for tomorrow is bought and sold, hour by hour.
+
+Import-constrained
+
+Not enough line capacity to bring in more power.
+
+HiGHS
+
+A widely used open-source solver for scheduling problems.
+
+NPU
+
+The low-power AI chip in new computers.
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Friday, December 25, 2026
 
 ---
 

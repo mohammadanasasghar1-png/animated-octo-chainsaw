@@ -37,6 +37,7 @@ Every number on the site names its baseline (what it was compared with) and is l
 
 ## Articles
 
+- [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.md): The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work.
 - [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.md): Among small AI models of the same size, Covalent's Ripple design gets more long reading jobs right, finishes them faster and uses less energy than a transformer.
 - [Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.md): Covalent's grid solver now skips the power lines that cannot reach their limit, which made each congestion case 17 times faster on the same processor and brought its proven answer 5.5 times closer to the best one.
 - [Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.md): On one AI PC, Covalent's Ripple design finished each long-email-sized job in 1.75 ms against 6.40 ms for a transformer, and on the NPU used 52.6 mJ per job against 81.1 mJ.
