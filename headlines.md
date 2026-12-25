@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Wednesday, December 23, 2026
+Thursday, December 24, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -13,41 +13,57 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Wednesday, December 23, 2026** Today's front page · times are New York time
+**Thursday, December 24, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-8:20 PM ETReal test · AI PC
+8:20 PM ETReal test · public benchmark
 
-## [Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
+## [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
 
-Each job was one long input, about the length of a long email, and one answer. Ripple finished a job in 1.75 ms; a transformer of comparable size took 6.40 ms. On the NPU, Ripple used 52.6 mJ per job against 81.1 mJ.
+Given the same training, Ripple judged 83.6% of 25,000 unseen movie reviews correctly against 63.9% for a transformer, ran 3.7 times faster on an AI PC and used about 1.5 times less energy on the NPU.
 
-Think of a job as reading a long email and answering one question about it. Covalent's design got through each job about four times as quickly, and on the NPU used about a third less energy, than the standard design behind most AI models.
+Long reading jobs, such as judging a long email, are what the transformer was built for. Among small models of the same size, Covalent's designs get more answers right, sooner, on less energy.
 
-Measured on one AI PC with CPU, GPU and NPU. Baseline: a standard transformer, each model on its own fastest chip for time (Ripple on the GPU, transformer on the NPU) and both on the NPU for energy. Untrained models: speed and energy only.
+Baseline: a standard transformer of comparable size. Accuracy: Long Range Arena text task, 1,024-character IMDb reviews, 25,000 unseen test reviews, same 22,500 training reviews for every model, average of 3 runs, server processor. Speed and energy: one AI PC, each model on its fastest chip for time, both on the NPU for energy.
 
-This compares how fast and how frugally each design does a job, not how good its answers are: both models were untrained. On short, text-message-sized jobs the two designs are about even.
+A weight class, not an open contest: these are small models of equal size. Reviews were cut to 1,024 characters, not the official 4,000. The edge grows with the length of the job; on text-message-sized jobs the designs are about even.
 
-[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
+[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
 
-#### Time per long-email-sized job, each design on its fastest chip (milliseconds, lower is better)
+#### Unseen movie reviews judged correctly at equal training (25,000 test reviews, average of 3 runs)
 
-Transformer (on the NPU)the standard design
+Ripple (Covalent)433 thousand weights
 
-6.40 ms
+83.6%
 
-Ripple (on the GPU)Covalent
+Lattice (Covalent)100 thousand weights
 
-1.75 ms
+82.6%
 
-**Same job** Every model read the same long input and gave one answer, over and over, on the same machine.
+Transformer695 thousand weights
 
-**Best chip each** For time, each model ran on whichever chip was fastest for it. For energy, both ran on the NPU.
+63.9%
 
-**Speed, not quality** Both models were untrained, so the test measures the cost of doing the job, not the answer.
+Coin flipguessing
+
+50.0%
+
+**More right** At equal training, 84 in 100 reviews judged right, against 64 for the transformer.
+
+**Sooner** 3.7 times faster per long job on an AI PC; up to 9.4 times on longer jobs on a server.
+
+**On less energy** About 1.5 times less energy per long job on the NPU.
 
 ## Earlier front pages
+
+Wednesday, December 23, 2026
+
+Real test · AI PC
+
+### [Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
+
+Each job was one long input, about the length of a long email, and one answer. Ripple finished a job in 1.75 ms; a transformer of comparable size took 6.40 ms. On the NPU, Ripple used 52.6 mJ per job against 81.1 mJ. [Read the story →](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
 
 Tuesday, December 22, 2026
 

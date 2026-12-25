@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pound for pound, Covalent&#x27;s small AI designs out-read a same-size transformer on long reading jobs · Covalent</title>
+<meta name="description" content="Among small AI models of the same size, Covalent&#x27;s Ripple design gets more long reading jobs right, finishes them faster and uses less energy than a transformer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* tokens. --u = one "1440 pixel" (the site scales every size with window width); --m = one "375 pixel" on phones */
+:root{--u:clamp(.25px,calc(100vw / 1440),1.34px);--m:clamp(1px,calc(100vw / 375),1.5px);
+ --black:#070707;--panel:#0a0d12;--card:#151a22;--card-line:#1d2630;--hair:#1d2630;
+ --sub:#bfc6ce;--label:#8d98a6;--stat:#bfc6ce;--foot:#8d98a6;--cap:#8d98a6;
+ --blue:#1a74bf;--rule:#1a74bf;--g1:#acd0f4;--g2:#5da1e6;--hi1:#0e2a4a;
+ --light1:#e9edf1;--light2:#d5dae0;--dark-ink:#070707;--dark-sub:#2d2925;--footer:#1d2630;--slate:#1d2630;
+ --fig-bg:#0a0d12;--fig-cell:#121a24;--fig-a:#5da1e6;--fig-b:#acd0f4;--fig-deep:#0e2a4a;--fig-hot:#e8a23a;--fig-ink:#bfc6ce;--fig-line:#2a3340}
+.t-dark{color-scheme:dark;--bg:#070707;--ink:#ffffff;--nav:#070707;--head:initial;--sub:#bfc6ce;--label:#8d98a6;--cap:#8d98a6;--fig-bg:#0a0d12;--fig-cell:#121a24;--fig-deep:#0e2a4a;--fig-ink:#bfc6ce;--fig-line:#2a3340;--font:"Noto Sans SC","Source Sans 3","Segoe UI",sans-serif}
+.t-light{color-scheme:light;--bg:#f5f6f7;--ink:#2d2925;--head:#2d2925;--nav:#1d2630;--font:"Roboto Flex","Roboto","Segoe UI",Arial,sans-serif;
+ --sub:#2d2925;--label:#6f7984;--cap:#6f7984;--fig-bg:#e9edf1;--fig-cell:#e9edf1;--fig-deep:#d6e7f9;--fig-ink:#3a4654;--fig-line:#bfc6ce}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--font);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,h4,p,dl,dd,dt,figure,ul,ol{margin:0}
+canvas{display:block;width:100%;aspect-ratio:16/9}
+.skip{position:absolute;left:-9999px}
+.pill{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:999px;background:var(--blue);color:#ffffff;border:1px solid var(--blue);cursor:pointer;font-family:inherit}
+.pill.ghost{background:transparent;border-color:#ffffff}
+.pill:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+.accent{font-weight:700;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:calc(1160*var(--u));margin:0 auto}          /* content width 1160 of 1440 */
+.scroll{overflow-x:auto}
+.ph{display:flex;align-items:center;justify-content:center;aspect-ratio:var(--r,16/9);width:100%;font-size:13px;letter-spacing:.04em;color:#6f7984;text-align:center;padding:8px;
+ background:repeating-linear-gradient(135deg,rgba(141,152,166,.16) 0 12px,rgba(141,152,166,.08) 12px 24px)}
+.t-light .ph{color:#6f7984}
+img.fill{display:block;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.btn{width:max(150px,calc(198*var(--u)));height:max(48px,calc(68*var(--u)));font-size:max(17px,calc(22.5*var(--u)))}   /* 198 x 68, 22.5 px */
+.btn.sm{width:max(140px,calc(195*var(--u)));height:max(44px,calc(61*var(--u)));font-size:max(16px,calc(19.5*var(--u)))} /* 195 x 61, 19.5 px (light pages) */
+@media(max-width:760px){.btn,.btn.sm{width:calc(130*var(--m));height:calc(38.5*var(--m));font-size:calc(13*var(--m))}}  /* phone: 135 x 40 at 390 */
+
+/* top bar: 65 px, fixed, mark left, up to 7 links centred, one pill right. Black on Revo 3, slate #1d2630 elsewhere */
+.nav{position:fixed;inset:0 0 auto 0;z-index:10;height:max(56px,calc(65*var(--u)));background:var(--nav);color:#ffffff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(16px,calc(144*var(--u)))}
+.nav .mark{font-weight:700;font-size:max(17px,calc(19*var(--u)));text-decoration:none;letter-spacing:.01em}
+.nav .links{display:flex;gap:max(18px,calc(36*var(--u)));overflow-x:auto;scrollbar-width:none}
+.nav .links a{flex:none;text-decoration:none;font-size:max(14px,calc(15*var(--u)));line-height:44px}
+.nav .links a:hover{color:var(--g1)}
+.nav .pill{flex:none;font-size:max(13.5px,calc(13.5*var(--u)));min-height:max(36px,calc(35*var(--u)));padding:0 max(18px,calc(22.5*var(--u)))}
+.nav .burger{display:none}
+main{padding-top:max(56px,calc(65*var(--u)))}
+@media(max-width:760px){   /* phone, measured: 52 px bar, mark left, menu icon right, links in a drop-down */
+ .nav{height:calc(50*var(--m));padding:0 calc(24*var(--m))}.nav .links,.nav>.pill{display:none}
+ .nav .burger{display:block;position:relative}
+ .nav .burger summary{list-style:none;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:4px;cursor:pointer}
+ .nav .burger summary::-webkit-details-marker{display:none}
+ .nav .burger summary i{display:block;width:24px;height:3px;background:#e9edf1}
+ .nav .menu{position:absolute;right:calc(-24*var(--m));top:calc(47*var(--m));width:100vw;background:var(--nav);padding:6px calc(24*var(--m)) 16px;border-top:1px solid rgba(255,255,255,.12)}
+ .nav .menu a{display:block;text-decoration:none;font-size:16px;line-height:46px;border-bottom:1px solid rgba(255,255,255,.1)}
+ main{padding-top:calc(50*var(--m))}
+}
+
+/* footer: slate #1d2630, four columns inside 1008 px, then a darker #1d2630 copyright bar */
+footer{background:var(--footer);padding:max(32px,calc(52.5*var(--u))) 0 0;color:#d5dae0;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.2fr .8fr 1fr 1fr;gap:max(20px,calc(30*var(--u)));padding:0 max(16px,calc(216*var(--u))) max(28px,calc(48*var(--u)))}
+footer h3{font-size:14px;font-weight:500;color:#ffffff;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:10px}
+footer a{display:block;text-decoration:none;line-height:32px}
+footer a:hover{color:var(--g1)}
+footer p{line-height:1.55;color:#bfc6ce}
+footer li{line-height:1.5;margin-bottom:6px;color:#bfc6ce}
+footer ul{list-style:none;padding:0;margin:0}
+footer .contacts{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}footer .contacts p{font-size:13px;line-height:2}
+footer .copy{text-align:center;color:#6f7984;font-size:14px;padding:18px 16px;background:#1d2630}
+@media(max-width:760px){   /* phone, measured: one column, 25 px side padding, 18 px bold column titles */
+ footer{padding-top:calc(26*var(--m))}
+ footer .cols{grid-template-columns:minmax(0,1fr);gap:calc(22*var(--m));padding:0 calc(24*var(--m)) calc(30*var(--m))}
+ footer h3{font-size:18px;font-weight:700;border-bottom:0;padding-bottom:4px}
+ footer a{line-height:38px;border-bottom:1px solid rgba(255,255,255,.1)}
+}
+
+/* section heading on light pages: 36 px / 600 #2d2925, optional blue eyebrow (12 px / 600, 1.8 px tracking), optional line, optional count badge */
+.band{padding:max(36px,calc(67.5*var(--u))) max(16px,calc(216*var(--u)));background:var(--band,transparent)}
+.band.white{--band:#ffffff}.band.tint{--band:#f5f6f7}.band.mint{--band:#e7f2f2}.band.lilac{--band:#e2e1ef}.band.night{--band:#121a24;color:#ffffff}
+.band>*+*:not(.shead){margin-top:max(18px,calc(30*var(--u)))}
+.shead{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:max(20px,calc(42*var(--u)))}
+.shead.c{justify-content:center;text-align:center}
+.shead h2{font-weight:600;font-size:max(26px,calc(36*var(--u)));line-height:1.15;color:var(--head,inherit)}
+.band.night .shead h2{color:#ffffff}
+.shead .eyebrow{font-size:13px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:var(--blue);margin-bottom:10.5px}
+.shead .sub{font-size:16px;color:#4a5563;margin-top:8px}
+.badge{flex:none;background:#e9edf1;color:#4a5563;font-size:13px;font-weight:500;padding:5px 12px;border-radius:24px}
+@media(max-width:760px){.band{padding:calc(36*var(--m)) calc(20*var(--m))}.shead{flex-direction:column;align-items:flex-start}.shead.c{align-items:center}.shead h2{font-size:calc(22*var(--m))}}
+
+/* short opener: dark band, words left + picture right, at most ~62% of the screen so the next section shows */
+.opener{background:#0a0d12;color:#ffffff;padding:calc(max(56px,calc(65*var(--u))) + max(24px,calc(44*var(--u)))) max(16px,calc(144*var(--u))) max(24px,calc(44*var(--u)))}
+.opener .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:max(24px,calc(64*var(--u)));align-items:center;max-width:calc(1152*var(--u));margin:0 auto}
+.opener .eyebrow{font-size:13px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:12px}
+.opener h1{font-weight:700;font-size:max(30px,calc(52*var(--u)));line-height:1.1;letter-spacing:-.01em}
+.opener .line{font-size:max(16px,calc(20*var(--u)));line-height:1.55;color:rgba(255,255,255,.82);margin-top:max(12px,calc(20*var(--u)))}
+.opener .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:max(18px,calc(32*var(--u)))}
+.opener .acts .pill{padding:12px 26px;font-size:16px;font-weight:600}
+.opener .acts .pill.ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#ffffff}
+.opener .tabs{display:flex;gap:18px;list-style:none;padding:0;margin-top:max(16px,calc(28*var(--u)));font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.opener .pic{position:relative;height:min(36vh,calc(360*var(--u)));min-height:200px;border-radius:6px;overflow:hidden;background:#0a0d12}
+.opener .pic canvas{width:100%;height:100%;aspect-ratio:auto}
+.opener .note{position:absolute;right:10px;bottom:8px;font-size:12px;color:rgba(255,255,255,.6)}
+@media(max-width:860px){.opener .in{grid-template-columns:minmax(0,1fr);gap:18px}.opener .pic{height:120px;min-height:0}.opener h1{font-size:28px}.opener .line{font-size:15px}.opener .acts .pill{padding:10px 18px;font-size:15px}.opener .tabs{display:none}}
+
+/* article list (blog): two columns of 375 px cards, 18 px apart; 1 px rgba(7,7,7,.5) border, 18 px padding; title 18 px / 600, text 15 px / 22.5, date 15 px */
+.alist{columns:2;column-gap:18px;max-width:768px;margin:0 auto;padding:max(24px,calc(45*var(--u))) 16px;text-align:left}
+.alist article{break-inside:avoid;border:1px solid rgba(7,7,7,.5);padding:18px;margin-bottom:18px;display:flex;flex-direction:column;gap:18px;color:#2d2925}
+.alist h3{font-size:18px;font-weight:600;line-height:1.2}.alist p{font-size:15px;line-height:1.5}
+.alist .date{border-top:1px solid rgba(7,7,7,.5);padding-top:12px}
+@media(max-width:760px){.alist{columns:1}}
+
+/* press card (newsroom): white, radius 3, shadow 0 13.5px 37.5px rgba(29,38,48,.1); left 42% a blue radial panel with the source name (39 px / 700),
+   right: source and date, a 25.5 px / 600 title, a 13.5 px / 600 blue link */
+.press{display:grid;grid-template-columns:42fr 58fr;background:#ffffff;border-radius:3px;box-shadow:0 13.5px 37.5px rgba(29,38,48,.1);text-decoration:none;color:#2d2925;text-align:left;max-width:calc(1008*var(--u));margin:0 auto}
+.press .pv{display:flex;flex-direction:column;justify-content:space-between;min-height:max(200px,calc(308*var(--u)));padding:max(20px,calc(36*var(--u)));color:#ffffff;background:radial-gradient(circle at 84% 15%,rgba(132,185,237,.8),rgba(7,7,7,0) 45%),linear-gradient(135deg,#0e3d6b,#1a74bf)}
+.press .pv b{font-size:max(26px,calc(39*var(--u)));font-weight:700;letter-spacing:-1.5px}.press .pv span{font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase}
+.press .pc{display:flex;flex-direction:column;justify-content:center;padding:max(20px,calc(42*var(--u))) max(18px,calc(48*var(--u)))}
+.press .meta{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#4a5563}.press .meta b{color:var(--blue)}
+.press h3{font-size:max(19px,calc(25.5*var(--u)));font-weight:600;line-height:1.28;margin:18px 0 max(16px,calc(30*var(--u)))}
+.press .more{font-size:13.5px;font-weight:600;color:var(--blue)}
+@media(max-width:760px){.press{grid-template-columns:minmax(0,1fr)}}
+
+</style>
+
+<style>
+.hl{max-width:calc(1240*var(--u));margin:0 auto;padding:calc(120*var(--u)) calc(40*var(--u)) calc(80*var(--u));color:var(--ink,#ffffff)}
+@media (max-width:760px){.hl{padding:calc(70*var(--m)) calc(16*var(--m)) calc(40*var(--m))}}
+.hl .mast{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:3px solid var(--blue);padding-bottom:12px;flex-wrap:wrap}
+.hl .mast h1,.hl .mast h2{margin:0;font-size:clamp(30px,calc(54*var(--u)),60px);letter-spacing:-.01em;line-height:1.05}
+.hl .mast .date{color:var(--sub);font-size:15px;text-align:right}
+@media (max-width:760px){.hl .mast .date{text-align:left}}
+.hl .mast .date b{display:block;color:var(--dark-ink);font-size:18px}
+.hl .idea{color:var(--label);font-size:15px;margin:12px 0 28px;max-width:860px}
+.hl .kick{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:600}
+.hl .time{font-size:12px;color:#e8a23a;font-weight:600;letter-spacing:.06em;margin-right:10px}
+.hl .lead{display:grid;grid-template-columns:1.15fr 1fr;gap:32px;border-bottom:1px solid var(--hair);padding-bottom:32px}
+@media (max-width:900px){.hl .lead{grid-template-columns:1fr}}
+.hl .lead h2{font-size:clamp(26px,calc(40*var(--u)),44px);line-height:1.12;margin:10px 0 14px}
+.hl .dek{color:var(--sub);font-size:18px;line-height:1.5;margin:0 0 14px}
+.hl .plain{font-size:15.5px;line-height:1.55;color:var(--sub);margin:0 0 12px}
+.hl .plain:before{content:"In plain words: ";color:var(--dark-ink);font-weight:600}
+.hl .base,.hl .cav{font-size:13.5px;line-height:1.5;color:var(--label);margin:8px 0 0;padding-left:10px;border-left:2px solid var(--hair)}
+.hl .cav{border-left-color:#e8a23a}
+.hl .panel{background:#ffffff;border:1px solid var(--light2);border-radius:10px;padding:20px;color:#070707}
+.hl .panel h4{margin:0 0 14px;font-size:14px;color:#2d2925;font-weight:600}
+.hl .bar{display:grid;grid-template-columns:minmax(120px,36%) 1fr 52px;gap:10px;align-items:center;margin:9px 0}
+.hl .bar .n{font-size:14px;line-height:1.25}
+.hl .bar .n small{display:block;color:#4a5563;font-size:11.5px}
+.hl .bar .t{background:var(--light1);border-radius:4px;height:24px}
+.hl .bar .f{height:100%;border-radius:4px;background:var(--blue)}
+.hl .bar .f.base{background:#8d98a6}
+.hl .bar .v{font-size:14px;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.hl .fam{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+@media (max-width:760px){.hl .fam{grid-template-columns:1fr}}
+.hl .fam div{border-top:2px solid var(--blue);padding-top:8px;font-size:13.5px;color:var(--sub);line-height:1.45}
+.hl .fam b{display:block;color:var(--dark-ink);font-size:15px;margin-bottom:4px}
+.hl .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:4px}
+@media (max-width:900px){.hl .grid{grid-template-columns:1fr}}
+.hl .story{padding:26px 26px 26px 0;border-bottom:1px solid var(--hair)}
+.hl .grid .story:nth-child(2n){padding-left:26px;padding-right:0;border-left:1px solid var(--hair)}
+@media (max-width:900px){.hl .grid .story:nth-child(2n){padding-left:0;border-left:0}}
+.hl .story h3{font-size:22px;line-height:1.22;margin:8px 0 10px}
+.hl .story .dek{font-size:15.5px}
+.hl table{width:100%;border-collapse:collapse;margin:6px 0 12px;font-size:14px}
+.hl th{color:var(--label);font-weight:500;text-align:right;padding:6px 8px;border-bottom:1px solid var(--hair)}
+.hl td{padding:7px 8px;border-bottom:1px solid var(--hair);text-align:right;font-variant-numeric:tabular-nums}
+.hl td:first-child,.hl th:first-child{text-align:left;color:var(--sub);padding-left:0}
+.hl td.us{color:var(--blue);font-weight:700}
+.hl .older{margin-top:56px}
+.hl .older h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--dark-sub);border-bottom:1px solid var(--hair);padding-bottom:10px;margin:0}
+.hl .day{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--hair)}
+@media (max-width:760px){.hl .day{grid-template-columns:1fr;gap:6px}}
+.hl .day .when{color:var(--label);font-size:14px}
+.hl .day h3{margin:6px 0 6px;font-size:18px;line-height:1.3;font-weight:500}
+.hl .day p{margin:0;color:var(--label);font-size:14px;line-height:1.5}
+.hl .day a{color:var(--blue)}
+.hl a.hd{color:inherit;text-decoration:none}.hl a.hd:hover{text-decoration:underline;text-decoration-color:var(--blue);text-underline-offset:4px}
+.hl a.more{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none}.hl a.more:hover{text-decoration:underline}
+.ar{max-width:calc(1160*var(--u));margin:0 auto;padding:calc(110*var(--u)) calc(40*var(--u)) calc(70*var(--u));display:grid;grid-template-columns:minmax(0,680px) 300px;gap:48px;justify-content:center}
+@media (max-width:1000px){.ar{grid-template-columns:1fr;padding:calc(70*var(--m)) calc(16*var(--m)) 40px}}
+.ar .crumb{grid-column:1/-1;font-size:13px;color:var(--label)}.ar .crumb a{color:var(--blue);text-decoration:none}
+.ar header.ah{grid-column:1/-1;border-bottom:1px solid var(--hair);padding-bottom:22px}
+.ar h1{font-size:clamp(30px,calc(50*var(--u)),52px);line-height:1.1;margin:10px 0 14px;max-width:900px;color:var(--dark-ink)}
+.ar .stand{font-size:20px;line-height:1.5;color:var(--dark-sub);max-width:820px;margin:0 0 16px}
+.ar .abs{max-width:820px;margin:20px 0 0;background:#ffffff;border:1px solid var(--light2);border-left:3px solid var(--blue);border-radius:8px;padding:14px 18px}
+.ar .abs h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin:0 0 6px;font-weight:600}
+.ar .abs p{font-size:17px;line-height:1.55;color:#2d2925;margin:0 0 6px}.ar .abs p b{color:var(--dark-ink)}
+.ar .by{font-size:13.5px;color:var(--label)}.ar .by b{color:var(--dark-ink);font-weight:600}
+.ar .body p{font-size:18px;line-height:1.7;color:#2d2925;margin:0 0 20px}
+.ar .body p:first-child::first-letter{font-size:3.1em;float:left;line-height:.9;margin:6px 8px 0 0;font-weight:700;color:var(--blue)}
+.ar .body h2{font-size:22px;margin:34px 0 12px;color:var(--dark-ink)}
+.ar .body .panel,.ar .body table{margin:8px 0 26px}
+.ar .body .note{border-left:3px solid #e8a23a;padding:10px 14px;background:#ffffff;font-size:16px;color:#2d2925}
+.ar .cats{margin:6px 0 26px}.ar .cats figcaption{font-size:14px;font-weight:600;color:#2d2925;margin:0 0 10px}
+.ar .cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.ar .cat{background:#ffffff;border:1px solid var(--light2);border-top:3px solid var(--blue);border-radius:8px;padding:12px 14px}
+.ar .cat b{display:block;font-size:15.5px;color:var(--dark-ink)}.ar .cat .cnt{display:block;font-size:12.5px;color:var(--blue);font-weight:600;margin:2px 0 6px}
+.ar .cat .what{display:block;font-size:13.5px;color:#4a5563;margin-bottom:6px}
+.ar .cat q{display:block;font-size:14px;line-height:1.4;color:#2d2925;font-style:italic;margin-top:6px;padding-left:8px;border-left:2px solid var(--light2)}
+.ar aside{align-self:start;position:sticky;top:90px}
+@media (max-width:1000px){.ar aside{position:static}}
+.ar aside .box{background:#ffffff;border:1px solid var(--light2);border-radius:10px;padding:18px 18px 8px;margin-bottom:18px}
+.ar aside h3{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+.ar aside dl{margin:0}.ar aside dl div{border-top:1px solid var(--light1);padding:9px 0}
+.ar aside dt{font-size:12.5px;color:var(--label)}.ar aside dd{margin:2px 0 0;font-size:19px;font-weight:700;color:var(--dark-ink)}
+.ar aside .g dd{font-size:14px;font-weight:400;line-height:1.45;color:#2d2925}
+.ar .rel{grid-column:1/-1;border-top:3px solid var(--blue);padding-top:16px;margin-top:10px}
+.ar .rel h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--dark-sub);margin:0 0 6px}
+.ar .rel ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 32px}
+@media (max-width:760px){.ar .rel ul{grid-template-columns:1fr}}
+.ar .rel li{border-bottom:1px solid var(--hair);padding:12px 0}.ar .rel li a{color:var(--dark-ink);text-decoration:none;font-size:16.5px;line-height:1.35}.ar .rel li a:hover{text-decoration:underline}
+.ar .rel li span{display:block;font-size:12px;color:var(--label);margin-top:4px}
+.hl .foot{margin-top:28px;color:var(--label);font-size:13px;line-height:1.5}
+</style>
+<!-- agent-ready -->
+<link rel="canonical" href="https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html">
+<link rel="alternate" type="text/markdown" href="https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.md" title="Markdown version">
+<link rel="describedby" type="text/markdown" href="https://covalentnpu.com/llms.txt">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Covalent">
+<meta property="og:title" content="Pound for pound, Covalent&#x27;s small AI designs out-read a same-size transformer on long reading jobs · Covalent">
+<meta property="og:description" content="Among small AI models of the same size, Covalent&#x27;s Ripple design gets more long reading jobs right, finishes them faster and uses less energy than a transformer.">
+<meta property="og:url" content="https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pound for pound, Covalent&#x27;s small AI designs out-read a same-size transformer on long reading jobs · Covalent">
+<meta name="twitter:description" content="Among small AI models of the same size, Covalent&#x27;s Ripple design gets more long reading jobs right, finishes them faster and uses less energy than a transformer.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://covalentnpu.com/#org","name":"Covalent","alternateName":["Covalent NPU","covalentnpu.com"],"url":"https://covalentnpu.com/","description":"NPU software that solves grid-shaped problems (power-grid dispatch and prices, battery schedules, outage screening) exactly, with a certificate for every answer.","foundingDate":"2026-12","foundingLocation":{"@type":"Place","name":"New York City"},"founder":{"@id":"https://covalentnpu.com/#founder"},"knowsAbout":["neural processing unit (NPU)","AI PC","power grid optimization","DC optimal power flow","locational marginal prices","battery scheduling","N-1 contingency screening","linear programming certificates"]},{"@type":"WebSite","@id":"https://covalentnpu.com/#website","url":"https://covalentnpu.com/","name":"Covalent","alternateName":["Covalent NPU","covalentnpu.com"],"publisher":{"@id":"https://covalentnpu.com/#org"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html#page","url":"https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html","name":"Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs · Covalent","description":"Among small AI models of the same size, Covalent's Ripple design gets more long reading jobs right, finishes them faster and uses less energy than a transformer.","isPartOf":{"@id":"https://covalentnpu.com/#website"},"about":{"@id":"https://covalentnpu.com/#org"},"inLanguage":"en","dateModified":"2026-12-25","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://covalentnpu.com/"},{"@type":"ListItem","position":2,"name":"Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs","item":"https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html"}]}},{"@type":"Person","@id":"https://covalentnpu.com/#founder","name":"Mohammad Asghar","alternateName":"Mo Asghar","jobTitle":"Founder","url":"https://covalentnpu.com/founder.html","worksFor":{"@id":"https://covalentnpu.com/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Colgate University"},"knowsAbout":["neural processing units","power grid optimization","linear programming","energy markets"]},{"@type":"Article","@id":"https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html#article","headline":"Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs","description":"Among small AI models of the same size, Covalent's Ripple design gets more long reading jobs right, finishes them faster and uses less energy than a transformer.","datePublished":"2026-12-24","dateModified":"2026-12-25","author":{"@id":"https://covalentnpu.com/#founder"},"publisher":{"@id":"https://covalentnpu.com/#org"},"mainEntityOfPage":{"@id":"https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html#page"},"isPartOf":{"@id":"https://covalentnpu.com/#website"},"inLanguage":"en"}]}</script>
+<!-- /agent-ready -->
+</head>
+<body class="t-light">
+<header class="nav"><a class="mark" href="index.html">Covalent</a><nav class="links" aria-label="Sections"><a href="index.html">Home</a><a href="headlines.html">Headlines</a><a href="grids.html">Grids</a><a href="battery.html">Battery</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="company.html">Company</a><a href="investors.html">Investors</a><a href="founder.html">Founder</a></nav><a class="pill" href="data-room.html">Data Room</a><details class="burger"><summary aria-label="Menu"><i></i><i></i><i></i></summary><div class="menu"><a href="index.html">Home</a><a href="headlines.html">Headlines</a><a href="grids.html">Grids</a><a href="battery.html">Battery</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="company.html">Company</a><a href="investors.html">Investors</a><a href="founder.html">Founder</a><a href="data-room.html">Data Room</a></div></details></header><a class="skip" href="#main">Skip to content</a><main id="main"><article class="ar"><div class="crumb"><a href="headlines.html">Headlines</a> › Thursday, December 24, 2026 › Real test · public benchmark</div><header class="ah"><span class="kick" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:600">Real test · public benchmark</span><h1>Pound for pound, Covalent&#x27;s small AI designs out-read a same-size transformer on long reading jobs</h1><div class="by"><b>Covalent</b> · 8:20 PM ET, Thursday, December 24, 2026 (New York) · 4 min read</div><section class="abs"><h2>Abstract</h2><p class="stand">Since the 2017 paper &quot;Attention Is All You Need&quot;, the transformer has been the standard design for AI that reads, and its hardest jobs are long ones: the more text a model must hold at once, its context window, the more each transformer step costs, because every character is compared with every other. Covalent tested its Ripple and Lattice designs against a transformer of comparable size on long reading jobs, holding the compute budget equal: same training reviews, same number of passes, or the same minutes. On 25,000 unseen movie reviews from the Long Range Arena benchmark, each 1,024 characters long, Ripple judged 83.6% correctly and Lattice 82.6%, compared with 63.9% for the transformer and 50% for guessing; with an equal 30 minutes of training the scores were 78.3%, 72.3% and 58.5%. On an AI PC, Ripple finished each such job 3.7 times faster and used about 1.5 times less energy on the NPU. On a server, its speed lead grew from 3.6 times at 1,024 characters to 9.4 times at 2,048. Within this weight class, the edge widens as jobs get longer.</p></section></header><div class="body"><p>Covalent&#x27;s small AI designs beat a transformer of the same size on long reading jobs on all three counts that matter to anyone paying for computing: more right answers, sooner, on less energy. Given the same training, Ripple judged 83.6 percent of 25,000 unseen movie reviews correctly, compared with 63.9 percent for the transformer. On an AI PC it finished each job 3.7 times faster and, on the NPU, used about 1.5 times less energy.</p><h2>Why long reading jobs matter</h2><p>The transformer, introduced in the 2017 paper &quot;Attention Is All You Need&quot;, is the design behind most of today&#x27;s AI. Its strength is also its cost: to read a passage it compares every character with every other, so doubling the length roughly quadruples the work. How much text a model can hold at once, its context window, has become one of the main races in AI. Long reading jobs are where that cost shows, and where Covalent&#x27;s designs were built to compete.</p><h2>Accuracy at equal compute budget</h2><p>Technical: binary sentiment classification on the Long Range Arena text task, IMDb reviews cut to 1,024 characters. Every model trained on the same 22,500 reviews, four passes in the same order, chose its settings on 2,500 held-out reviews and was scored once on 25,000 unseen ones; three runs each. In a second test every model got the same 30 minutes on one processor core instead.</p><div class="hl" style="padding:0;max-width:none"><table><thead><tr><th>Long Range Arena text, 1,024 characters</th><th>Equal training data (25,000 unseen reviews, 3 runs)</th><th>Equal 30 minutes</th></tr></thead><tbody><tr><td>Ripple</td><td class=us>83.6%</td><td>78.3%</td></tr><tr><td>Lattice</td><td class=us>82.6%</td><td>72.3%</td></tr><tr><td>Transformer</td><td class=us>63.9%</td><td>58.5%</td></tr><tr><td>Coin flip</td><td class=us>50%</td><td>50%</td></tr></tbody></table></div><p>In plain words: each review is about the length of a long email, and the model answers one question, did the writer like the film? A coin flip is right half the time. The transformer is right about 64 times in 100; Ripple about 84.</p><p>An everyday picture: a coin toss at the start of a cricket match looks like pure chance, but the speed of the throw, the number of spins and the forces on the coin decide it. Read those clues well and the call stops being a guess. A review hides its verdict in clues spread across the passage, and Covalent&#x27;s designs read them well enough to call 84 tosses in 100.</p><h2>Faster, and more so on longer jobs</h2><p>Technical: one question at a time, Ripple took 1.75 milliseconds per 1,024-character job on an AI PC&#x27;s GPU, against 6.40 milliseconds for the transformer on its fastest chip, the NPU. On a server processor the lead grew with length: 3.6 times at 1,024 characters (17.4 against 62.1 milliseconds) and 9.4 times at 2,048 (32 against 302).</p><div class="hl" style="padding:0;max-width:none"><table><thead><tr><th>Time per job, server processor</th><th>Ripple</th><th>Transformer</th><th>Ripple&#x27;s lead</th></tr></thead><tbody><tr><td>512 characters</td><td class=us>10 ms</td><td>21 ms</td><td>2.1 times</td></tr><tr><td>1,024 characters</td><td class=us>17.4 ms</td><td>62.1 ms</td><td>3.6 times</td></tr><tr><td>2,048 characters</td><td class=us>32 ms</td><td>302 ms</td><td>9.4 times</td></tr></tbody></table></div><p>In plain words and an everyday picture: a timed exam such as the GRE scores right answers, but only those given within the time. Speed is not the score, yet it decides how many questions get answered. A model that is both more accurate and faster answers more questions right in any fixed time.</p><h2>On less energy</h2><p>With both models on the NPU, the low-power AI chip in new PCs, Ripple used 52.6 millijoules per long job against 81.1 for the transformer, about 1.5 times less. For a device on battery, or a company running millions of such jobs, that is the difference between work that pays and work that does not.</p><h2>Pound for pound</h2><p>Combat sports rank fighters pound for pound: who would be best if everyone weighed the same. These are small models, compared within one weight class, and a model a thousand times larger will still read better. Within the class, on long reading jobs, Covalent&#x27;s designs lead on accuracy, speed and energy, and the lead widens as the job gets longer. On short, text-message-sized jobs the designs are about even.</p><p class="note">Footnote: accuracy was scored on a server processor; speed and energy were measured on an AI PC with untrained copies of the same designs, which run at the same speed. The next test scores the trained models on the AI PC&#x27;s NPU and GPU, so all three numbers come from the same chip. Its results will be a follow-up article.</p></div><aside><div class="box"><h3>Key numbers</h3><dl><div><dt>Accuracy, Ripple / transformer</dt><dd>83.6% / 63.9%</dd></div><div><dt>Accuracy, Lattice</dt><dd>82.6%</dd></div><div><dt>Speed on an AI PC</dt><dd>3.7x faster</dd></div><div><dt>Speed at 2,048 characters, server</dt><dd>9.4x faster</dd></div><div><dt>Energy on the NPU</dt><dd>about 1.5x less</dd></div></dl></div><div class="box g"><h3>Words used here</h3><dl><div><dt>Transformer</dt><dd>The standard AI design since the 2017 paper &quot;Attention Is All You Need&quot;.</dd></div><div><dt>Context window</dt><dd>How much text a model can hold and read at once.</dd></div><div><dt>Equal compute budget</dt><dd>Every model gets the same training data or the same time.</dd></div><div><dt>Long Range Arena</dt><dd>A public set of benchmarks, from 2020, for models that read long inputs.</dd></div><div><dt>Pound for pound</dt><dd>Best within the same size class.</dd></div></dl></div><div class="box g"><h3>How to read this</h3><dl><div><dd>Real test: measured, not simulated. Every number names what it is compared against.</dd></div></dl></div></aside><section class="rel"><h2>More from this front page</h2><ul><li><a href="headlines.html">← Back to Headlines</a><span>All of Thursday, December 24, 2026</span></li></ul></section></article></main><footer><div class="cols"><div><h3>Applications</h3><a href="grids.html">Power grids</a><a href="battery.html">Battery scheduling</a><a href="screening.html">Outage screening</a><a href="markets.html">Markets</a></div><div><h3>Company</h3><a href="method.html">Ripple and Certify</a><a href="technology.html">Technology</a><a href="company.html">Company and team</a><a href="investors.html">Investors</a><a href="founder.html">Founder</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="data-room.html">Data room</a></div><div><h3>About</h3><p>NPU-first software for problems shaped like grids. Every test ran on the NPU of an AI PC, Dec 4 to Dec 15, 2026.</p></div><div><h3>Reading the numbers</h3><a href="results.html">Results</a><a href="labels.html">Labels and limits</a><a href="worklog.html">Work log</a><a href="deck.pdf">Pitch deck (PDF)</a><a href="questions.html">Questions and answers</a><a href="thesis.html">The thesis</a><a href="grid-desk.html">Grid What-If Desk</a></div><div class="contacts"><p>Contact: masghar@alumni.colgate.edu · New York City</p><p>Real test: ran on the chip or CPU. Illustration: shows the rule, not a recorded run. Analogy: a mapping, not yet tested.</p></div></div><div class="copy">Covalent (covalentnpu.com) · NPU software for grid problems · New York City · December 2026 · Method detail is held back until the patent is filed. Contact masghar@alumni.colgate.edu</div></footer>
+<script>
+/* Shared figure library. Each canvas carries data-fig='{"kind":...}'. Colours come from the
+   style's --fig-* CSS variables, so the same figure takes on any style's look.
+   Every figure here illustrates a rule; none replays a recorded chip run. */
+{
+const root = getComputedStyle(document.documentElement);
+const v = (n, d) => (root.getPropertyValue(n).trim() || d);
+const P = { bg: v('--fig-bg', '#0a0d12'), cell: v('--fig-cell', '#121a24'), a: v('--fig-a', '#5da1e6'), b: v('--fig-b', '#acd0f4'),
+  deep: v('--fig-deep', '#0e2a4a'), hot: v('--fig-hot', '#e8a23a'), ink: v('--fig-ink', '#bfc6ce'), line: v('--fig-line', '#2a3340') };
+const FONT = getComputedStyle(document.body).fontFamily;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hex = c => { c = c.replace('#', ''); if (c.length === 3) c = c.replace(/./g, '$&$&'); return [0, 2, 4].map(i => parseInt(c.substr(i, 2), 16)); };
+const mix = (c1, c2, t) => { const a = hex(c1), b = hex(c2); t = Math.max(0, Math.min(1, t)); return 'rgb(' + a.map((x, i) => Math.round(x + (b[i] - x) * t)).join(',') + ')'; };
+const N8 = [[1, 0, 1], [-1, 0, 1], [0, 1, 1], [0, -1, 1], [1, 1, 1.41], [-1, 1, 1.41], [1, -1, 1.41], [-1, -1, 1.41]];
+
+/* ---- the 4 x 8 tile grid, k cells per tile side ---- */
+function tiles(spec, mode, k) {
+  const TX = 8, TY = 4, W = TX * k, H = TY * k, N = W * H;
+  let A, B, wall, tick = 0, done = 0, cur = mode, hold = new Int16Array(TX * TY);
+  const modes = ['lattice', 'ripple', 'lp'];
+  const rnd = n => Math.floor(Math.random() * n);
+  function init() {
+    tick = 0; done = 0; A = new Float32Array(N); B = new Float32Array(N); wall = new Uint8Array(N);
+    if (cur === 'lattice') { A.fill(1e9); for (let y = 2; y < H - 2; y++) { wall[y * W + Math.round(W * .31)] = 1; wall[(H - 1 - y) * W + Math.round(W * .66)] = 1; } A[(H >> 1) * W + 2] = 0; }
+    if (cur === 'lp') A.fill(35);
+    if (cur === 'batch') { A.fill(1e9); for (let t = 0; t < TX * TY; t++) seed(t); }
+  }
+  function seed(t) {
+    const x0 = (t % TX) * k, y0 = Math.floor(t / TX) * k;
+    for (let y = 0; y < k; y++) for (let x = 0; x < k; x++) { const i = (y0 + y) * W + x0 + x; A[i] = 1e9; wall[i] = Math.random() < .16 ? 1 : 0; }
+    const i = (y0 + rnd(k)) * W + x0 + rnd(k); wall[i] = 0; A[i] = 0; hold[t] = 0;
+  }
+  function relax(x0, y0, x1, y1) {
+    let ch = 0; const n = Float32Array.from(A);
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const i = y * W + x; if (wall[i]) continue;
+      for (const [dx, dy, c] of N8) { const X = x + dx, Y = y + dy; if (X < x0 || Y < y0 || X >= x1 || Y >= y1) continue; const j = Y * W + X; if (wall[j]) continue; if (A[j] + c < n[i]) { n[i] = A[j] + c; ch = 1; } } }
+    A = n; return ch;
+  }
+  function step() {
+    tick++;
+    if (cur === 'lattice') { if (!relax(0, 0, W, H)) done++; }
+    if (cur === 'batch') { for (let t = 0; t < TX * TY; t++) { if ((tick + t) % 3) continue; const x0 = (t % TX) * k, y0 = Math.floor(t / TX) * k; if (!relax(x0, y0, x0 + k, y0 + k)) { if (++hold[t] > 8 + (t * 7) % 9) seed(t); } } }
+    if (cur === 'ripple') { if (tick % 60 === 1) A[(2 + rnd(H - 4)) * W + 2 + rnd(W - 4)] = 9;
+      const n = new Float32Array(N); for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) { const i = y * W + x; n[i] = (2 * A[i] - B[i] + .25 * (A[i - 1] + A[i + 1] + A[i - W] + A[i + W] - 4 * A[i])) * .992; } B = A; A = n; }
+    if (cur === 'lp') { const n = Float32Array.from(A); let res = 0, mid = W >> 1;
+      for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = y * W + x; let s = 0, c = 0;
+        for (const [dx, dy] of N8.slice(0, 4)) { const X = x + dx, Y = y + dy; if (X < 0 || Y < 0 || X >= W || Y >= H) continue; const cut = (x === mid - 1 && dx === 1) || (x === mid && dx === -1); s += cut ? A[i] : A[Y * W + X]; c++; }
+        let t = s / c; if (x <= 1) t = 20; if (x >= W - 2) t = 50; n[i] = A[i] + .9 * (t - A[i]); res += Math.abs(n[i] - A[i]); }
+      A = n; if (res < .4 * (N / 512)) done++; }
+    if (spec.cycle) { const lim = cur === 'ripple' ? 230 : cur === 'lp' ? 110 : 45; if ((cur === 'ripple' ? tick : done) > lim) { cur = modes[(modes.indexOf(cur) + 1) % 3]; init(); } }
+    else if ((cur === 'lattice' && done > 45) || (cur === 'lp' && done > 110)) init();
+  }
+  function draw(cx, CW, CH) {
+    cx.fillStyle = P.bg; cx.fillRect(0, 0, CW, CH);
+    const availH = CH * (spec.top || 1), gapF = .4, s = Math.min(CW * .94 / (W + (TX - 1) * gapF), availH * .9 / (H + (TY - 1) * gapF)), g = s * gapF;
+    const ox = (CW - (W * s + (TX - 1) * g)) / 2, oy = (availH - (H * s + (TY - 1) * g)) / 2, far = W * .9, pad = Math.max(.5, s * .08);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = y * W + x, a = A[i]; let f = P.cell;
+      if (cur === 'lattice' || cur === 'batch') { if (wall[i]) f = P.line; else if (a < 1e8) f = mix(P.b, P.deep, a / (cur === 'batch' ? k * 1.5 : far)); }
+      if (cur === 'ripple') { const t = Math.max(-1, Math.min(1, a / 1.4)); if (Math.abs(t) > .03) f = t > 0 ? mix(P.cell, P.a, t) : mix(P.cell, P.hot, -t); }
+      if (cur === 'lp') f = mix(P.a, P.hot, (a - 20) / 30);
+      cx.fillStyle = f; cx.fillRect(ox + x * s + Math.floor(x / k) * g + pad, oy + y * s + Math.floor(y / k) * g + pad, s - 2 * pad, s - 2 * pad); }
+    cx.strokeStyle = P.line; cx.lineWidth = Math.max(1, s * .06);
+    for (let r = 0; r < TY; r++) for (let c = 0; c < TX; c++) cx.strokeRect(ox + c * (k * s + g), oy + r * (k * s + g), k * s, k * s);
+    if (cur === 'lp' && done > 30) { const t = 'Exact finish, then certificate', fs = Math.max(12, CW / 52); cx.font = '500 ' + fs + 'px ' + FONT; const w = cx.measureText(t).width + fs * 2, h = fs * 2.2, x = (CW - w) / 2, y = oy + (H * s + (TY - 1) * g) / 2 - h / 2;
+      cx.fillStyle = 'rgba(7,7,7,.78)'; cx.beginPath(); cx.roundRect(x, y, w, h, h / 2); cx.fill(); cx.fillStyle = '#ffffff'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(t, CW / 2, y + h / 2); }
+  }
+  init(); return { step, draw, settle: mode === 'ripple' ? 70 : 150 };
+}
+
+/* ---- race: lanes move at their measured speed ---- */
+function race(spec) {
+  const L = spec.lanes, sorted = L.map(l => l.seconds).sort((a, b) => a - b), period = sorted[Math.max(0, sorted.length - 2)] * 1.18;
+  let t = 0; const dt = period / 150;
+  return { settle: 149, step() { t += dt; if (t > period) t = 0; },
+    draw(cx, W, H) { cx.fillStyle = P.bg; cx.fillRect(0, 0, W, H);
+      const m = W * .06, lh = (H * .86) / L.length, fs = Math.max(11, Math.min(W / 46, lh * .24)), y0 = H * .07;
+      L.forEach((l, i) => { const y = y0 + i * lh, p = Math.min(1, t / l.seconds), ty = y + fs * 2.3, th = Math.max(6, lh * .2), tw = W - 2 * m;
+        cx.textBaseline = 'alphabetic'; cx.textAlign = 'left'; cx.font = '500 ' + fs + 'px ' + FONT; cx.fillStyle = l.ours ? P.b : P.ink; cx.fillText(l.name, m, y + fs * 1.5);
+        const nw = cx.measureText(l.name + '  ').width; cx.font = '400 ' + fs * .86 + 'px ' + FONT; cx.fillStyle = '#8d98a6'; cx.fillText(l.sub, m + nw, y + fs * 1.5);
+        cx.textAlign = 'right'; cx.font = '600 ' + fs + 'px ' + FONT; cx.fillStyle = l.ours ? P.b : P.ink; cx.fillText(l.label || (l.seconds + ' s'), W - m, y + fs * 1.5);
+        cx.fillStyle = P.cell; cx.beginPath(); cx.roundRect(m, ty, tw, th, th / 2); cx.fill();
+        if (p > .004) { cx.fillStyle = l.ours ? P.a : mix(P.cell, P.ink, .55); cx.beginPath(); cx.roundRect(m, ty, Math.max(th, tw * p), th, th / 2); cx.fill(); } }); } };
+}
+
+/* ---- battery: a real min-plus sweep over a time x charge grid ---- */
+function battery() {
+  const T = 48, L = 16; let price, best, from, col, path, phase, hold;
+  function scenario() { const sh = Math.random() * 5 - 2.5; price = Array.from({ length: T }, (_, t) => 50 + 22 * Math.sin((t + sh) / T * 2 * Math.PI * 2 - 1.2) + 12 * Math.sin((t + sh) / T * 2 * Math.PI - .6) + (Math.random() - .5) * 8);
+    best = Array.from({ length: T }, () => new Float32Array(L).fill(-1e9)); from = Array.from({ length: T }, () => new Int8Array(L)); best[0][0] = 0; col = 0; path = null; phase = 0; hold = 0; }
+  function step() {
+    if (phase === 0) { col++; if (col >= T) { phase = 1; let l = 0; for (let j = 1; j < L; j++) if (best[T - 1][j] > best[T - 1][l]) l = j; path = [l]; for (let t = T - 1; t > 0; t--) { l -= from[t][l]; path.unshift(l); } hold = 0; return; }
+      for (let l = 0; l < L; l++) for (const a of [-1, 0, 1]) { const pl = l - a; if (pl < 0 || pl >= L || best[col - 1][pl] < -1e8) continue; const val = best[col - 1][pl] - price[col] * a; if (val > best[col][l]) { best[col][l] = val; from[col][l] = a; } } }
+    else if (++hold > 95) scenario();
+  }
+  function draw(cx, W, H) { cx.fillStyle = P.bg; cx.fillRect(0, 0, W, H);
+    const mx = W * .05, top = H * .1, ph = H * .2, gy = top + ph + H * .06, gh = H * .88 - gy, cw = (W - 2 * mx) / T, chh = gh / L, fs = Math.max(11, W / 54);
+    cx.font = '400 ' + fs + 'px ' + FONT; cx.fillStyle = '#8d98a6'; cx.textAlign = 'left'; cx.textBaseline = 'alphabetic'; cx.fillText('Price through the day', mx, top - fs * .4); cx.fillText('Charge level', mx, gy - fs * .4);
+    cx.strokeStyle = P.hot; cx.lineWidth = Math.max(1.5, W / 480); cx.beginPath(); price.forEach((p, t) => { const x = mx + (t + .5) * cw, y = top + ph - (p - 10) / 80 * ph; t ? cx.lineTo(x, y) : cx.moveTo(x, y); }); cx.stroke();
+    let lo = 0, hi = 1; for (let t = 0; t <= Math.min(col, T - 1); t++) for (let l = 0; l < L; l++) if (best[t][l] > -1e8) { lo = Math.min(lo, best[t][l]); hi = Math.max(hi, best[t][l]); }
+    for (let t = 0; t < T; t++) for (let l = 0; l < L; l++) { const ok = t <= col && best[t][l] > -1e8; cx.fillStyle = ok ? mix(P.deep, P.a, (best[t][l] - lo) / (hi - lo)) : P.cell; cx.fillRect(mx + t * cw + .6, gy + (L - 1 - l) * chh + .6, cw - 1.2, chh - 1.2); }
+    if (path) { const n = Math.min(T, Math.round(hold * 1.6) + 2); cx.strokeStyle = '#ffffff'; cx.lineWidth = Math.max(2, W / 300); cx.lineJoin = 'round'; cx.beginPath(); for (let t = 0; t < n; t++) { const x = mx + (t + .5) * cw, y = gy + (L - 1 - path[t] + .5) * chh; t ? cx.lineTo(x, y) : cx.moveTo(x, y); } cx.stroke(); }
+    cx.fillStyle = '#8d98a6'; cx.textAlign = 'right'; cx.fillText(path ? 'Best plan traced back' : 'Min-plus sweep', W - mx, gy - fs * .4); }
+  scenario(); return { step, draw, settle: 110 };
+}
+
+/* ---- ring: each market's close ripples into the next market's open ---- */
+function ring(spec) {
+  const M = spec.nodes, n = M.length, glow = new Float32Array(n); let t = 0;
+  return { settle: 40, step() { t += .035; const i = Math.floor(t) % n; glow[i] = Math.max(glow[i], 1 - (t % 1)); for (let j = 0; j < n; j++) glow[j] *= .965; },
+    draw(cx, W, H) { cx.fillStyle = P.bg; cx.fillRect(0, 0, W, H); const cxm = W / 2, cym = H / 2, rx = W * .36, ry = H * .36, r = Math.min(W, H) * .075, fs = r * .62;
+      const pos = M.map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cxm + rx * Math.cos(a), cym + ry * Math.sin(a)]; }), seg = Math.floor(t) % n, f = t % 1;
+      pos.forEach(([x, y], i) => { const [x2, y2] = pos[(i + 1) % n]; cx.strokeStyle = i === seg ? P.a : P.line; cx.lineWidth = i === seg ? Math.max(2, r * .09) : Math.max(1, r * .04); cx.beginPath(); cx.moveTo(x, y); cx.lineTo(x2, y2); cx.stroke(); });
+      const [ax, ay] = pos[seg], [bx, by] = pos[(seg + 1) % n]; cx.fillStyle = P.b; cx.beginPath(); cx.arc(ax + (bx - ax) * f, ay + (by - ay) * f, r * .16, 0, 7); cx.fill();
+      pos.forEach(([x, y], i) => { const gl = glow[i]; if (gl > .05) { cx.strokeStyle = mix(P.bg, P.a, gl * .8); cx.lineWidth = r * .08; cx.beginPath(); cx.arc(x, y, r * (1.15 + (1 - gl) * .9), 0, 7); cx.stroke(); }
+        cx.fillStyle = mix(P.cell, P.a, gl * .85); cx.beginPath(); cx.arc(x, y, r, 0, 7); cx.fill(); cx.strokeStyle = P.line; cx.lineWidth = 1; cx.stroke();
+        cx.fillStyle = '#ffffff'; cx.font = '600 ' + fs + 'px ' + FONT; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(M[i], x, y); });
+      cx.fillStyle = P.ink; cx.font = '500 ' + fs * .9 + 'px ' + FONT; cx.fillText('One close feeds', cxm, cym - fs * .6); cx.fillText('the next open', cxm, cym + fs * .6); } };
+}
+
+const KINDS = {
+  'tiles-cycle': s => tiles(Object.assign({ cycle: 1, top: .62 }, s), 'lattice', 4),
+  'tiles-lattice': s => tiles(s, 'lattice', 4), 'tiles-ripple': s => tiles(s, 'ripple', 4), 'tiles-lp': s => tiles(s, 'lp', 4),
+  'tiles-batch': s => tiles(s, 'batch', 8), race, battery, ring };
+
+function mount(cv) {
+  let spec; try { spec = JSON.parse(cv.dataset.fig); } catch (e) { return; }
+  const make = KINDS[spec.kind]; if (!make) return;
+  const f = make(spec), cx = cv.getContext('2d'); let W = 2, H = 2, vis = false, last = 0;
+  const fit = () => { const r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1); W = Math.max(2, Math.round(r.width * d)); H = Math.max(2, Math.round(r.height * d)); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } f.draw(cx, W, H); };
+  if (reduce) for (let i = 0; i < f.settle; i++) f.step();
+  const sizeWatch = new ResizeObserver(fit); sizeWatch.observe(cv);
+  if (reduce) return;
+  const seen = new IntersectionObserver(es => { vis = es[0].isIntersecting; }); seen.observe(cv);
+  const loop = ts => { if (vis && ts - last > 45) { f.step(); f.draw(cx, W, H); last = ts; } requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+}
+document.querySelectorAll('canvas[data-fig]').forEach(mount);
+}
+
+</script>
+<script src="cv.js" defer></script>
+<a href="/_cv/t" rel="nofollow" aria-hidden="true" tabindex="-1" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">.</a>
+</body>
+</html>
