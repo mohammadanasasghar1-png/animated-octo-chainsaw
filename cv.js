@@ -3,6 +3,11 @@
    film watching, page speed and device settings. Never reads typed text. Full list: /privacy.html
    Sends small deltas to /_cv when the tab is hidden or closed. Cookie-free: the Worker sets the visitor cookie. */
 (function () {
+  // Addresses are shown without .html; old .html links still open and are tidied in the address bar.
+  if (window.top === window && /\.html$/.test(location.pathname))
+    history.replaceState(history.state, "", location.pathname.replace(/(\/index)?\.html$/, function (m, i) { return i ? "/" : ""; }) + location.search + location.hash);
+  // One page = one name in the visitor log, whichever form of the address was opened: /results is logged as /results.html.
+  var logPath = location.pathname.replace(/\/([\w-]+)$/, "/$1.html");
   if (!navigator.sendBeacon || location.protocol !== "https:" || window.top !== window) return;  // not inside the replay player
   var S = sessionStorage, sid = S.getItem("cv_sid");
   if (!sid) { sid = Math.random().toString(36).slice(2) + Date.now().toString(36); S.setItem("cv_sid", sid); }
@@ -139,7 +144,7 @@
     vitals(); if (revs) { E("revs", String(revs)); revs = 0; }
     var now = Date.now(); if (since) { active += now - since; since = now; } tickSections(now);
     if (active < 300 && !clicks.length && !trail.length && !ev.length) return;
-    var body = JSON.stringify({ sid: sid, pv: pv, path: location.pathname, active_ms: active, max_scroll: maxScroll, sections: secMs, clicks: clicks,
+    var body = JSON.stringify({ sid: sid, pv: pv, path: logPath, active_ms: active, max_scroll: maxScroll, sections: secMs, clicks: clicks,
       screen: screen.width + "x" + screen.height, tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ""),
       viewport: innerWidth + "x" + innerHeight, dpr: devicePixelRatio, touch: navigator.maxTouchPoints > 0,
       dark: matchMedia("(prefers-color-scheme: dark)").matches, net: (navigator.connection && navigator.connection.effectiveType) || "",

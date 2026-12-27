@@ -2,7 +2,7 @@
 
 > The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the AI chip in new PCs can carry.
 
-Source: https://covalentnpu.com/thesis.html  
+Source: https://covalentnpu.com/thesis  
 Publisher: Covalent (covalentnpu.com)
 
 The idea in plain words
@@ -72,7 +72,7 @@ Each plan exact, at 2.85 microjoules a plan: 2.5x less energy than the best batc
 
 Price: whole-grid prices for every hour
 
-The NPU route was 4.0x, 6.9x and 18.4x faster on grids of 1,354, 2,869 and 9,241 points than HiGHS solving each hour from scratch on its best 8 cores. Against HiGHS reusing the previous hour's answer, the NPU route is slower on most grids; Covalent's chained exact finish on the processor beats that baseline 2.5x to 3.1x on the two larger grids. Baselines: HiGHS from scratch, and HiGHS hot-started. Both side by side on the [Grid What-If Desk](https://covalentnpu.com/grid-desk.html) .
+The NPU route was 4.0x, 6.9x and 18.4x faster on grids of 1,354, 2,869 and 9,241 points than HiGHS solving each hour from scratch on its best 8 cores. Against HiGHS reusing the previous hour's answer, the NPU route is slower on most grids; Covalent's chained exact finish on the processor beats that baseline 2.5x to 3.1x on the two larger grids. Baselines: HiGHS from scratch, and HiGHS hot-started. Both side by side on the [Grid What-If Desk](https://covalentnpu.com/grid-desk) .
 
 One engine, many grid problems: where the chip wins on energy in one, the processor half of the same method wins on speed in another, and the scheduler picks per problem.
 
@@ -116,8 +116,8 @@ What a result is measured against. Every number on this site names its baseline.
 
 Try a what-if on a toy grid, then see the measured results
 
-[Open the Desk](https://covalentnpu.com/grid-desk.html)
+[Open the Desk](https://covalentnpu.com/grid-desk)
 
-More: [all results](https://covalentnpu.com/results.html)  and the [investors page](https://covalentnpu.com/investors.html) .
+More: [all results](https://covalentnpu.com/results)  and the [investors page](https://covalentnpu.com/investors) .
 
 The three questions and the quoted definition of congestion come from [Enverus](https://www.enverus.com/) , The Virtual Power Trading Playbook: A Guide to Path, Timing and Price (August 2025). Covalent is not affiliated with Enverus.

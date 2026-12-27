@@ -2,10 +2,10 @@
 
 > Covalent traced where its wrong answers went wrong, found that most had a single wrong piece, and built a step that repairs just that piece. On 4,209 held-out questions from the WikiSQL public benchmark, exact answers rose from 65.7% to 73.8%.
 
-Source: https://covalentnpu.com/story-2026-12-17-per-part-repair-public-benchmark.html  
+Source: https://covalentnpu.com/story-2026-12-17-per-part-repair-public-benchmark  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Thursday, December 17, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/)  › Thursday, December 17, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -105,4 +105,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Thursday, December 17, 2026
+- [← Back to Headlines](https://covalentnpu.com/) All of Thursday, December 17, 2026

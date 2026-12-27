@@ -2,12 +2,12 @@
 
 > 10,000 exact battery charge plans at once on the NPU, at 2.5x less energy per plan than the best batched CPU version.
 
-Source: https://covalentnpu.com/battery.html  
+Source: https://covalentnpu.com/battery  
 Publisher: Covalent (covalentnpu.com)
 
 10,000 charge plans at once, each one exact, at 2.5x less energy than the best batched CPU
 
-[See the Results](https://covalentnpu.com/results.html) Specifications
+[See the Results](https://covalentnpu.com/results) Specifications
 
 Illustration: each cell takes the best of its neighbours
 
@@ -101,6 +101,6 @@ Repeat battery sessions
 
 The cleanest NPU win so far: less energy for the same exact answers.
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)
 
 Method detail is held back until the patent is filed.

@@ -2,7 +2,7 @@
 
 > How one grid hour is solved on the NPU: prices ripple across 32 tiles, an exact finish lands the answer, and a certificate proves it optimal or infeasible.
 
-Source: https://covalentnpu.com/method.html  
+Source: https://covalentnpu.com/method  
 Publisher: Covalent (covalentnpu.com)
 
 The method
@@ -124,4 +124,4 @@ HiGHS drew 28–37 W on the same jobs, on battery, Dec 14
 
 The step-by-step recipe, meaning how the grid is mapped to the tiles, the number format and how the finish is chosen, is left out until the provisional patent is filed. It can be shared with investors under NDA after filing.
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)

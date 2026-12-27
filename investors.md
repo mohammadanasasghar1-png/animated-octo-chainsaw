@@ -2,7 +2,7 @@
 
 > Covalent is raising a $10M pre-seed to take Ripple and Certify from AI PCs to grid operators: the deck, use of funds by line item and milestones.
 
-Source: https://covalentnpu.com/investors.html  
+Source: https://covalentnpu.com/investors  
 Publisher: Covalent (covalentnpu.com)
 
 The ask
@@ -27,7 +27,7 @@ The full case in one file: the problem, the engine, measured results with every 
 
 [View presentation](https://covalentnpu.com/deck.pdf) [Download PDF](https://covalentnpu.com/deck.pdf)
 
-[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/headlines.html)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results.html)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room.html)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
+[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
 
 ## The Round
 
@@ -176,4 +176,4 @@ masghar@alumni.colgate.edu
 
 Recipe and replays after NDA and patent filing
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)

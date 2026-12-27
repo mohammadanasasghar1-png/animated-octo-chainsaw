@@ -2,7 +2,7 @@
 
 > Every Covalent test result in date order, wins, ties and losses alike, each against its own baseline.
 
-Source: https://covalentnpu.com/results.html  
+Source: https://covalentnpu.com/results  
 Publisher: Covalent (covalentnpu.com)
 
 Results log
@@ -25,7 +25,7 @@ Latest result
 
 See the sweep →
 
-](https://covalentnpu.com/grids.html#year)
+](https://covalentnpu.com/grids#year)
 
 ### NPU energy repeat on battery
 

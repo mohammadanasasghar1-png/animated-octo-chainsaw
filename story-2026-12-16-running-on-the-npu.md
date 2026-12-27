@@ -2,10 +2,10 @@
 
 > A model built for the NPU should actually live on the NPU. Almost every step of Covalent's models ran there, with the same accuracy as on the computer they were trained on.
 
-Source: https://covalentnpu.com/story-2026-12-16-running-on-the-npu.html  
+Source: https://covalentnpu.com/story-2026-12-16-running-on-the-npu  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Wednesday, December 16, 2026 › Real test · runs on the chip
+[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Real test · runs on the chip
 
 Real test · runs on the chip
 
@@ -47,8 +47,8 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [Three new AI architectures built for the NPU outscore the standard design on a held-out benchmark](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures.html) 1:40 PM ET · 3 min read
-- [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster.html) 9:15 AM ET · 1 min read
-- [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget.html) 3:30 PM ET · 1 min read
-- [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark.html) 3:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Wednesday, December 16, 2026
+- [Three new AI architectures built for the NPU outscore the standard design on a held-out benchmark](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures) 1:40 PM ET · 3 min read
+- [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster) 9:15 AM ET · 1 min read
+- [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget) 3:30 PM ET · 1 min read
+- [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark) 3:20 PM ET · 1 min read
+- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026

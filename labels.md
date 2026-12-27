@@ -2,7 +2,7 @@
 
 > What each label means (real test, illustration, analogy), how time and energy were measured, and what the results leave out.
 
-Source: https://covalentnpu.com/labels.html  
+Source: https://covalentnpu.com/labels  
 Publisher: Covalent (covalentnpu.com)
 
 Last updated: December 15, 2026

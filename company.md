@@ -2,7 +2,7 @@
 
 > Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
 
-Source: https://covalentnpu.com/company.html  
+Source: https://covalentnpu.com/company  
 Publisher: Covalent (covalentnpu.com)
 
 Covalent
@@ -118,7 +118,7 @@ One founder and a team of AI agents
 
 Founder
 
-Mohammad Asghar. Computer science and economics at Colgate University, on a full scholarship. Backend engineer on a payments team at Deutsche Bank. Strategy consultant at EY-Parthenon on energy, private equity and venture work. [Read the founder’s story](https://covalentnpu.com/founder.html) .
+Mohammad Asghar. Computer science and economics at Colgate University, on a full scholarship. Backend engineer on a payments team at Deutsche Bank. Strategy consultant at EY-Parthenon on energy, private equity and venture work. [Read the founder’s story](https://covalentnpu.com/founder) .
 
 Location
 
@@ -136,4 +136,4 @@ First hires
 
 NPU kernel engineers and optimization scientists, funded by this round.
 
-[For Investors](https://covalentnpu.com/investors.html)
+[For Investors](https://covalentnpu.com/investors)

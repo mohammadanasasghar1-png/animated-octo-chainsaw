@@ -2,10 +2,10 @@
 
 > Covalent's scheduler for CPU, GPU and NPU now records each placement decision in about 1 ms per NPU job, down from about 31 ms before the fix, measured on the same machine the same day, with no jobs lost.
 
-Source: https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms.html  
+Source: https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Sunday, December 20, 2026 › Real test · NPU
+[Headlines](https://covalentnpu.com/)  › Sunday, December 20, 2026 › Real test · NPU
 
 Real test · NPU
 
@@ -80,4 +80,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Sunday, December 20, 2026
+- [← Back to Headlines](https://covalentnpu.com/) All of Sunday, December 20, 2026

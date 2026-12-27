@@ -2,7 +2,7 @@
 
 > How covalentnpu.com logs visits: what is recorded and why, with no third-party trackers and nothing sold or shared with advertisers.
 
-Source: https://covalentnpu.com/privacy.html  
+Source: https://covalentnpu.com/privacy  
 Publisher: Covalent (covalentnpu.com)
 
 This site keeps a simple visit log so Covalent can see which pages are read and stop automated copying. Nothing is sold or shared with advertisers, and there are no third-party trackers.

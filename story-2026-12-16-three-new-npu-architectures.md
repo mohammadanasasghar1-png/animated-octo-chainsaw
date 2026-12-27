@@ -2,10 +2,10 @@
 
 > Covalent wrote its own small AI models from scratch, shaped like the NPU chip, and tested them against a standard model of the same size on 3,000 questions none of them had seen. All three new architectures passed comfortably; the standard design scored well below them.
 
-Source: https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures.html  
+Source: https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Wednesday, December 16, 2026 › Real test · AI models
+[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Real test · AI models
 
 Real test · AI models
 
@@ -159,8 +159,8 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster.html) 9:15 AM ET · 1 min read
-- [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget.html) 3:30 PM ET · 1 min read
-- [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu.html) 9:15 AM ET · 1 min read
-- [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark.html) 3:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Wednesday, December 16, 2026
+- [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster) 9:15 AM ET · 1 min read
+- [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget) 3:30 PM ET · 1 min read
+- [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu) 9:15 AM ET · 1 min read
+- [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark) 3:20 PM ET · 1 min read
+- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026

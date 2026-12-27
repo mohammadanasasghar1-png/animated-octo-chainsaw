@@ -2,10 +2,10 @@
 
 > Fixes found by an internal audit are now in the main version of Covalent's library: each scheduling decision is recorded in 0.15 ms instead of 4.0 ms, and the time no longer grows with the log.
 
-Source: https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library.html  
+Source: https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Tuesday, December 22, 2026 › Real test · scheduler
+[Headlines](https://covalentnpu.com/)  › Tuesday, December 22, 2026 › Real test · scheduler
 
 Real test · scheduler
 
@@ -92,4 +92,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Tuesday, December 22, 2026
+- [← Back to Headlines](https://covalentnpu.com/) All of Tuesday, December 22, 2026

@@ -2,10 +2,10 @@
 
 > Covalent's grid solver now skips the power lines that cannot reach their limit, which made each congestion case 17 times faster on the same processor and brought its proven answer 5.5 times closer to the best one.
 
-Source: https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html  
+Source: https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Thursday, December 24, 2026 › Real test · grid congestion
+[Headlines](https://covalentnpu.com/)  › Thursday, December 24, 2026 › Real test · grid congestion
 
 Real test · grid congestion
 
@@ -106,5 +106,5 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html) 8:20 PM ET · 4 min read
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Thursday, December 24, 2026
+- [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs) 8:20 PM ET · 4 min read
+- [← Back to Headlines](https://covalentnpu.com/) All of Thursday, December 24, 2026

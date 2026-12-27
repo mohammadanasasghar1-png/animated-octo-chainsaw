@@ -2,7 +2,7 @@
 
 > Everything behind Covalent's numbers in seven folders, shared on request: summary, film, website PDF, evidence ledger with every baseline, and questions and answers.
 
-Source: https://covalentnpu.com/data-room.html  
+Source: https://covalentnpu.com/data-room  
 Publisher: Covalent (covalentnpu.com)
 
 For investors
@@ -99,4 +99,4 @@ Every multiple names its baseline. When a stronger baseline arrives, the older r
 
 Each application keeps its own numbers: power grids, outage screening, battery scheduling and markets are never mixed.
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)

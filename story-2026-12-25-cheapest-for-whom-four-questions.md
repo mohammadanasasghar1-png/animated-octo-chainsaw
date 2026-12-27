@@ -2,10 +2,10 @@
 
 > The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work.
 
-Source: https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html  
+Source: https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Friday, December 25, 2026 › Real test · electricity markets
+[Headlines](https://covalentnpu.com/)  › Friday, December 25, 2026 › Real test · electricity markets
 
 Real test · electricity markets
 
@@ -105,4 +105,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Friday, December 25, 2026
+- [← Back to Headlines](https://covalentnpu.com/) All of Friday, December 25, 2026

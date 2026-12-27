@@ -2,7 +2,7 @@
 
 > Mohammad (Mo) Asghar, founder of Covalent: from Lahore to Colgate, Deutsche Bank and EY-Parthenon, to a solo NPU company.
 
-Source: https://covalentnpu.com/founder.html  
+Source: https://covalentnpu.com/founder  
 Publisher: Covalent (covalentnpu.com)
 
 Founder
@@ -138,4 +138,4 @@ The mix that grid and market optimization needs
 
 Investors, grid operators and NPU vendors welcome
 
-[Email Mo](mailto:masghar@alumni.colgate.edu) [Investors](https://covalentnpu.com/investors.html) [Investor presentation (PDF)](https://covalentnpu.com/deck.pdf)
+[Email Mo](mailto:masghar@alumni.colgate.edu) [Investors](https://covalentnpu.com/investors) [Investor presentation (PDF)](https://covalentnpu.com/deck.pdf)

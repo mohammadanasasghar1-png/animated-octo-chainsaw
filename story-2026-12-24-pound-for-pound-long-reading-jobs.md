@@ -2,10 +2,10 @@
 
 > Among small AI models of the same size, Covalent's Ripple design gets more long reading jobs right, finishes them faster and uses less energy than a transformer.
 
-Source: https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html  
+Source: https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Thursday, December 24, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/)  › Thursday, December 24, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -108,4 +108,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Thursday, December 24, 2026
+- [← Back to Headlines](https://covalentnpu.com/) All of Thursday, December 24, 2026

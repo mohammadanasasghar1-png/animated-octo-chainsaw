@@ -2,7 +2,7 @@
 
 > About Covalent: NPU-first software for problems shaped like grids, its working rules (fair baselines, labelled results) and where the baseline is stronger.
 
-Source: https://covalentnpu.com/about.html  
+Source: https://covalentnpu.com/about  
 Publisher: Covalent (covalentnpu.com)
 
 Illustration: the three tile rules
@@ -37,4 +37,4 @@ Unit commitment is a tie with HiGHS. On mazes, CPU search wins.
 
 Most energy figures come from single battery sessions and still need repeats and an outside rerun on more devices.
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)

@@ -2,7 +2,7 @@
 
 > Every technical test Covalent has run, dated, with what it showed and its baseline.
 
-Source: https://covalentnpu.com/worklog.html  
+Source: https://covalentnpu.com/worklog  
 Publisher: Covalent (covalentnpu.com)
 
 Engineering record

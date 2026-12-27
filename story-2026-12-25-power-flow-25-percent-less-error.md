@@ -2,10 +2,10 @@
 
 > On a public power-flow benchmark from an MIT lab, Covalent's Wire Ripple, a design that reads the grid along its real power lines, made 25% less error than a transformer given the same 20 minutes of training.
 
-Source: https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error.html  
+Source: https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Friday, December 25, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/)  › Friday, December 25, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -16,8 +16,8 @@ Real test · public benchmark
 Every time a grid operator plans to move power, software must first solve the power flow: the voltage and angle at every substation that make the power going in and out of each one balance. The standard Newton method is exact but works one case at a time, so researchers are training AI models to give fast answers for thousands of cases, and an MIT lab released PF-Delta, a public benchmark with its own data, split and error score, to compare them. Covalent presents Wire Ripple, one of its small AI designs laid out along the grid's real power lines, trained at an equal compute budget against a transformer and Covalent's other designs. On PF-Delta's 118-bus grid, with every model trained for 20 minutes on one server processor thread and scored on 6,000 unseen cases, Wire Ripple left an average of 2.10 megawatts of unexplained power per substation with nothing out of service, against 2.80 for the transformer, 25% less, and 3.79 against 4.73, 20% less, with up to two lines out. Covalent's one-row Ripple, at almost the same size as the transformer, also beat it, at 2.42.
 
 **Earlier in the Grid series**
-- [Dec 24: Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
-- [Dec 21: Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids.html)
+- [Dec 24: Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster)
+- [Dec 21: Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids)
 
 Given the same 20 minutes of training, Covalent's Wire Ripple made 25% less error than a transformer on PF-Delta, a public power-flow benchmark released by an MIT lab. On the 118-bus test grid it left 2.10 megawatts of unexplained power per substation, against 2.80 for the transformer. With one or two power lines out of service, the lead held at 20% to 23%.
 
@@ -109,5 +109,5 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html) 3:15 AM ET · 3 min read
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Friday, December 25, 2026
+- [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions) 3:15 AM ET · 3 min read
+- [← Back to Headlines](https://covalentnpu.com/) All of Friday, December 25, 2026

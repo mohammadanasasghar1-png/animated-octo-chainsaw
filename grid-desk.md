@@ -2,7 +2,7 @@
 
 > Try a what-if on a toy grid (heat wave, windy night, data center, line repair), then see measured results for Covalent's NPU and processor routes, each with its baseline.
 
-Source: https://covalentnpu.com/grid-desk.html  
+Source: https://covalentnpu.com/grid-desk  
 Publisher: Covalent (covalentnpu.com)
 
 Dashboard
@@ -142,7 +142,7 @@ Outcome
 
 Processor win, NPU loss
 
-Every column is a real test on NPU hardware, December 2026. Full list with dates: [Results](https://covalentnpu.com/results.html) .
+Every column is a real test on NPU hardware, December 2026. Full list with dates: [Results](https://covalentnpu.com/results) .
 
 ## Exact Every Time
 
@@ -166,6 +166,6 @@ Real test, December 15, 2026. Baseline: HiGHS answers for the same hours.
 
 Three Questions Behind Every Power Trade
 
-[Read the Thesis](https://covalentnpu.com/thesis.html)
+[Read the Thesis](https://covalentnpu.com/thesis)
 
 Scenario list and the path, hour and price framing follow [Enverus](https://www.enverus.com/) , The Virtual Power Trading Playbook: A Guide to Path, Timing and Price (August 2025). Covalent is not affiliated with Enverus.

@@ -2,12 +2,12 @@
 
 > Every grid-hour certified exact on the NPU: 25,200 hours of real French demand, up to 18.4x faster and 23.9x less energy than HiGHS solving each hour from scratch.
 
-Source: https://covalentnpu.com/grids.html  
+Source: https://covalentnpu.com/grids  
 Publisher: Covalent (covalentnpu.com)
 
 Every hour certified exact on the NPU: up to 18.4x faster than HiGHS solving each hour from scratch
 
-[See the Results](https://covalentnpu.com/results.html) Compare
+[See the Results](https://covalentnpu.com/results) Compare
 
 Illustration: prices rippling across the tiles
 
@@ -276,6 +276,6 @@ The NPU route draws the least power; hot-started HiGHS, the stronger baseline, u
 
 The full notes carry the method, the mistakes and a self-quiz.
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)
 
 Method detail is held back until the patent is filed.

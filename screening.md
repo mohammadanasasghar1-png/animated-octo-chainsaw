@@ -2,7 +2,7 @@
 
 > Every single-line outage on a 9,241-bus grid checked every hour on the NPU: 0 of 162,000 true overloads missed, 1.8x less energy than tuned CPU code.
 
-Source: https://covalentnpu.com/screening.html  
+Source: https://covalentnpu.com/screening  
 Publisher: Covalent (covalentnpu.com)
 
 Every single-line outage checked, every hour, on the NPU
@@ -110,4 +110,4 @@ Whole system
 
 About 1.3x less energy vs the tuned CPU
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)

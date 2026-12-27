@@ -2,7 +2,7 @@
 
 > Opening direction read from a ring of eight markets: 85 to 93% right on strong-signal days in a pre-registered held-out test, against 55 to 71% on the placebo.
 
-Source: https://covalentnpu.com/markets.html  
+Source: https://covalentnpu.com/markets  
 Publisher: Covalent (covalentnpu.com)
 
 Opening direction, read from a ring of eight markets
@@ -95,4 +95,4 @@ Next-day moves
 
 Single-stock prediction
 
-[See the Results](https://covalentnpu.com/results.html)
+[See the Results](https://covalentnpu.com/results)

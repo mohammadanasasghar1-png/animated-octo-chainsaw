@@ -2,10 +2,10 @@
 
 > A transformer's work grows with the square of a text's length; Covalent's Ripple's grows in step with it. That put Ripple 9.4 times ahead of a same-size transformer on 2,048 characters, and on top of that saving Ripple drafted 64 characters in one pass, with sharper first guesses.
 
-Source: https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step.html  
+Source: https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/headlines.html)  › Sunday, December 27, 2026 › Real test · n against n²
+[Headlines](https://covalentnpu.com/)  › Sunday, December 27, 2026 › Real test · n against n²
 
 Real test · n against n²
 
@@ -16,9 +16,9 @@ Real test · n against n²
 AI models that read and write text pay for every character they handle, and how that cost grows with length decides how much text they can afford. In a transformer, the design behind most of today's AI, every character is compared with every other, so the work grows with the square of the text's length, n²: twice the text, four times the work. Covalent presents Ripple, a design in which each character exchanges information only with nearby characters for a fixed number of steps, so its work grows with n. On one server processor core, Ripple read 1,024 characters in 17.4 milliseconds against 62.1 for a transformer of the same width, and 2,048 characters in 32 against 302; doubling the text raised Ripple's time 1.8 times and the transformer's 4.9 times, close to the 2 and 4 that n and n² predict. Covalent then tested a second, separate saving: drafting several characters in one pass, a published method. After the same training on 64,000 passages of the enwik8 Wikipedia benchmark, Ripple drafted 64 characters in one 2.4-millisecond pass instead of 64 passes taking 129, and its guess for the first drafted character carried 3.27 bits of doubt against 3.80 for the transformer.
 
 **Earlier in the Model architecture design series**
-- [Dec 26: Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph.html)
-- [Dec 24: Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
-- [Dec 23: Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
+- [Dec 26: Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph)
+- [Dec 24: Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs)
+- [Dec 23: Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy)
 
 A transformer, the design behind most of today's AI, does work that grows with the square of a text's length. Covalent's Ripple does work that grows in step with it. On one server processor core that put Ripple 3.6 times ahead of a transformer of the same width at 1,024 characters, and 9.4 times ahead at 2,048. This article explains why, what it means, and a second saving on top: Ripple drafting the next 64 characters in one pass, with sharper first guesses than the transformer.
 
@@ -170,4 +170,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/headlines.html) All of Sunday, December 27, 2026
+- [← Back to Headlines](https://covalentnpu.com/) All of Sunday, December 27, 2026
