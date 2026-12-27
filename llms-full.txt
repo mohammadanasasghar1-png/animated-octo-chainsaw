@@ -2232,9 +2232,9 @@ Real test · public benchmark
 
 Every time a grid operator plans to move power, software must first solve the power flow: the voltage and angle at every substation that make the power going in and out of each one balance. The standard Newton method is exact but works one case at a time, so researchers are training AI models to give fast answers for thousands of cases, and an MIT lab released PF-Delta, a public benchmark with its own data, split and error score, to compare them. Covalent presents Wire Ripple, one of its small AI designs laid out along the grid's real power lines, trained at an equal compute budget against a transformer and Covalent's other designs. On PF-Delta's 118-bus grid, with every model trained for 20 minutes on one server processor thread and scored on 6,000 unseen cases, Wire Ripple left an average of 2.10 megawatts of unexplained power per substation with nothing out of service, against 2.80 for the transformer, 25% less, and 3.79 against 4.73, 20% less, with up to two lines out. Covalent's one-row Ripple, at almost the same size as the transformer, also beat it, at 2.42.
 
-**Previously on Today at Covalent**
+**Earlier in the Grid series**
 - [Dec 24: Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster.html)
-- [Dec 24: Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
+- [Dec 21: Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids.html)
 
 Given the same 20 minutes of training, Covalent's Wire Ripple made 25% less error than a transformer on PF-Delta, a public power-flow benchmark released by an MIT lab. On the 118-bus test grid it left 2.10 megawatts of unexplained power per substation, against 2.80 for the transformer. With one or two power lines out of service, the lead held at 20% to 23%.
 
@@ -2272,7 +2272,7 @@ As an everyday picture: give two students the same 20 minutes to study a city's 
 
 Footnote: this is a software-layer result, measured on a server processor. The classic Newton method remains about a million times more exact; the case for AI models is checking many cases quickly. Near voltage collapse, the hardest 600 cases, the designs were close: 24.7 for Wire Ripple against 26.2 for the transformer.
 
-**Next episode**
+**Next in the Grid series**
 
 The same race moves to the AI PC: each design trained for the same time on the processor, the graphics chip and the NPU, then scored on the same 6,000 unseen cases, so accuracy and chip come from one machine.
 
