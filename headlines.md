@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Friday, December 25, 2026
+Saturday, December 26, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -13,71 +13,61 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Friday, December 25, 2026** Today's front page · times are New York time
+**Saturday, December 26, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-3:15 AM ETReal test · electricity markets
+8:20 PM ETReal test · email as a graph
 
-## [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)
+## [Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph.html)
 
-The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work.
+Ripple read 2,346 email threads and 1,040 people in 25 milliseconds, against 193 for a full transformer, and named more hidden topics in every run. Turned into a graph, the same mailbox put the right email in the top five for 23 of 24 questions, against 10 for ordinary mail search.
 
-A state deciding when to sell power is like a household with a full pantry: selling food next door makes sense at noon, but not if it must buy dinner back at a higher price.
+Two wins. Ripple reads all the mail in about an eighth of the time and understands more of it. And once the mail is a graph, with strings tied between each message, its people and its subject, a question can follow the strings straight to the right email.
 
-Baseline: the open-source solver HiGHS starting from scratch each hour, on the processor of the same AI PC. Covalent’s time covers the NPU and the exact finish on the main processor. Median week, full year of 2019 French demand, public 9,241-point test grid.
+Baselines: for reading, a transformer of the same width that compares every item with every other item, on one server processor core. For search, one ordinary mail search using the same words.
 
-Nevada’s figures come from public filings and federal data. The speed test used French demand on a public test grid, not Nevada’s grid.
+A software-layer result from one mailbox on a server processor; no NPU result is claimed. The search questions were written by the graph's builder.
 
-[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)
+[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph.html)
 
-#### Time for one week of hourly schedules, 9,241-point grid (median over a full year)
+#### Time to read the whole mailbox once (milliseconds, lower is better; one server processor core)
 
-CovalentNPU with exact finish
+Full transformerevery item against every item
 
-2.8 s
+193 ms
 
-HiGHSfrom scratch each hour
+Ripple with the graph (Covalent)date order and links
 
-49 s
+30 ms
 
-**Whose cost** Each state answers to its own residents, not to the whole region.
+Transformer with the graphlinks only
 
-**Which hour** A sale that lowers bills at noon can raise them in the evening.
+28 ms
 
-**Which market** The same four questions fit Nevada, California, New York, Massachusetts and Texas.
+Ripple, no graph needed (Covalent)plain date order
 
-8:20 PM ETReal test · public benchmark
+25 ms
 
-### [On a public MIT power-flow benchmark, Covalent's design makes 25% less error than a transformer](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error.html)
+Ripple on links only (Covalent)fastest in the test
 
-Given the same 20 minutes of training, Covalent's Wire Ripple left 2.10 megawatts of unexplained power per substation on a 118-bus grid, against 2.80 for a transformer, and stayed ahead with one or two lines out of service.
+18 ms
 
-#### Error per substation, 118-bus grid, nothing out of service (MW-equivalent, lower is better; 2 runs, 20 minutes each)
+**Faster** 25 ms against 193 ms for the full transformer, 7.9 times faster, with no graph needed.
 
-Wire Ripple (Covalent)follows the real power lines
+**More accurate** 64.7 of 100 hidden topics named, against 57.8, ahead on all four new splits.
 
-2.10
-
-Ripple (Covalent)grid laid out in one row
-
-2.42
-
-Transformersame 20 minutes
-
-2.80
-
-Straight-line modelthe starting point for all
-
-3.33
-
-Before a grid operator moves power, software must work out the voltage at every substation. Covalent's design, which reads the grid along its real power lines, got closer to the true answer than a transformer given the same time.
-
-A software-layer result on a server processor, error not speed: no speed or NPU result is claimed. The classic Newton method is still far more exact, but it is slow to run case by case. Wire Ripple has 209,621 weights against 157,973 for the transformer; the one-row Ripple, at 163,541, also beat it.
-
-[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error.html)
+**Easier to search** Right email in the top five for 23 of 24 questions, against 10 for ordinary mail search.
 
 ## Earlier front pages
+
+Friday, December 25, 2026
+
+Real test · electricity markets
+
+### [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)
+
+The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work. [Read the story →](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions.html)  [Also that day: 25% less error than a transformer on a public power-flow benchmark →](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error.html)
 
 Thursday, December 24, 2026
 
