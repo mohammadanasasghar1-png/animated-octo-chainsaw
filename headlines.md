@@ -17,39 +17,43 @@ Illustration: a change rippling across tiles
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-3:40 PM ETReal test · drafting in one step
+3:40 PM ETReal test · n against n²
 
-## [Covalent's Ripple drafts 64 characters in one step, guessing the next few better than a transformer](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step.html)
+## [Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step.html)
 
-Writing 64 characters of Wikipedia text in one pass took Ripple 2.4 milliseconds, against 129 for 64 one-character passes, and its guesses were sharper than a same-size transformer's: 3.27 bits of doubt on the first drafted character against 3.80. Each pass is cheaper too, because Ripple's work grows with the length of the text, n, while a transformer's grows with n².
+A transformer compares every character with every other, so its work grows with the square of a text's length, n²; Ripple's grows with n. On one server processor core that put Ripple 3.6 times ahead at 1,024 characters and 9.4 times at 2,048. Ripple also drafted 64 characters of Wikipedia text in one 2.4-millisecond pass, with sharper first guesses than a same-size transformer: 3.27 bits of doubt against 3.80.
 
-Ripple can write a short sentence in one go instead of one character at a time, and its nearest guesses are better than a transformer's. Underneath, a transformer's work quadruples when the text doubles; Ripple's only doubles, so the longer the text, the further ahead Ripple gets.
+Make a text twice as long and a transformer does four times the work, while Ripple does twice, so the longer the text, the further ahead Ripple gets. Ripple can also write a short sentence in one go instead of one character at a time, and its nearest guesses are better.
 
-Baseline: a transformer of the same width, trained on the same 64,000 Wikipedia passages in the same order, on one server processor core. Yardstick: knowing only how common each character is, 5.05 bits.
+Baseline: a transformer of the same width, timed on the same server processor core; for drafting, trained on the same 64,000 Wikipedia passages in the same order. Yardstick for guesses: knowing only how common each character is, 5.05 bits.
 
-A software-layer result from one training run per design on a server processor; no NPU result is claimed. Speed was timed with untrained models, one text at a time.
+A software-layer result on a server processor; no NPU result is claimed. Times by length were measured with untrained models on Dec 23; drafting scores come from one training run per design.
 
 [Read the full story · 6 min read →](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step.html)
 
-#### Doubt about the first character of a 64-character draft (bits per character, lower is better)
+#### Time to read one text (milliseconds, lower is better; one server processor core)
 
-Transformersame width, same training
+Transformer, 2,048 charactersevery character against every other
 
-3.80 bits
+302 ms
 
-Lattice (Covalent)
+Ripple, 2,048 characters (Covalent)9.4 times faster
 
-3.34 bits
+32 ms
 
-Ripple (Covalent)sharpest first guess
+Transformer, 1,024 characters
 
-3.27 bits
+62.1 ms
 
-**One step** 64 characters in 2.4 ms instead of 129 ms over 64 steps, 54 times quicker.
+Ripple, 1,024 characters (Covalent)3.6 times faster
 
-**Sharper near guesses** First drafted character: 3.27 bits of doubt against 3.80 for the transformer.
+17.4 ms
 
-**Better one at a time** 2.33 bits per character against 2.48 in ordinary writing.
+**n, not n²** Twice the text: twice the work for Ripple, four times for the transformer.
+
+**Further ahead on long text** 3.6 times faster at 1,024 characters, 9.4 times at 2,048.
+
+**Sharper drafts** 64 characters in one 2.4 ms pass; first guess 3.27 bits of doubt against 3.80.
 
 ## Earlier front pages
 
