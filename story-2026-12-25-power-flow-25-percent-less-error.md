@@ -57,7 +57,7 @@ Footnote: this is a software-layer result, measured on a server processor. The c
 
 **Next in the Grid series**
 
-The same race moves to the AI PC: each design trained for the same time on the processor, the graphics chip and the NPU, then scored on the same 6,000 unseen cases, so accuracy and chip come from one machine.
+The same race moves to the AI PC: each design trained for the same time on that one machine, then scored on the same 6,000 unseen cases on its processor, graphics chip and NPU, so the error and the chip come from one machine.
 
 ### Key numbers
 
