@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/headlines.html  
 Publisher: Covalent (covalentnpu.com)
 
-Saturday, December 26, 2026
+Sunday, December 27, 2026
 
 Each day’s most important results, newest first, in plain words
 
@@ -13,53 +13,53 @@ Illustration: a change rippling across tiles
 
 ## Today at Covalent
 
-**Saturday, December 26, 2026** Today's front page · times are New York time
+**Sunday, December 27, 2026** Today's front page · times are New York time
 
 Like a newspaper: each day the front page carries that day’s most important results. Tomorrow it moves down the page and new results take the top. Every number names what it is compared against.
 
-8:20 PM ETReal test · email as a graph
+3:40 PM ETReal test · drafting in one step
 
-## [Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph.html)
+## [Covalent's Ripple drafts 64 characters in one step, guessing the next few better than a transformer](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step.html)
 
-Ripple read 2,346 email threads and 1,040 people in 25 milliseconds, against 193 for a full transformer, and named more hidden topics in every run. Turned into a graph, the same mailbox put the right email in the top five for 23 of 24 questions, against 10 for ordinary mail search.
+Writing 64 characters of Wikipedia text in one pass took Ripple 2.4 milliseconds, against 129 for 64 one-character passes, and its guesses were sharper than a same-size transformer's: 3.27 bits of doubt on the first drafted character against 3.80. Each pass is cheaper too, because Ripple's work grows with the length of the text, n, while a transformer's grows with n².
 
-Two wins. Ripple reads all the mail in about an eighth of the time and understands more of it. And once the mail is a graph, with strings tied between each message, its people and its subject, a question can follow the strings straight to the right email.
+Ripple can write a short sentence in one go instead of one character at a time, and its nearest guesses are better than a transformer's. Underneath, a transformer's work quadruples when the text doubles; Ripple's only doubles, so the longer the text, the further ahead Ripple gets.
 
-Baselines: for reading, a transformer of the same width that compares every item with every other item, on one server processor core. For search, one ordinary mail search using the same words.
+Baseline: a transformer of the same width, trained on the same 64,000 Wikipedia passages in the same order, on one server processor core. Yardstick: knowing only how common each character is, 5.05 bits.
 
-A software-layer result from one mailbox on a server processor; no NPU result is claimed. The search questions were written by the graph's builder.
+A software-layer result from one training run per design on a server processor; no NPU result is claimed. Speed was timed with untrained models, one text at a time.
 
-[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph.html)
+[Read the full story · 6 min read →](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step.html)
 
-#### Time to read the whole mailbox once (milliseconds, lower is better; one server processor core)
+#### Doubt about the first character of a 64-character draft (bits per character, lower is better)
 
-Full transformerevery item against every item
+Transformersame width, same training
 
-193 ms
+3.80 bits
 
-Ripple with the graph (Covalent)date order and links
+Lattice (Covalent)
 
-30 ms
+3.34 bits
 
-Transformer with the graphlinks only
+Ripple (Covalent)sharpest first guess
 
-28 ms
+3.27 bits
 
-Ripple, no graph needed (Covalent)plain date order
+**One step** 64 characters in 2.4 ms instead of 129 ms over 64 steps, 54 times quicker.
 
-25 ms
+**Sharper near guesses** First drafted character: 3.27 bits of doubt against 3.80 for the transformer.
 
-Ripple on links only (Covalent)fastest in the test
-
-18 ms
-
-**Faster** 25 ms against 193 ms for the full transformer, 7.9 times faster, with no graph needed.
-
-**More accurate** 64.7 of 100 hidden topics named, against 57.8, ahead on all four new splits.
-
-**Easier to search** Right email in the top five for 23 of 24 questions, against 10 for ordinary mail search.
+**Better one at a time** 2.33 bits per character against 2.48 in ordinary writing.
 
 ## Earlier front pages
+
+Saturday, December 26, 2026
+
+Real test · email as a graph
+
+### [Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph.html)
+
+Ripple read 2,346 email threads and 1,040 people in 25 milliseconds, against 193 for a full transformer, and named more hidden topics in every run. Turned into a graph, the same mailbox put the right email in the top five for 23 of 24 questions, against 10 for ordinary mail search. [Read the story →](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph.html)
 
 Friday, December 25, 2026
 

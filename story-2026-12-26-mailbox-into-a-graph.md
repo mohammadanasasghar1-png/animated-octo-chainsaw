@@ -15,7 +15,7 @@ Real test · email as a graph
 
 Years of email hold answers that are hard to find again, because a mailbox stores messages as a list and leaves out how they connect. A standard transformer can work the connections out, but it compares every item with every other item, so twice the mail means about four times the work. Covalent presents two answers, tested on one real mailbox of 2,346 threads and 1,040 people. The first is Ripple, an AI design whose work grows only in step with the mail. It read the mailbox in 25 milliseconds on one server processor core, against 193 for a full transformer, 7.9 times faster, and its lead reached 35 times on eight copies of the mailbox. It was also more accurate, naming the topic of 64.7 out of 100 emails whose text was hidden, against 57.8. The second is a graph that ties each email to its people and subject once and then only adds new mail. Searching it put the right email in the first five results for 23 of 24 questions, against 10 for one ordinary mail search.
 
-**Earlier in the AI designs series**
+**Earlier in the Model architecture design series**
 - [Dec 24: Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs.html)
 - [Dec 23: Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy.html)
 
