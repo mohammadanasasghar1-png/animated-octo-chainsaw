@@ -47,6 +47,36 @@ HiGHSfrom scratch each hour
 
 **Which market** The same four questions fit Nevada, California, New York, Massachusetts and Texas.
 
+8:20 PM ETReal test · public benchmark
+
+### [On a public MIT power-flow benchmark, Covalent's design makes 25% less error than a transformer](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error.html)
+
+Given the same 20 minutes of training, Covalent's Wire Ripple left 2.10 megawatts of unexplained power per substation on a 118-bus grid, against 2.80 for a transformer, and stayed ahead with one or two lines out of service.
+
+#### Error per substation, 118-bus grid, nothing out of service (MW-equivalent, lower is better; 2 runs, 20 minutes each)
+
+Wire Ripple (Covalent)follows the real power lines
+
+2.10
+
+Ripple (Covalent)grid laid out in one row
+
+2.42
+
+Transformersame 20 minutes
+
+2.80
+
+Straight-line modelthe starting point for all
+
+3.33
+
+Before a grid operator moves power, software must work out the voltage at every substation. Covalent's design, which reads the grid along its real power lines, got closer to the true answer than a transformer given the same time.
+
+A software-layer result on a server processor, error not speed: no speed or NPU result is claimed. The classic Newton method is still far more exact, but it is slow to run case by case. Wire Ripple has 209,621 weights against 157,973 for the transformer; the one-row Ripple, at 163,541, also beat it.
+
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error.html)
+
 ## Earlier front pages
 
 Thursday, December 24, 2026
