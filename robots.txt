@@ -3,6 +3,7 @@
 
 User-agent: Googlebot
 Disallow: /_cv
+Disallow: /founder.md
 Allow: /
 
 User-agent: Bingbot
