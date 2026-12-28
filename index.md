@@ -5,49 +5,57 @@
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
-**Sunday, December 27, 2026** Today's front page · times are New York time
+**Monday, December 28, 2026** Today's front page · times are New York time
 
 Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/overview) [For investors →](https://covalentnpu.com/investors)
 
-3:40 PM ETReal test · n against n²
+6:00 PM ETReal test · NPU
 
-## [Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step)
+## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
 
-A transformer compares every character with every other, so its work grows with the square of a text's length, n²; Ripple's grows with n. On one server processor core that put Ripple 3.6 times ahead at 1,024 characters and 9.4 times at 2,048. Ripple also drafted 64 characters of Wikipedia text in one 2.4-millisecond pass, with sharper first guesses than a same-size transformer: 3.27 bits of doubt against 3.80.
+On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
 
-Make a text twice as long and a transformer does four times the work, while Ripple does twice, so the longer the text, the further ahead Ripple gets. Ripple can also write a short sentence in one go instead of one character at a time, and its nearest guesses are better.
+An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
 
-Baseline: a transformer of the same width, timed on the same server processor core; for drafting, trained on the same 64,000 Wikipedia passages in the same order. Yardstick for guesses: knowing only how common each character is, 5.05 bits.
+Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
 
-A software-layer result on a server processor; no NPU result is claimed. Times by length were measured with untrained models on Dec 23; drafting scores come from one training run per design.
+An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
 
-[Read the full story · 6 min read →](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step)
+[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
 
-#### Time to read one text (milliseconds, lower is better; one server processor core)
+#### Time to read one text on the NPU (milliseconds, lower is better)
 
-Transformer, 2,048 charactersevery character against every other
+Transformer, 2,048 charactersthe standard design
 
-302 ms
+26.27 ms
 
-Ripple, 2,048 characters (Covalent)9.4 times faster
+Ripple, 2,048 characters (Covalent)4.0 times faster
 
-32 ms
+6.51 ms
 
 Transformer, 1,024 characters
 
-62.1 ms
+5.89 ms
 
-Ripple, 1,024 characters (Covalent)3.6 times faster
+Ripple, 1,024 characters (Covalent)1.3 times faster
 
-17.4 ms
+4.39 ms
 
-**n, not n²** Twice the text: twice the work for Ripple, four times for the transformer.
+**Same chip, same text** Both designs ran on the NPU of one AI PC, taking turns, against each other.
 
-**Further ahead on long text** 3.6 times faster at 1,024 characters, 9.4 times at 2,048.
+**The lead grows with length** 1.3 times at 1,024 characters, 4.0 times at 2,048.
 
-**Sharper drafts** 64 characters in one 2.4 ms pass; first guess 3.27 bits of doubt against 3.80.
+**Same answers on the NPU** Ripple's top guess matched the processor's on 98.1% of 4,800 characters.
 
 ## Earlier front pages
+
+Sunday, December 27, 2026
+
+Real test · n against n²
+
+### [Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step)
+
+A transformer compares every character with every other, so its work grows with the square of a text's length, n²; Ripple's grows with n. On one server processor core that put Ripple 3.6 times ahead at 1,024 characters and 9.4 times at 2,048. Ripple also drafted 64 characters of Wikipedia text in one 2.4-millisecond pass, with sharper first guesses than a same-size transformer: 3.27 bits of doubt against 3.80. [Read the story →](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step)
 
 Saturday, December 26, 2026
 
