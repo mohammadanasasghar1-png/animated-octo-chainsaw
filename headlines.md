@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 **Monday, December 28, 2026** Today's front page · times are New York time
 
-Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/) [For investors →](https://covalentnpu.com/investors)
+Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/applications) [For investors →](https://covalentnpu.com/investors)
 
 #### Time to read one text on the NPU (milliseconds, lower is better)
 

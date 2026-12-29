@@ -229,3 +229,6 @@ header.bar .go,header.bar .right>a{white-space:nowrap}@media(min-width:1001px) a
 .vista.wide169 img,.vista video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:var(--night)}
 .w .made>p{font-size:17px;line-height:1.5;margin:0;max-width:720px;color:var(--soft)}.w .switch .made>p{color:#d5dae0}
 .where-next{padding:clamp(8px,2vw,28px) var(--gut,24px) clamp(56px,7vw,104px)}.where-next .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0}
+.w .vista.wide169{position:relative}.filmkeys{display:flex;gap:10px;position:absolute;top:18px;right:calc(var(--side) + 18px);margin:0}.filmkeys[hidden],.filmkeys [hidden]{display:none}.filmkeys button{font:500 15px/1 var(--font);color:#151a22;background:#ffffff;border:1px solid #151a22;border-radius:99px;padding:11px 18px;min-height:40px;cursor:pointer}.filmkeys .pp{background:#151a22;color:#ffffff;border-color:#8d98a6;min-width:88px}@media(max-width:860px){.filmkeys{position:static;margin:12px 0 4px}}.vista video{cursor:pointer}
+.start.named.front{padding-top:clamp(28px,3.2vw,46px)}.w .start.front h1{font-size:clamp(40px,5.6vw,84px)}.start.front .acts{margin-top:24px}
+.w .has{display:flex;align-items:center}.w .has a.top{display:inline-block}.w .start.front p.rise{max-width:720px;text-wrap:balance}.w .saying p:not(.mono){text-wrap:pretty}

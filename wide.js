@@ -7,7 +7,12 @@ const show = m => { clearTimeout(wait); if (m && !m.classList.contains('open')) 
 menus.forEach(m => {
   m.addEventListener('pointerenter', e => e.pointerType === 'mouse' && show(m));
   m.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') wait = setTimeout(show, 160); });
-  m.querySelector('.top').addEventListener('click', e => { if (e.detail === 0 || !matchMedia('(hover:hover)').matches) show(m.classList.contains('open') && Date.now() - since > 400 ? null : m); });
+  const top = m.querySelector('.top');
+  // a menu word that is also a link: a mouse click or Enter opens its page; on a touch screen the first tap opens the panel and the second follows the link; arrow down opens the panel from the keyboard
+  if (top.href) { let kind = ''; top.addEventListener('pointerdown', e => { kind = e.pointerType; });
+    top.addEventListener('click', e => { if (kind && kind !== 'mouse' && !m.classList.contains('open')) { e.preventDefault(); show(m); } kind = ''; });
+    top.addEventListener('keydown', e => { if (e.key === 'ArrowDown') { e.preventDefault(); show(m); const a = m.querySelector('.drop a'); a && a.focus(); } }); return; }
+  top.addEventListener('click', e => { if (e.detail === 0 || !matchMedia('(hover:hover)').matches) show(m.classList.contains('open') && Date.now() - since > 400 ? null : m); });
 });
 addEventListener('keydown', e => e.key === 'Escape' && show(null));
 document.addEventListener('click', e => { if (!e.target.closest('.has')) show(null); });
@@ -43,8 +48,20 @@ $$('.twin').forEach(t => {
 // A story's side column that is taller than the window scrolls until its last line shows, then stays
 const side = document.querySelector('.ar aside .stay');
 if (side) { const fit = () => side.style.setProperty('--stay', Math.min(84, innerHeight - side.offsetHeight - 24) + 'px'); fit(); addEventListener('resize', fit); addEventListener('load', fit); }
-// A film that starts by itself, silent, once it is on screen; not for people who asked for less motion or less data
-$$('video.selfplay').forEach(v => { if (still || (navigator.connection && navigator.connection.saveData)) return;
-  let mine = true; const o = new IntersectionObserver(([e]) => { if (!mine) return; if (e.isIntersecting) v.play().catch(() => {}); else if (!v.paused) v.pause(); }, { threshold: .4 }); o.observe(v);
-  v.addEventListener('click', () => { mine = false; }); v.addEventListener('ended', () => { mine = false; }); });
+// A film that starts by itself, silent, once it is on screen, with its own pause button that never hides. Someone who asked for less motion or less data sees the still and can press Play.
+// The visitor log should count a press, not an automatic start or stop, so those two events are held back from it; how far the film got (a quarter, half, three quarters, the end) is still counted.
+$$('video.selfplay').forEach(v => {
+  const k = v.parentNode.querySelector('.filmkeys'), b = k.querySelector('.pp'), f = k.querySelector('.fs'); let mine = true, own = '';
+  v.controls = false; k.hidden = false;
+  const say = () => { const t = v.ended ? 'Play again' : v.paused ? 'Play' : 'Pause'; b.textContent = t; b.setAttribute('aria-label', t + ' the film'); };
+  document.addEventListener('play', e => { if (e.target !== v) return; if (own === 'play') e.stopImmediatePropagation(); own = ''; say(); }, true);
+  document.addEventListener('pause', e => { if (e.target !== v) return; if (own === 'pause') e.stopImmediatePropagation(); own = ''; say(); }, true);
+  v.addEventListener('ended', () => { mine = false; say(); });
+  const press = () => { mine = false; own = ''; v.paused ? v.play().catch(() => {}) : v.pause(); };
+  b.addEventListener('click', press); v.addEventListener('click', press);
+  if (v.requestFullscreen || v.webkitEnterFullscreen) f.addEventListener('click', () => v.requestFullscreen ? v.requestFullscreen().catch(() => {}) : v.webkitEnterFullscreen()); else f.hidden = true;
+  say(); if (still || (navigator.connection && navigator.connection.saveData)) return;
+  new IntersectionObserver(([e]) => { if (!mine) return;
+    if (e.isIntersecting && v.paused) { own = 'play'; v.play().catch(() => { own = ''; }); } else if (!e.isIntersecting && !v.paused) { own = 'pause'; v.pause(); } }, { threshold: .4 }).observe(v);
+});
 }

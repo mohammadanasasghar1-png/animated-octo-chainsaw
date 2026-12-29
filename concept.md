@@ -1,15 +1,23 @@
-# The Idea
+# Picture our AI models as a black hole
 
-> The idea behind Covalent's AI models: work with what is near and let the answer spread. Ripple, Ocean, Lattice and Spanner, shown from one drop of water to a black hole.
+> Covalent (covalentnpu.com) builds small AI models and power-grid software for the NPU, the AI chip in new PCs. The idea behind the models, told from one drop of water to a black hole.
 
-Source: https://covalentnpu.com/idea  
+Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
-Work with what is near, and let the answer spread. That is the idea behind Covalent's AI models, told here in pictures drawn from equations.
+The Idea
 
-Blue and gold ripple rings bent up and over a black disc
+Covalent builds small AI models and power-grid software for the NPU, the AI chip in new PCs.
 
-A ripple around a black hole. The black hole is a comparison, not how the software works. Pictures on this page are illustrations, not measurements, and were not made on the NPU. Black hole idea: Mohammad Asghar
+[Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
+
+A ripple around a black hole, drawn from Einstein's equations. The black hole is the picture that ties the four designs together, not how the software works. Pictures on this page are illustrations, not measurements, and were not made on the NPU. The 4x in the film is measured: on the same NPU, Ripple reads 2,048 characters in 6.51 ms and a transformer in 26.27 ms. Black hole idea: Mohammad Asghar
+
+The picture
+
+## Near a black hole, light has no map.
+
+At each step it feels only the gravity where it is, and still the whole picture arrives. Covalent's AI models work in that spirit: each step uses what is near, and the answer spreads.
 
 Where it starts
 
@@ -228,4 +236,4 @@ Gold is where the grid feels the change most. The shading steps outward to where
 
 The extra demand. The layout is the one stored with the data, so it does not look like a map of Britain.
 
-[See all results](https://covalentnpu.com/results) [Read the founder's story](https://covalentnpu.com/founder)
+[See what it solves](https://covalentnpu.com/applications) [See all results](https://covalentnpu.com/results) [Read the founder's story](https://covalentnpu.com/founder)
