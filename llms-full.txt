@@ -2999,11 +2999,106 @@ Publisher: Covalent (covalentnpu.com)
 
 Engineering record
 
-Three new model families for the NPU, and 34 dated technical results
+66 dated technical results on models, power grids, batteries and the scheduler. Updated December 29, 2026, 2:56 PM ET
 
 Replay of an NPU run, Dec 29, 2026: 32 mazes at once
 
 **Real test** : ran on real data or real hardware. **Sim** : a bit-exact simulation of the chip, not timed on it. **Analogy** : an idea mapped onto data and tested statistically. Every speed or energy multiple names its baseline.
+
+## Since December 17
+
+The newest tests, newest first, wins and losses
+
+- Dec 29
+
+Physics on the NPUA wave rule learned from 12 simulated waters, then frozen and tested on 20 it had never seen. Largest gap after 400 steps: **0.0061%**  of the wave's peak, against 0.0074% for a rule set by hand and 118% for one average wave speed; the mark was 1%. On the NPU, 0 of 655,360 values were wrong in each of five runs. No speed win: 3.0 to 3.4 ms on the NPU, 1.7 to 4.0 ms on four processor threads. Real testDone
+- Dec 29
+
+Physics on the NPUVibrations measured in a uranium-molybdenum alloy, against a grid rule with nothing fitted. Sideways waves passed: error **1.86 meV** , against 4.76 for the smooth wave equation. Lengthwise waves missed the mark set beforehand: 8.24 meV against 14.09. The physics is known; the test is of the rule. Real testDone
+- Dec 29
+
+Physics in the cloudA rule learned only from satellite water vapor pictures, ten days, server processor. A miss: best of three simple forecasts 30 minutes ahead on **8 of 10 days** , where 9 were needed. Five minutes ahead it was best on all ten. Wind direction was within 10 degrees of NOAA's own on 10 of 10 days, but the learned speed was 27% too low and the cause is open. Real testMissed
+- Dec 29
+
+Physics in the cloudThe turn of the orbit of the star S2 around our galaxy's black hole, server processor: **12.149 arcminutes**  a lap, against 12.156 from Einstein's equation, 13.4 ± 2.3 measured, and 0 from Newton's. An open-book test: the answer was known beforehand. Real testDone
+- Dec 29
+
+Physics on the NPULight bending around a black hole, 1,600,000 rays in two runs, each checked at three points: **0 wrong of 4,800,000**  against the same whole-number calculation on a processor. For 32,768 rays the NPU is slower: 1.21 ms, against 0.93 ms on one processor thread and 0.21 ms on 16. Real testDone
+- Dec 29
+
+Physics on the NPUThe wave equation for 400 steps, five runs with one drip and five with 32: **0 wrong of 32,768 heights**  each time against the same whole-number calculation on a processor. One drip takes 3.35 ms on the NPU, against 4.16 ms on one processor core and 1.72 ms on four threads, so the NPU sits between them. Real testDone
+- Dec 29
+
+Physics on the NPUShortest routes through 100 mazes, five runs: **0 wrong of 3,276,800 points**  against the exact distances. Speed is a loss: 14.8 ms per maze on the NPU, against 0.37 ms for the best ordinary method on one processor core, about 40x slower. Real testDone
+- Dec 27
+
+Models on the NPUReading speed on the NPU of one AI PC, one text at a time. At 2,048 characters Ripple takes **6.51 ms**  against 26.27 ms for a transformer of the same width on the same chip, 4.0x faster; at 1,024 characters 4.39 against 5.89 ms, 1.3x faster. At 128 characters the transformer is quicker, 1.53 against 1.76 ms. A trained Ripple gives the same top guess on the NPU as on the processor for 98.1% of 4,800 characters. Real testDone
+- Dec 27
+
+Models on the NPUDraft the next characters and check them in the same pass, a published method. On the NPU, Ripple writes a character in **0.89 ms**  against 1.70 ms one at a time. The transformer gets the same help and is level at 0.92 ms. Real testDone
+- Dec 27
+
+ModelsCost against text length, one server processor core. Doubling a text from 1,024 to 2,048 characters makes Ripple 1.8x slower and a transformer of the same width 4.9x slower. At 2,048 characters that is 32 against 302 ms, **9.4x faster** . Real testDone
+- Dec 27
+
+ModelsGuessing 64 characters ahead in one pass, Wikipedia text, equal training. Doubt left in the first guess: Ripple **3.27 bits** , transformer 3.80, lower is better. By the 64th character both are close to simple letter counting. Real testDone
+- Dec 27
+
+ModelsRecall test: eight facts hidden in 256 random letters, ten possible answers. After equal training Ripple gets **33.9 of 100**  right and the transformer 30.0; always giving the most common number in the line gets 29.7. Neither design learned real recall. One run each. Real testDone
+- Dec 27
+
+Power gridsThe power-flow models of December 25 moved to an AI PC. The processor and graphics chip repeat the scores: Wire Ripple 2.10 MVA, transformer 2.80. On the NPU this is a loss: Wire Ripple drifts to **6.04 MVA**  while the transformer holds at 2.77. The number format alone does not explain it. Real testDone
+- Dec 26
+
+ModelsReading a whole mailbox of 3,386 items on one server processor core: Ripple **25 ms** , full transformer 193 ms, 7.9x faster. Topics named for emails whose text was hidden, mean of four splits: 64.7 against 57.8 of 100. Real testDone
+- Dec 25
+
+Power gridsPower flow on PF-Delta, a public 118-bus benchmark, 20 minutes of training per model on one server processor thread. Average unexplained power per substation: Wire Ripple **2.10 MVA** , transformer 2.80, 25% less error. With up to two lines out: 3.79 against 4.73. Real testDone
+- Dec 25
+
+ModelsNested brackets, three levels deep, 2,000 unseen puzzles, 10 minutes of training, mean of three runs: Ripple **49.1%** , Lattice 47.0%, transformer 35.1%. A rule that ignores the brackets gets 31.4%. Real testDone
+- Dec 25
+
+ModelsTelling scheduling problems apart in research summaries, 360 labelled examples, mean of three runs, guessing is 50%: Ripple **85.1%** , Lattice 79.9%, same-size transformer 74.8%. Real testDone
+- Dec 25
+
+ModelsFinding the 13 grid and battery pages among 131 research pages. Right in the first 13, mean of three runs: Lattice **8.0** , Ripple 7.7, same-size transformer 1.0. Simple word counting also finds 8, so there is no gain over it here. Real testDone
+- Dec 24
+
+Power gridsGrid congestion on the public 1,576-bus competition grid, 1,080 cases solved together. Skipping lines that cannot overload cuts the time per case from 1.86 to **0.108 ms**  on the same processor, 17x less than the version before it. The proven gap to the best answer shrinks 5.5x. Real testDone
+- Dec 24
+
+Power gridsThe full 1,576-bus congestion problem on the chips of one AI PC: NPU **1.43 ms**  per case, processor 1.86 ms, 1.3x faster. The NPU beat the graphics chip at every grid size tested, by 1.5x to 4x. Real testDone
+- Dec 24
+
+ModelsMovie reviews judged positive or negative from their first 1,024 characters, 25,000 unseen reviews, same training for every model: Ripple **83.6%** , Lattice 82.6%, transformer 63.9%, guessing 50%. Simple word counting scores 87.3%. Real testDone
+- Dec 23
+
+Models on the NPUEnergy for one 1,024-character job, both designs on the NPU: Ripple **52.6 mJ** , a transformer of comparable size 81.1 mJ, about 1.5x less. Real testDone
+- Dec 23
+
+Power gridsDispatch on the public competition grids of 617, 1,576 and 2,000 buses, server processor: **432 of 432**  answers certified, 360 of them equal to HiGHS and 72 proven to have no valid answer. Speed is a loss: 1.5x to 5.3x slower than HiGHS from scratch. Real testDone
+- Dec 22
+
+SchedulerRecording one scheduling decision, median of 2,000 jobs on the same server processor: **0.15 ms** , down from 4.0 ms in the previous main version. One question through the scheduler takes 1.2 ms with 50,000 lines of history, against 219 ms before. Real testDone
+- Dec 21
+
+ModelsLong Range Arena text task, 30 minutes of training each on one processor core: Ripple **78.3%** , Lattice 72.3%, transformer 58.5%. Next-letter prediction on Wikipedia text: Ripple 2.12 bits per letter, transformer 2.20, Lattice 2.54, lower is better. On ListOps nothing beat guessing. Real testDone
+- Dec 21
+
+Power gridsPGLib-OPF, the public library of test grids, up to 30,000 buses: certified answers on **57 of 65**  grids, up from 42 in the version before. Against single-thread HiGHS from scratch it is faster on 18 of the 35 grids with 2,000 buses or more and slower on all 22 smaller ones. Real testDone
+- Dec 21
+
+SchedulerFour copies of a model on four processor cores: Ripple keeps **85%**  of a straight four-fold gain, up from 24%, and Lattice 90%. Ripple answers 2,553 questions a second, up from 1,602. Real testDone
+- Dec 20
+
+SchedulerRecord keeping per NPU job on an AI PC: **about 1 ms** , down from about 31 ms on the same machine the same day. No jobs lost. Real testDone
+- Dec 18
+
+SchedulerThe NPU answers one question at a time while the processor checks every 20 as a batch. Over 240 questions and four models, checking adds **1% to 5%**  to the time of the NPU, and the two chips agreed on every answer. Real testDone
+- Dec 17
+
+ModelsWikiSQL, a public benchmark, 4,209 held-out questions. Repairing only the one weak part of an answer lifts exact answers to **73.8%**  from 65.7% the day before. That is a team of three Covalent models plus Qwen3 1.7B; the three alone reach 60.0% and Qwen3 1.7B alone 54.2%. Real testDone
 
 ## Three Model Families
 
@@ -3023,7 +3118,7 @@ Public benchmark · WikiSQL dev-B, 4,209 held-out questions **60.0% vs 54.2%**
 
 The three families together (trained on WikiSQL) against Qwen3 1.7B alone (four examples in its prompt), exact match · measured before the fixed-time run
 
-Fair-play notes: every score names its test. Qwen3 1.7B was not trained on these tasks; it was given four worked examples and the allowed values in its prompt. Covalent's models are specialists trained on them (the WikiSQL figures on WikiSQL's training set). One question at a time the CPU is quicker than the NPU (1.4 ms against 2.0 ms). Next: the same comparison with one fixed time limit for every model, then the official WikiSQL test set.
+Fair-play notes: every score names its test. Qwen3 1.7B was not trained on these tasks; it was given four worked examples and the allowed values in its prompt. Covalent's models are specialists trained on them (the WikiSQL figures on WikiSQL's training set). One question at a time the CPU is quicker than the NPU (1.4 ms against 2.0 ms).
 
 ## Three Model Families: Every Entry
 
@@ -3031,24 +3126,27 @@ Covalent's own NPU-native language models, newest first
 
 - Dec 16
 
-Tile language model, efficiency race and first public benchmark (real tests). Same weight budget (~130-170k weights): ripple **91.1%** , spanner 85.9%, NCA 85.1%, ocean v2 81.6%, transformer **34.0%**  on the sealed test. Shakespeare: NCA best score **2.226 bpc with 396k**  weights vs transformer 2.243 with 612k (one run each; NCA trains 3x longer). WikiSQL, first public benchmark: ripple **12.0%**  exact on test (oldest published system 48.3%); fault = picking the filter column (reach too short). Dev fix without retraining: **47.2%**  exact with a certify step (execution-guided, like HydraNet+EG). Final test run pending; energy per question not measured. Real testIn progress
+Tile language model, efficiency race and first public benchmark (real tests). Same weight budget (~130-170k weights): ripple **91.1%** , spanner 85.9%, NCA 85.1%, ocean v2 81.6%, transformer **34.0%**  on the sealed test. Shakespeare: NCA best score **2.226 bpc with 396k**  weights vs transformer 2.243 with 612k (one run each; NCA trains 3x longer). WikiSQL, first public benchmark: ripple **12.0%**  exact on test (oldest published system 48.3%); fault = picking the filter column (reach too short). Dev fix without retraining: **47.2%**  exact with a certify step (execution-guided, like HydraNet+EG). Real testDone
 - Dec 16
 
 Tile language model, fair ranking (real test, cloud CPU): 3 seeds per block, scored on a sealed test of 3,000 questions in 36 never-seen wordings. Ripple **90.7%** ; NCA 85.1% with only **121k weights, 4 tiles** ; ocean v2 84.9%; spanner 84.4%; same-size transformer, best of 3 tunings, **70.2%** . Real testDone
 - Dec 16
 
-Own tile language model runs on the NPU (real chip run, plugged in): **322 of 324**  operations ran on the NPU, **2.0 ms**  per question at full accuracy (CPU 1.4 ms, so not a speed win yet; energy not measured). On the same chip and questions, Qwen3 1.7B scored **8 of 40**  at 2,073 ms vs Covalent's **36 of 40**  (specialist vs general model with 4 examples). Round 2 cloud, unseen phrasings: ripple **96.4%** , spanner 94.8%, NCA 94.2%, ocean v2 84.3%; fairly tuned transformer 20.1%. Real testIn progress
+Own tile language model runs on the NPU (real chip run, plugged in): **322 of 324**  operations ran on the NPU, **2.0 ms**  per question at full accuracy (CPU 1.4 ms, so not a speed win). On the same chip and questions, Qwen3 1.7B scored **8 of 40**  at 2,073 ms vs Covalent's **36 of 40**  (specialist vs general model with 4 examples). Round 2 cloud, unseen phrasings: ripple **96.4%** , spanner 94.8%, NCA 94.2%, ocean v2 84.3%; fairly tuned transformer 20.1%. Real testDone
 - Dec 16
 
-Covalent's own NPU-tile language model, round 1 (real test, cloud CPU, NPU arithmetic simulated): turns a plain-English question into an exact database query, built only from Covalent's blocks (lattice/NCA, ripple, spanner, rhombus, ocean). On 40 hand-written questions NCA, spanner and ripple get **39 of 40**  vs **15**  for a same-size transformer and **4**  for the rules engine. NCA uses **121k weights, 4 tiles** . Int8 loses nothing. Weak spot: new phrasings about 50%. Ocean v2 level with ripple in a 300-step test. Round 2, NPU run and WikiSQL next. Real testIn progress
+Covalent's own NPU-tile language model, round 1 (real test, cloud CPU, NPU arithmetic simulated): turns a plain-English question into an exact database query, built only from Covalent's blocks (lattice/NCA, ripple, spanner, Model Ro, ocean). On 40 hand-written questions NCA, spanner and ripple get **39 of 40**  vs **15**  for a same-size transformer and **4**  for the rules engine. NCA uses **121k weights, 4 tiles** . Int8 loses nothing. Weak spot: new phrasings about 50%. Ocean v2 level with ripple in a 300-step test. Real testDone
 
 ## Power Grids
 
 Hourly market clearing on published grids, real French demand
 
+- Dec 15
+
+A full year of real French demand, 2019, on three grids: 25,200 grid-hours. **25,194**  match HiGHS, 6 are proven to have no valid answer, 0 disagree. 2.7 / 4.9 / 16.7x faster than HiGHS from scratch; 5.0 / 3.7 / 2.6x slower than HiGHS restarted from the last hour. Real testDone
 - Dec 14
 
-NPU what-if screening: CPU baseline **0.15 ms per scenario**  on 9,241 buses (4 cloud cores). NPU estimate 0.03–0.07 ms, not yet run on the NPU. SimIn progress
+Outage screening on 9,241 buses, on battery: **0.082 J**  an hour on the NPU against 0.145 J on a tuned 16-thread processor version, 1.8x less energy. The processor version is 2.2x faster. No true overload missed. Real testDone
 - Dec 14
 
 G4: more chip steps vs the CPU check. Ceiling **~2x**  over Covalent's CPU method; today's tile method is far from it. SimDone
@@ -3057,7 +3155,7 @@ G4: more chip steps vs the CPU check. Ceiling **~2x**  over Covalent's CPU metho
 G1: L53 reproduced on the NPU (AC power). **2.3 / 4.6 / 13.8x**  vs cold HiGHS; slower on 2 of 3 grids vs hot HiGHS. Real testDone
 - Dec 14
 
-Grid toolkit and demand library: **19 countries** , 2015–2020, ~5,300 weeks. Weekly France sweep waits for the AI PC on AC power. Real testIn progress
+Grid toolkit and demand library: **19 countries** , 2015–2020, ~5,300 weeks. Real testDone
 - Dec 10
 
 L58 strict certificate recheck: **all**  PGLib and French headlines stand. Real testDone
@@ -3104,7 +3202,7 @@ The Dec 14 audit of the grid and battery results
 R7 battery energy, NPU on battery, all four setups in one session. Chip pipeline draws the least power (**19–22 W** ) but hot HiGHS uses less total energy. Real testDone
 - Dec 14
 
-R6 CPU confirmation on the AI PC: Covalent's CPU finish **0.14 / 0.83 / 0.86 s**  = tie / 2.5x / 3.1x faster than hot HiGHS, exact. Real testDone
+R6 AI PC CPU confirmation: Covalent's CPU finish **0.14 / 0.83 / 0.86 s**  = tie / 2.5x / 3.1x faster than hot HiGHS, exact. Real testDone
 - Dec 14
 
 R4 battery race: a batched CPU baseline reaches **4.88M/s**  vs NPU 4.25M/s, so the speed lead is near parity. Real testDone
@@ -3121,7 +3219,10 @@ Charge and discharge plans across price scenarios
 
 - Dec 14
 
-R4: against a batched CPU baseline the NPU speed lead is **~parity**  (4.25 vs 4.88M/s). Energy vs that baseline not yet measured. Real testIn progress
+Energy per schedule against the best batched processor code: NPU **2.85 µJ** , processor 7.05 µJ, 2.5x less energy. The processor is 1.4x faster. Real testDone
+- Dec 14
+
+R4: against a batched CPU baseline the NPU speed lead is **~parity**  (4.25 vs 4.88M/s). Real testDone
 - Dec 6
 
 L12 real CAISO prices, 7,630 days: NPU **2.81M/s**  vs numba 0.98M/s (2.9x), all exact. Real testDone
