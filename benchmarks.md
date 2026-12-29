@@ -72,6 +72,25 @@ Grid, battery and network software. This is separate from the AI models.
 | Outage screening9,241-point grid, on the NPU. | 2.2x slower | 1.8x less | Unsure cases are checked again | The tuned processor code |
 | Shortest path between peopleA network of contacts, on the NPU. | 19x slower | Not measured | Not exact | Dijkstra's method |
 
+Which model for which job
+
+## Example use cases
+
+The first pick for each job, from the scores above.
+
+| Job | What matters | First pick | Why |
+|---|---|---|---|
+| Asking a database in plain English | Accuracy | Ripple | 90.7% exactly right, against 70.2% for a transformer of similar size. |
+| Harder questions, where a wrong answer costs money | Accuracy | The team of models | 60.0% exact on WikiSQL, against 47.4% for Ripple alone and 54.2% for a general model. |
+| Reading long documents quickly | Speed | Ripple on the NPU | 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. |
+| Reading short messages | Speed | A transformer | 128 characters in 1.53 ms, against 1.76 ms for Ripple on the same NPU. |
+| Fitting on a small device | Size | Lattice | 82.6% on movie reviews with 100,000 weights. The transformer had 695,000 and scored 63.9%. |
+| Sorting text by topic | Accuracy | Word counting | 81.5% on nine research topics, against 77.8% for Ripple. |
+| Pricing a large grid, hour after hour | Speed and exactness | Covalent's grid solver on a processor | 504 hours in 0.86 s, against 2.70 s for HiGHS reusing the last hour. |
+| Pricing one small grid, once | Speed | HiGHS | It was faster on all 22 public grids under 2,000 points. |
+| Battery schedules on battery power | Energy | Lattice cells on the NPU | 2.5x less energy than the best processor code, at 0.7x its speed. |
+| Screening every line outage | Energy or speed | The NPU for energy, the processor for speed | 0.082 J an hour on the NPU against 0.145 J. The processor is 2.2x faster. |
+
 Reading the scores
 
 ## What these numbers do and do not say

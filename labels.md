@@ -14,7 +14,7 @@ A multiple means nothing without the thing it is measured against. Each one on t
 ## Three labels, and pictures without one
 
 - Real test: it ran on the chip or the CPU, and the result was measured.
-- No label: a picture or moving figure drawn from an equation that we ran on the NPU and checked against the same calculation on a processor. The large pictures are drawn on other computers from the same equations. The moving tile figures play back values the NPU computed on December 29, 2026, slowed down. Neither says anything about how well the language models read.
+- No label: a picture or moving figure drawn from an equation that we ran on the NPU and checked against the same calculation on a processor. The large pictures are drawn on other computers from the same equations. The road network and the power grid pictures on the home page follow rules not yet tested on the NPU. The moving tile figures play back values the NPU computed on December 29, 2026, slowed down. Neither says anything about how well the language models read.
 - Illustration: a figure that shows the rule. It is not a recording of a chip run.
 - Analogy: a mapping from one problem to another that has not been tested yet.
 

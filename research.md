@@ -1,13 +1,13 @@
 # Exploring.
 
-> Four short papers testing simple neighbor rules against measured data and known answers: a uranium alloy, a learned wave rule on the NPU, satellite wind and the star S2. Includes what missed.
+> Five short papers testing simple neighbor rules against measured data and known answers: a uranium alloy, waves, mazes and light on the NPU, a learned wave rule, satellite wind and the star S2. Includes what missed.
 
 Source: https://covalentnpu.com/research  
 Publisher: Covalent (covalentnpu.com)
 
 Research
 
-Four short papers from December 29, 2026. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
+Five short papers from December 29, 2026. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
 
 [
 
@@ -49,7 +49,17 @@ Paper 4
 
 Ran in the cloud. Open-book test. **Read paper 4**
 
-](https://covalentnpu.com/research-star)
+](https://covalentnpu.com/research-star) [
+
+Paper 5
+
+## Waves, mazes and bent light run on the NPU with no wrong values
+
+0 wrong of 1,638,400 wave heights, 3,276,800 maze distances and 1,600,000 light rays. Passed. A processor was faster.
+
+Ran on the NPU. Known physics. Not a speed win. **Read paper 5**
+
+](https://covalentnpu.com/research-npu)
 
 How the research is done
 

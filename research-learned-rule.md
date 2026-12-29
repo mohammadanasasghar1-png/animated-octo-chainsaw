@@ -94,6 +94,6 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 
 ## References
 
-- Covalent. [What ran on the NPU: the wave equation set by hand](https://covalentnpu.com/headlines#ripple) . December 29, 2026.
+- Covalent. [What ran on the NPU: the wave equation set by hand](https://covalentnpu.com/research-npu) . December 29, 2026.
 
 [All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
