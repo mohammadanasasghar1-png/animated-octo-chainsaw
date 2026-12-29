@@ -5,6 +5,10 @@
 Source: https://covalentnpu.com/research-star  
 Publisher: Covalent (covalentnpu.com)
 
+Blue and gold ovals winding around a small black disc Computed live in your browser. Tap to start a ripple.
+
+Ovals around a black hole, each one turned a little from the last. S2's own turn is about a fifth of a degree on each lap, far too small to see, so the turn here is drawn much larger.
+
 [Research](https://covalentnpu.com/research)
 
 Mohammad Asghar, Covalent, New York

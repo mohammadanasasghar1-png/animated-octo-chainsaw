@@ -32,6 +32,10 @@ Where it starts
 
 ## Water drips into a pond. Nobody tells the far bank, yet the rings arrive.
 
+A drop falling toward a dark pond at dusk, with rings spreading to a low bank
+
+Rings from one spot, worked out with the wave equation and seen from just above the water. The drop, hills and sky are drawn.
+
 The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead. Each works mostly with what is near, one step after another, until the whole picture is there.
 
 The NPU is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.

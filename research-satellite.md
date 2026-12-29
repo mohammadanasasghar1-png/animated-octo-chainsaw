@@ -5,6 +5,10 @@
 Source: https://covalentnpu.com/research-satellite  
 Publisher: Covalent (covalentnpu.com)
 
+Blue and gold streams flowing and turning from left to right Computed live in your browser. Tap to start a ripple.
+
+The wind over ten days, from December 19 at the left to December 28 at the right. The directions come from NOAA's winds, blended together, with their northward part drawn 2.2 times too strong so the turns show.
+
 [Research](https://covalentnpu.com/research)
 
 Mohammad Asghar, Covalent, New York

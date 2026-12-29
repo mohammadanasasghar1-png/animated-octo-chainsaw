@@ -9,8 +9,6 @@ Founder
 
 The founder behind Covalent, and why this problem
 
-Computed live in your browser. Tap to start a ripple.
-
 Portrait of Mohammad (Mo) Asghar, founder of Covalent
 
 Mohammad (Mo) Asghar, New York City

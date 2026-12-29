@@ -5,6 +5,10 @@
 Source: https://covalentnpu.com/research-alloys  
 Publisher: Covalent (covalentnpu.com)
 
+Blue and gold bands lying flat at the right and breaking into sharp folds behind a front Computed live in your browser. Tap to start a ripple.
+
+One tap on a crystal, a moment later. The long waves run ahead, and the short ones trail behind because the crystal has layers. Time runs down. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the known equation, not from a measurement.
+
 [Research](https://covalentnpu.com/research)
 
 Mohammad Asghar, Covalent, New York

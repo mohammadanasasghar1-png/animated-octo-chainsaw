@@ -9,31 +9,47 @@ Research
 
 Four short papers from December 29, 2026. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
 
-[Paper 1
+[
+
+Paper 1
 
 ## Vibrations in a uranium-molybdenum alloy follow a grid more closely than the smooth wave equation
 
 Error of 1.9 meV against 4.8 on sideways waves: passed. 8.2 against 14.1 on lengthwise waves: missed its mark.
 
-Ran on the NPU. Known physics.](https://covalentnpu.com/research-alloys) [Paper 2
+Ran on the NPU. Known physics. **Read paper 1**
+
+](https://covalentnpu.com/research-alloys) [
+
+Paper 2
 
 ## A wave rule learned from examples runs on the NPU with no wrong values
 
 Largest gap on 20 waters it had never seen: 0.0061% of the wave's peak, where 1% was allowed. Passed.
 
-Ran on the NPU. Simulated water. Not a speed win.](https://covalentnpu.com/research-learned-rule) [Paper 3
+Ran on the NPU. Simulated water. Not a speed win. **Read paper 2**
+
+](https://covalentnpu.com/research-learned-rule) [
+
+Paper 3
 
 ## A rule learned from satellite pictures finds the wind's direction, but not its speed
 
 Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark.
 
-Ran in the cloud. Data: NOAA GOES-19.](https://covalentnpu.com/research-satellite) [Paper 4
+Ran in the cloud. Data: NOAA GOES-19. **Read paper 3**
+
+](https://covalentnpu.com/research-satellite) [
+
+Paper 4
 
 ## The black hole rule, with the pull of gravity added, turns the orbit of the star S2
 
 12.149 arcminutes a lap, against 12.156 from Einstein's equation and 13.4 ± 2.3 measured.
 
-Ran in the cloud. Open-book test.](https://covalentnpu.com/research-star)
+Ran in the cloud. Open-book test. **Read paper 4**
+
+](https://covalentnpu.com/research-star)
 
 How the research is done
 

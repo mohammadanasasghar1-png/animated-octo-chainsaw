@@ -162,6 +162,10 @@ Where it starts
 
 ## Water drips into a pond. Nobody tells the far bank, yet the rings arrive.
 
+A drop falling toward a dark pond at dusk, with rings spreading to a low bank
+
+Rings from one spot, worked out with the wave equation and seen from just above the water. The drop, hills and sky are drawn.
+
 The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead. Each works mostly with what is near, one step after another, until the whole picture is there.
 
 The NPU is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.
@@ -820,8 +824,6 @@ Publisher: Covalent (covalentnpu.com)
 Founder
 
 The founder behind Covalent, and why this problem
-
-Computed live in your browser. Tap to start a ripple.
 
 Portrait of Mohammad (Mo) Asghar, founder of Covalent
 
@@ -2407,31 +2409,47 @@ Research
 
 Four short papers from December 29, 2026. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
 
-[Paper 1
+[
+
+Paper 1
 
 ## Vibrations in a uranium-molybdenum alloy follow a grid more closely than the smooth wave equation
 
 Error of 1.9 meV against 4.8 on sideways waves: passed. 8.2 against 14.1 on lengthwise waves: missed its mark.
 
-Ran on the NPU. Known physics.](https://covalentnpu.com/research-alloys) [Paper 2
+Ran on the NPU. Known physics. **Read paper 1**
+
+](https://covalentnpu.com/research-alloys) [
+
+Paper 2
 
 ## A wave rule learned from examples runs on the NPU with no wrong values
 
 Largest gap on 20 waters it had never seen: 0.0061% of the wave's peak, where 1% was allowed. Passed.
 
-Ran on the NPU. Simulated water. Not a speed win.](https://covalentnpu.com/research-learned-rule) [Paper 3
+Ran on the NPU. Simulated water. Not a speed win. **Read paper 2**
+
+](https://covalentnpu.com/research-learned-rule) [
+
+Paper 3
 
 ## A rule learned from satellite pictures finds the wind's direction, but not its speed
 
 Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark.
 
-Ran in the cloud. Data: NOAA GOES-19.](https://covalentnpu.com/research-satellite) [Paper 4
+Ran in the cloud. Data: NOAA GOES-19. **Read paper 3**
+
+](https://covalentnpu.com/research-satellite) [
+
+Paper 4
 
 ## The black hole rule, with the pull of gravity added, turns the orbit of the star S2
 
 12.149 arcminutes a lap, against 12.156 from Einstein's equation and 13.4 ± 2.3 measured.
 
-Ran in the cloud. Open-book test.](https://covalentnpu.com/research-star)
+Ran in the cloud. Open-book test. **Read paper 4**
+
+](https://covalentnpu.com/research-star)
 
 How the research is done
 
@@ -2463,6 +2481,10 @@ The physics in these papers was found by others first. The equations are theirs.
 
 Source: https://covalentnpu.com/research-alloys  
 Publisher: Covalent (covalentnpu.com)
+
+Blue and gold bands lying flat at the right and breaking into sharp folds behind a front Computed live in your browser. Tap to start a ripple.
+
+One tap on a crystal, a moment later. The long waves run ahead, and the short ones trail behind because the crystal has layers. Time runs down. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the known equation, not from a measurement.
 
 [Research](https://covalentnpu.com/research)
 
@@ -2642,6 +2664,10 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 Source: https://covalentnpu.com/research-learned-rule  
 Publisher: Covalent (covalentnpu.com)
 
+Blue and gold rings spreading from one point and bending as they go Computed live in your browser. Tap to start a ripple.
+
+Rings from one drip, over a sea floor that is not flat. They slow down where the water is shallow, and bend. An illustration, not one of the test waters.
+
 [Research](https://covalentnpu.com/research)
 
 Mohammad Asghar, Covalent, New York
@@ -2739,6 +2765,10 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 
 Source: https://covalentnpu.com/research-satellite  
 Publisher: Covalent (covalentnpu.com)
+
+Blue and gold streams flowing and turning from left to right Computed live in your browser. Tap to start a ripple.
+
+The wind over ten days, from December 19 at the left to December 28 at the right. The directions come from NOAA's winds, blended together, with their northward part drawn 2.2 times too strong so the turns show.
 
 [Research](https://covalentnpu.com/research)
 
@@ -2841,6 +2871,10 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 
 Source: https://covalentnpu.com/research-star  
 Publisher: Covalent (covalentnpu.com)
+
+Blue and gold ovals winding around a small black disc Computed live in your browser. Tap to start a ripple.
+
+Ovals around a black hole, each one turned a little from the last. S2's own turn is about a fifth of a degree on each lap, far too small to see, so the turn here is drawn much larger.
 
 [Research](https://covalentnpu.com/research)
 
