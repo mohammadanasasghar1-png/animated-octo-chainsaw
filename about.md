@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Company
 
-Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
+A maze, a wave and an averaging rule
 
 ## About Covalent
 

@@ -9,7 +9,7 @@ For investors
 
 Everything behind the numbers, in seven folders
 
-Replay of an NPU run, Dec 29, 2026: the shortest way through a maze
+The shortest way through a maze
 
 ## Start Here
 

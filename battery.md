@@ -11,7 +11,7 @@ Applications
 
 [See the Results](https://covalentnpu.com/results) Specifications
 
-Replay of an NPU run, Dec 29, 2026: the shortest way through a maze
+The shortest way through a maze
 
 ## Low Energy
 
@@ -27,13 +27,13 @@ Each price scenario is a 96 × 32 grid of time and charge level
 
 The cheapest path through it is the best plan, and every schedule matches the CPU answer
 
-Replay of an NPU run, Dec 29, 2026: the shortest way through a maze
+The shortest way through a maze
 
 ## Batched
 
 10,000 schedules in 2.35 ms on the charger, eight per tile across 32 tiles
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 ## Technical Specifications
 

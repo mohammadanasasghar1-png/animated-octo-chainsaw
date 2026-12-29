@@ -9,7 +9,7 @@ Applications
 
 Opening direction, read from a ring of eight markets
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 ## A Separate Application
 
@@ -29,7 +29,7 @@ The chip and the CPU give bit-identical predictions. Only time and energy change
 - Bit-exact
 - NPU 0.30 s
 
-The tile figures replay an NPU run of the wave equation, with no market data in it. The ring is an illustration.
+The tile figures show the wave equation, with no market data in them. The ring is an illustration.
 
 ## From Close to Open
 

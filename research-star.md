@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Blue and gold ovals winding around a small black disc Computed live in your browser. Tap to start a ripple.
 
-**The relativistic precession of an elliptical orbit around a black hole** Ovals around a black hole, each one turned a little from the last. S2's own turn is about a fifth of a degree on each lap, far too small to see, so the turn here is drawn much larger.
+**The relativistic precession of an elliptical orbit around a black hole** Ovals around a black hole, each one turned a little from the last. S2's own turn is about a fifth of a degree on each lap, far too small to see, so the turn here is drawn much larger. This rule ran in the cloud and is not yet tested on the NPU.
 
 [Research](https://covalentnpu.com/research)
 
@@ -57,7 +57,21 @@ Our rule falls 0.007 arcminutes short of the textbook value. That is about 330 t
 
 The measured answer had been read before the test, and the orbit's size comes from the same measurements. The result confirms our calculation, not Einstein. The star was not followed on the NPU.
 
-## 5. Conclusion
+## 5. Retest with newer measurements
+
+This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
+
+A 2024 study [2] measured the turn of star orbits around the same black hole again. The rule is within 1.3 error bars of each of its three results. These results were read before the test, so this one is still open book.
+
+**Table 1.**  Turn per lap, as a multiple of the value from Einstein's equation.
+
+| Stars | Measured | Our rule |
+|---|---|---|
+| S2, all its data | 0.92 ± 0.13 | 0.9994 |
+| S2, newest instrument only | 1.02 ± 0.23 | 0.9994 |
+| Four stars together | 1.14 ± 0.11 | 0.9994 |
+
+## 6. Conclusion
 
 One extra term turns the rule for light into a rule for a star, and it gives the turn that was measured. The next step is a closed-book test: a star whose result nobody here has looked up.
 
@@ -76,5 +90,6 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 ## References
 
 - GRAVITY Collaboration. [Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole](https://arxiv.org/abs/2004.07187) . Astronomy and Astrophysics (2020).
+- [Orbits of stars around the Milky Way's central black hole, 2024 study](https://arxiv.org/abs/2409.12261) .
 
 [All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)

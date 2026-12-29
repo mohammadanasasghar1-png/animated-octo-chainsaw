@@ -9,7 +9,7 @@ Company
 
 Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is our proprietary software architecture for chips.
 
-Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
+A maze, a wave and an averaging rule
 
 ## The Problem
 

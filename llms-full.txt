@@ -19,7 +19,7 @@ Short answers about Covalent (covalentnpu.com), each number with what it was com
 
 [Results](https://covalentnpu.com/results) [Power grids](https://covalentnpu.com/grids)
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 These are the questions people and AI assistants ask most about Covalent. Each answer stands on its own, names what every number was compared with, and links to the page with the full test.
 
@@ -146,7 +146,7 @@ Starting with power grids, battery scheduling, outage screening and markets. Bui
 - **Lattice** One small rule on every square of a sheet
 - **Spanner** Local stops, plus a few long shortcuts
 
-**The curvature of spacetime around a black hole, seen through the bending of light** A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The film was rendered in the cloud. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole concept: Mohammad Asghar. Star positions: d3-celestial, Copyright (c) 2015, Olaf Frohn, [BSD license](https://covalentnpu.com/media/star-list-license.txt)
+**The curvature of spacetime around a black hole, seen through the bending of light** A comparison, not how the software works. The road network in the film follows a rule that is not yet tested on the NPU. The film was rendered in the cloud. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole concept: Mohammad Asghar. Star positions: d3-celestial, Copyright (c) 2015, Olaf Frohn, [BSD license](https://covalentnpu.com/media/star-list-license.txt)
 
 The picture
 
@@ -344,7 +344,7 @@ The rule moves in eight directions, so the bands look slightly angular beside a 
 
 A web of fine blue roads with a few gold highways
 
-**The structure of a graph spanner: a sparse network with bounded detours**
+**The structure of a graph spanner: a sparse network with bounded detours** Drawn from the rule described here, which is not yet tested on the NPU.
 
 Spanner
 
@@ -467,7 +467,7 @@ The constant was then set to nine values from 0.375 to 2.4, with 32,768 rays eac
 
 A branching power network, gold at the upper left and blue toward the right
 
-**The response of a transmission network to a local increase in demand**
+**The response of a transmission network to a local increase in demand** The flow calculation behind this picture is not yet tested on the NPU. The grid solver is.
 
 Power grids
 
@@ -691,7 +691,7 @@ Company
 
 Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is our proprietary software architecture for chips.
 
-Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
+A maze, a wave and an averaging rule
 
 ## The Problem
 
@@ -1014,7 +1014,7 @@ Tested on public data, against named baselines
 
 The problem, the method and the NPU results, each with its baseline
 
-The tile pictures replay NPU runs from Dec 29, 2026. The ring of markets is an illustration. Numbers are real tests on the NPU, December 2026.
+The ring of markets is an illustration. Numbers are real tests on the NPU, December 2026.
 
 ## One method, many markets
 
@@ -1028,7 +1028,7 @@ Real French demand on a 9,241-bus public grid: 18.4x faster on the NPU than HiGH
 
 #### Prices settle across the tiles
 
-Replay of an NPU run, Dec 29, 2026: a simple averaging rule, not the grid solver
+A simple averaging rule, not the grid solver
 
 Battery scheduling
 
@@ -1082,7 +1082,7 @@ Illustration. A plain linear model ties on direction.
 
 #### Prices rippling across the tiles
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 #### France 2019 on the NPU
 
@@ -1209,7 +1209,7 @@ Every hour certified exact on the NPU: up to 18.4x faster than HiGHS solving eac
 
 [See the Results](https://covalentnpu.com/results) Compare
 
-Replay of an NPU run, Dec 29, 2026: a simple averaging rule, not the grid solver
+A simple averaging rule, not the grid solver
 
 ## Solved on the NPU
 
@@ -1233,7 +1233,7 @@ Less energy on the NPU, 9,241 buses **23.9** x
 
 178 J against 4,252 J for 504 hours vs HiGHS from scratch, on battery, Dec 14
 
-Real test, on battery, energy above idle · Dec 15 rough repeat (machine in use): about 6x / 12x / 26x, same baseline · figure: replay of an NPU run, Dec 29, 2026, a simple averaging rule, not the grid solver
+Real test, on battery, energy above idle · Dec 15 rough repeat (machine in use): about 6x / 12x / 26x, same baseline · figure: a simple averaging rule, not the grid solver
 
 ## Fifty Weeks of Demand
 
@@ -1245,7 +1245,7 @@ Grid-hours solved, France 2019 **25,200** h
 
 Median week on the 1,354 / 2,869 / 9,241-bus grids: 2.7x / 4.9x / 16.7x faster than HiGHS from scratch, 5.0x / 3.7x / 2.6x slower than hot-started HiGHS.
 
-Real test, on the charger, Dec 15 · figure: replay of an NPU run, Dec 29, 2026, 32 mazes at once
+Real test, on the charger, Dec 15 · figure: 32 mazes at once
 
 ## Same Method on the CPU
 
@@ -1495,7 +1495,7 @@ Applications
 
 [See the Results](https://covalentnpu.com/results) Specifications
 
-Replay of an NPU run, Dec 29, 2026: the shortest way through a maze
+The shortest way through a maze
 
 ## Low Energy
 
@@ -1511,13 +1511,13 @@ Each price scenario is a 96 × 32 grid of time and charge level
 
 The cheapest path through it is the best plan, and every schedule matches the CPU answer
 
-Replay of an NPU run, Dec 29, 2026: the shortest way through a maze
+The shortest way through a maze
 
 ## Batched
 
 10,000 schedules in 2.35 ms on the charger, eight per tile across 32 tiles
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 ## Technical Specifications
 
@@ -1604,7 +1604,7 @@ Applications
 
 Every single-line outage checked, every hour, on the NPU
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 ## Built for the Tiles
 
@@ -1631,7 +1631,7 @@ All 15.9 million counts from the chip match the integer reference, bit for bit.
 - Integer
 - 15.9 million counts
 
-The figures on this page replay NPU runs of mazes and an averaging rule, not outage checks.
+The figures on this page show mazes and an averaging rule, not outage checks.
 
 ## One Screening Pass
 
@@ -1722,7 +1722,7 @@ Applications
 
 Opening direction, read from a ring of eight markets
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 ## A Separate Application
 
@@ -1742,7 +1742,7 @@ The chip and the CPU give bit-identical predictions. Only time and energy change
 - Bit-exact
 - NPU 0.30 s
 
-The tile figures replay an NPU run of the wave equation, with no market data in it. The ring is an illustration.
+The tile figures show the wave equation, with no market data in them. The ring is an illustration.
 
 ## From Close to Open
 
@@ -1825,7 +1825,7 @@ The method
 
 How one grid hour is solved on the NPU and proven exact
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 ## The Idea in Three Pictures
 
@@ -1955,7 +1955,7 @@ Technology
 
 Three ways to put a problem on 32 tiles
 
-Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
+A maze, a wave and an averaging rule
 
 ## Three NPU Styles
 
@@ -2142,7 +2142,7 @@ Dashboard
 
 The three questions every power trader asks, shown on a toy grid and answered with measured results
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 ## Grid What-If Desk in Brief
 
@@ -2316,7 +2316,7 @@ Results log
 
 Wins, ties and losses, each against its own baseline
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 Latest result
 
@@ -2425,7 +2425,7 @@ Paper 1
 
 ## Vibrations in a uranium-molybdenum alloy follow a grid more closely than the smooth wave equation
 
-Error of 1.9 meV against 4.8 on sideways waves: passed. 8.2 against 14.1 on lengthwise waves: missed its mark.
+Error of 1.9 meV against 4.8 on sideways waves: passed. 8.2 against 14.1 on lengthwise waves: missed its mark. Retested in the cloud with fitted strengths: error 0.7 meV lengthwise; sideways still a miss, 3.4 meV.
 
 Ran on the NPU. Known physics. **Read paper 1**
 
@@ -2445,7 +2445,7 @@ Paper 3
 
 ## A rule learned from satellite pictures finds the wind's direction, but not its speed
 
-Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark.
+Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark. Retested against weather balloons: speed is still a miss, 24% too slow.
 
 Ran in the cloud. Data: NOAA GOES-19. **Read paper 3**
 
@@ -2455,7 +2455,7 @@ Paper 4
 
 ## The black hole rule, with the pull of gravity added, turns the orbit of the star S2
 
-12.149 arcminutes a lap, against 12.156 from Einstein's equation and 13.4 ± 2.3 measured.
+12.149 arcminutes a lap, against 12.156 from Einstein's equation and 13.4 ± 2.3 measured. Retested against a 2024 study: within 1.3 error bars.
 
 Ran in the cloud. Open-book test. **Read paper 4**
 
@@ -2494,7 +2494,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Sharp blue and gold wave crests leaning left, with calm bands ahead of them Computed live in your browser. Tap to start a ripple.
 
-**The dispersion of an impulse in a layered crystal** One tap on a crystal, somewhere off to the right, and the wave it sends to the left, caught at one moment. The long waves lead, and the short ones trail behind because the crystal has layers. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the known equation, not from a measurement, and leaned to the left for the picture.
+**The dispersion of an impulse in a layered crystal** One tap on a crystal, somewhere off to the right, and the wave it sends to the left, caught at one moment. The long waves lead, and the short ones trail behind because the crystal has layers. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the textbook equation, not from a measurement, and leaned to the left for the picture.
 
 [Research](https://covalentnpu.com/research)
 
@@ -2588,7 +2588,24 @@ The values for the three metals were not checked against the original experiment
 
 Nothing here says anything about strength, heat, or making a new alloy.
 
-## 5. Conclusion
+## 5. Retest of the miss
+
+This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
+
+The first rule left out the pull of atoms further away. The retest added that pull, which is standard crystal physics, and set its strength on the alloy's five other directions. It was then scored on 29 lengthwise measurements [1] it had never been shown. Unlike the first rule, this one has fitted strengths.
+
+**Table 3.**  Typical error on the 29 lengthwise measurements, in meV. Lower is better.
+
+| Rule | Error |
+|---|---|
+| Retested rule, fitted on other directions | 0.69 |
+| Always guessing the average | 2.95 |
+| First rule, nothing fitted | 8.24 |
+| Smooth wave equation | 14.09 |
+
+It is not a clean sweep. Each direction was then left out in turn, with a new fit each time. Four of the other five came out between 0.75 and 1.49 meV. The sideways waves did not: predicted from the other directions, they are off by 3.42 meV, worse than always guessing the average (2.25), and worse than the first rule (1.86).
+
+## 6. Conclusion
 
 For vibrations, a real crystal is closer to a grid than to the smooth equation, and Covalent's wave rule passes that test for sideways waves. It fails for lengthwise waves in this alloy. The next step is to repeat the test on the full curve of a second crystal, from an original source.
 
@@ -2842,7 +2859,24 @@ An hour ahead, the forecast went badly wrong on December 19 and 20, with errors 
 
 NOAA works out its winds from the same pictures, so this is not a fully independent check. Ten winter days and one region are a small sample. The rule is not a weather forecast to rely on, and it has not run on the NPU.
 
-## 5. Conclusion
+## 5. Retest of the speed
+
+This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
+
+The first test compared the learned wind with winds NOAA works out from the same pictures. The retest used weather balloons [2], which measure the wind directly. Over 169 comparisons on nine days, the learned speed is 24% too slow, still a miss.
+
+The likely reason is height. Section 4.1 ruled height out, but it relied on the picture's own height label, and that label may point too high. Taking the air about 2 km lower, a number fitted on those nine days, was then tested on nine new days.
+
+**Table 2.**  Learned speed against weather balloons on nine new days, 170 comparisons.
+
+| Height used | Speed at the middle | Days within 20% |
+|---|---|---|
+| About 2 km lower | 3% too slow | 7 of 9 |
+| The picture's own height label | 27% too slow | 3 of 9 |
+
+With the lower height, resampling the days gives a range from 18% too slow to 6% too fast. That the height label is too high is likely, not shown.
+
+## 6. Conclusion
 
 A rule about neighbors can find the wind's direction from pictures alone. It cannot yet be trusted for speed, or for half an hour ahead on windy days. The next step is to find out why it is slow.
 
@@ -2870,6 +2904,7 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 ## References
 
 - NOAA. [GOES-19 images and derived winds](https://registry.opendata.aws/noaa-goes/) . Open data.
+- NOAA and NASA. Weather balloon archives. Open data. NOAA and NASA do not endorse this work.
 
 [All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
 
@@ -2884,7 +2919,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Blue and gold ovals winding around a small black disc Computed live in your browser. Tap to start a ripple.
 
-**The relativistic precession of an elliptical orbit around a black hole** Ovals around a black hole, each one turned a little from the last. S2's own turn is about a fifth of a degree on each lap, far too small to see, so the turn here is drawn much larger.
+**The relativistic precession of an elliptical orbit around a black hole** Ovals around a black hole, each one turned a little from the last. S2's own turn is about a fifth of a degree on each lap, far too small to see, so the turn here is drawn much larger. This rule ran in the cloud and is not yet tested on the NPU.
 
 [Research](https://covalentnpu.com/research)
 
@@ -2934,7 +2969,21 @@ Our rule falls 0.007 arcminutes short of the textbook value. That is about 330 t
 
 The measured answer had been read before the test, and the orbit's size comes from the same measurements. The result confirms our calculation, not Einstein. The star was not followed on the NPU.
 
-## 5. Conclusion
+## 5. Retest with newer measurements
+
+This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
+
+A 2024 study [2] measured the turn of star orbits around the same black hole again. The rule is within 1.3 error bars of each of its three results. These results were read before the test, so this one is still open book.
+
+**Table 1.**  Turn per lap, as a multiple of the value from Einstein's equation.
+
+| Stars | Measured | Our rule |
+|---|---|---|
+| S2, all its data | 0.92 ± 0.13 | 0.9994 |
+| S2, newest instrument only | 1.02 ± 0.23 | 0.9994 |
+| Four stars together | 1.14 ± 0.11 | 0.9994 |
+
+## 6. Conclusion
 
 One extra term turns the rule for light into a rule for a star, and it gives the turn that was measured. The next step is a closed-book test: a star whose result nobody here has looked up.
 
@@ -2953,6 +3002,7 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 ## References
 
 - GRAVITY Collaboration. [Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole](https://arxiv.org/abs/2004.07187) . Astronomy and Astrophysics (2020).
+- [Orbits of stars around the Milky Way's central black hole, 2024 study](https://arxiv.org/abs/2409.12261) .
 
 [All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
 
@@ -2960,7 +3010,7 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 
 # Labels and Limits
 
-> What each label means (real test, replay, illustration, analogy), how time and energy were measured, and what the results leave out.
+> What each label means (real test, illustration, analogy), how time and energy were measured, and what the results leave out.
 
 Source: https://covalentnpu.com/labels  
 Publisher: Covalent (covalentnpu.com)
@@ -2971,10 +3021,10 @@ Last updated: December 15, 2026
 
 A multiple means nothing without the thing it is measured against. Each one on this site says what it is compared with, for example HiGHS solving each hour from scratch, HiGHS reusing the last hour's answer, or the best batched CPU version.
 
-## Four labels
+## Three labels, and pictures without one
 
 - Real test: it ran on the chip or the CPU, and the result was measured.
-- Replay of an NPU run: a figure that plays back values the NPU computed on the date given, slowed down so you can follow it. It shows that the rule ran correctly on the chip. It says nothing about how well the language models read.
+- No label: a picture or moving figure drawn from an equation that we ran on the NPU and checked against the same calculation on a processor. The large pictures are drawn on other computers from the same equations. The moving tile figures play back values the NPU computed on December 29, 2026, slowed down. Neither says anything about how well the language models read.
 - Illustration: a figure that shows the rule. It is not a recording of a chip run.
 - Analogy: a mapping from one problem to another that has not been tested yet.
 
@@ -3011,7 +3061,7 @@ Engineering record
 
 66 dated technical results on models, power grids, batteries and the scheduler. Updated December 29, 2026, 2:56 PM ET
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 **Real test** : ran on real data or real hardware. **Sim** : a bit-exact simulation of the chip, not timed on it. **Analogy** : an idea mapped onto data and tested statistically. Every speed or energy multiple names its baseline.
 
@@ -3276,7 +3326,7 @@ For investors
 
 Everything behind the numbers, in seven folders
 
-Replay of an NPU run, Dec 29, 2026: the shortest way through a maze
+The shortest way through a maze
 
 ## Start Here
 
@@ -5320,7 +5370,7 @@ The ask
 
 A $3.5M pre-seed to take Ripple and Certify from AI PCs to grid operators
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 ## Investor Presentation
 
@@ -5498,7 +5548,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Company
 
-Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
+A maze, a wave and an averaging rule
 
 ## About Covalent
 

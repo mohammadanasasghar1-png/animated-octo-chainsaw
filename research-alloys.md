@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Sharp blue and gold wave crests leaning left, with calm bands ahead of them Computed live in your browser. Tap to start a ripple.
 
-**The dispersion of an impulse in a layered crystal** One tap on a crystal, somewhere off to the right, and the wave it sends to the left, caught at one moment. The long waves lead, and the short ones trail behind because the crystal has layers. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the known equation, not from a measurement, and leaned to the left for the picture.
+**The dispersion of an impulse in a layered crystal** One tap on a crystal, somewhere off to the right, and the wave it sends to the left, caught at one moment. The long waves lead, and the short ones trail behind because the crystal has layers. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the textbook equation, not from a measurement, and leaned to the left for the picture.
 
 [Research](https://covalentnpu.com/research)
 
@@ -101,7 +101,24 @@ The values for the three metals were not checked against the original experiment
 
 Nothing here says anything about strength, heat, or making a new alloy.
 
-## 5. Conclusion
+## 5. Retest of the miss
+
+This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
+
+The first rule left out the pull of atoms further away. The retest added that pull, which is standard crystal physics, and set its strength on the alloy's five other directions. It was then scored on 29 lengthwise measurements [1] it had never been shown. Unlike the first rule, this one has fitted strengths.
+
+**Table 3.**  Typical error on the 29 lengthwise measurements, in meV. Lower is better.
+
+| Rule | Error |
+|---|---|
+| Retested rule, fitted on other directions | 0.69 |
+| Always guessing the average | 2.95 |
+| First rule, nothing fitted | 8.24 |
+| Smooth wave equation | 14.09 |
+
+It is not a clean sweep. Each direction was then left out in turn, with a new fit each time. Four of the other five came out between 0.75 and 1.49 meV. The sideways waves did not: predicted from the other directions, they are off by 3.42 meV, worse than always guessing the average (2.25), and worse than the first rule (1.86).
+
+## 6. Conclusion
 
 For vibrations, a real crystal is closer to a grid than to the smooth equation, and Covalent's wave rule passes that test for sideways waves. It fails for lengthwise waves in this alloy. The next step is to repeat the test on the full curve of a second crystal, from an original source.
 

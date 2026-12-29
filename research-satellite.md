@@ -71,7 +71,24 @@ An hour ahead, the forecast went badly wrong on December 19 and 20, with errors 
 
 NOAA works out its winds from the same pictures, so this is not a fully independent check. Ten winter days and one region are a small sample. The rule is not a weather forecast to rely on, and it has not run on the NPU.
 
-## 5. Conclusion
+## 5. Retest of the speed
+
+This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
+
+The first test compared the learned wind with winds NOAA works out from the same pictures. The retest used weather balloons [2], which measure the wind directly. Over 169 comparisons on nine days, the learned speed is 24% too slow, still a miss.
+
+The likely reason is height. Section 4.1 ruled height out, but it relied on the picture's own height label, and that label may point too high. Taking the air about 2 km lower, a number fitted on those nine days, was then tested on nine new days.
+
+**Table 2.**  Learned speed against weather balloons on nine new days, 170 comparisons.
+
+| Height used | Speed at the middle | Days within 20% |
+|---|---|---|
+| About 2 km lower | 3% too slow | 7 of 9 |
+| The picture's own height label | 27% too slow | 3 of 9 |
+
+With the lower height, resampling the days gives a range from 18% too slow to 6% too fast. That the height label is too high is likely, not shown.
+
+## 6. Conclusion
 
 A rule about neighbors can find the wind's direction from pictures alone. It cannot yet be trusted for speed, or for half an hour ahead on windy days. The next step is to find out why it is slow.
 
@@ -99,5 +116,6 @@ Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.co
 ## References
 
 - NOAA. [GOES-19 images and derived winds](https://registry.opendata.aws/noaa-goes/) . Open data.
+- NOAA and NASA. Weather balloon archives. Open data. NOAA and NASA do not endorse this work.
 
 [All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)

@@ -9,7 +9,7 @@ Engineering record
 
 66 dated technical results on models, power grids, batteries and the scheduler. Updated December 29, 2026, 2:56 PM ET
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 **Real test** : ran on real data or real hardware. **Sim** : a bit-exact simulation of the chip, not timed on it. **Analogy** : an idea mapped onto data and tested statistically. Every speed or energy multiple names its baseline.
 

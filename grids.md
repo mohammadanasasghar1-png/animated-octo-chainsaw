@@ -11,7 +11,7 @@ Every hour certified exact on the NPU: up to 18.4x faster than HiGHS solving eac
 
 [See the Results](https://covalentnpu.com/results) Compare
 
-Replay of an NPU run, Dec 29, 2026: a simple averaging rule, not the grid solver
+A simple averaging rule, not the grid solver
 
 ## Solved on the NPU
 
@@ -35,7 +35,7 @@ Less energy on the NPU, 9,241 buses **23.9** x
 
 178 J against 4,252 J for 504 hours vs HiGHS from scratch, on battery, Dec 14
 
-Real test, on battery, energy above idle · Dec 15 rough repeat (machine in use): about 6x / 12x / 26x, same baseline · figure: replay of an NPU run, Dec 29, 2026, a simple averaging rule, not the grid solver
+Real test, on battery, energy above idle · Dec 15 rough repeat (machine in use): about 6x / 12x / 26x, same baseline · figure: a simple averaging rule, not the grid solver
 
 ## Fifty Weeks of Demand
 
@@ -47,7 +47,7 @@ Grid-hours solved, France 2019 **25,200** h
 
 Median week on the 1,354 / 2,869 / 9,241-bus grids: 2.7x / 4.9x / 16.7x faster than HiGHS from scratch, 5.0x / 3.7x / 2.6x slower than hot-started HiGHS.
 
-Real test, on the charger, Dec 15 · figure: replay of an NPU run, Dec 29, 2026, 32 mazes at once
+Real test, on the charger, Dec 15 · figure: 32 mazes at once
 
 ## Same Method on the CPU
 

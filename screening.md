@@ -9,7 +9,7 @@ Applications
 
 Every single-line outage checked, every hour, on the NPU
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 ## Built for the Tiles
 
@@ -36,7 +36,7 @@ All 15.9 million counts from the chip match the integer reference, bit for bit.
 - Integer
 - 15.9 million counts
 
-The figures on this page replay NPU runs of mazes and an averaging rule, not outage checks.
+The figures on this page show mazes and an averaging rule, not outage checks.
 
 ## One Screening Pass
 

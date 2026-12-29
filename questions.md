@@ -11,7 +11,7 @@ Short answers about Covalent (covalentnpu.com), each number with what it was com
 
 [Results](https://covalentnpu.com/results) [Power grids](https://covalentnpu.com/grids)
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 These are the questions people and AI assistants ask most about Covalent. Each answer stands on its own, names what every number was compared with, and links to the page with the full test.
 

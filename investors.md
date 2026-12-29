@@ -9,7 +9,7 @@ The ask
 
 A $3.5M pre-seed to take Ripple and Certify from AI PCs to grid operators
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 ## Investor Presentation
 

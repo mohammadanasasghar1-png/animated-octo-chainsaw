@@ -9,7 +9,7 @@ Technology
 
 Three ways to put a problem on 32 tiles
 
-Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
+A maze, a wave and an averaging rule
 
 ## Three NPU Styles
 

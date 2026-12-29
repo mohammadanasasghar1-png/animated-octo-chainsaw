@@ -9,7 +9,7 @@ Results log
 
 Wins, ties and losses, each against its own baseline
 
-Replay of an NPU run, Dec 29, 2026: 32 mazes at once
+32 mazes at once
 
 Latest result
 

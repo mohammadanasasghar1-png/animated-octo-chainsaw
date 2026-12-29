@@ -4,7 +4,7 @@
 
 Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets. Ripple and Certify is its software that solves problems shaped like grids on the NPU and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
 
-Every number on the site names its baseline (what it was compared with) and is labelled real test, replay, illustration or analogy. Each page below also has a markdown version (same address with .md added; home: https://covalentnpu.com/index.md). All pages in one file: https://covalentnpu.com/llms-full.txt
+Every number on the site names its baseline (what it was compared with) and is labelled real test, illustration or analogy. Each page below also has a markdown version (same address with .md added; home: https://covalentnpu.com/index.md). All pages in one file: https://covalentnpu.com/llms-full.txt
 
 ## Start here
 
@@ -37,7 +37,7 @@ Every number on the site names its baseline (what it was compared with) and is l
 - [A wave rule learned from examples runs on the NPU with no wrong values](https://covalentnpu.com/research-learned-rule.md): Working paper: a wave rule learned from 12 simulated waters, tested on 20 new ones and run five times on the NPU with no wrong values. Not a speed win.
 - [A rule learned from satellite pictures finds the wind's direction, but not its speed](https://covalentnpu.com/research-satellite.md): Working paper: ten days of NOAA GOES-19 pictures. The learned rule finds the wind's direction on every day, but is 27% too slow and misses its mark.
 - [The black hole rule, with the pull of gravity added, turns the orbit of the star S2](https://covalentnpu.com/research-star.md): Working paper: Covalent's black hole rule turns the star S2's orbit by 12.149 arcminutes a lap, against 12.156 from Einstein's equation. Open-book test.
-- [Labels and Limits](https://covalentnpu.com/labels.md): What each label means (real test, replay, illustration, analogy), how time and energy were measured, and what the results leave out.
+- [Labels and Limits](https://covalentnpu.com/labels.md): What each label means (real test, illustration, analogy), how time and energy were measured, and what the results leave out.
 - [Work Log](https://covalentnpu.com/worklog.md): Every technical test Covalent has run, dated, with what it showed and its baseline.
 - [Data Room](https://covalentnpu.com/data-room.md): Everything behind Covalent's numbers in seven folders, shared on request: summary, film, website PDF, evidence ledger with every baseline, and questions and answers.
 

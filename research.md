@@ -15,7 +15,7 @@ Paper 1
 
 ## Vibrations in a uranium-molybdenum alloy follow a grid more closely than the smooth wave equation
 
-Error of 1.9 meV against 4.8 on sideways waves: passed. 8.2 against 14.1 on lengthwise waves: missed its mark.
+Error of 1.9 meV against 4.8 on sideways waves: passed. 8.2 against 14.1 on lengthwise waves: missed its mark. Retested in the cloud with fitted strengths: error 0.7 meV lengthwise; sideways still a miss, 3.4 meV.
 
 Ran on the NPU. Known physics. **Read paper 1**
 
@@ -35,7 +35,7 @@ Paper 3
 
 ## A rule learned from satellite pictures finds the wind's direction, but not its speed
 
-Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark.
+Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark. Retested against weather balloons: speed is still a miss, 24% too slow.
 
 Ran in the cloud. Data: NOAA GOES-19. **Read paper 3**
 
@@ -45,7 +45,7 @@ Paper 4
 
 ## The black hole rule, with the pull of gravity added, turns the orbit of the star S2
 
-12.149 arcminutes a lap, against 12.156 from Einstein's equation and 13.4 ± 2.3 measured.
+12.149 arcminutes a lap, against 12.156 from Einstein's equation and 13.4 ± 2.3 measured. Retested against a 2024 study: within 1.3 error bars.
 
 Ran in the cloud. Open-book test. **Read paper 4**
 

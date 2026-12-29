@@ -9,7 +9,7 @@ Dashboard
 
 The three questions every power trader asks, shown on a toy grid and answered with measured results
 
-Replay of an NPU run, Dec 29, 2026: the wave equation
+The wave equation
 
 ## Grid What-If Desk in Brief
 

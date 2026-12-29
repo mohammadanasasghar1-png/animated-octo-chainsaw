@@ -16,7 +16,7 @@ Starting with power grids, battery scheduling, outage screening and markets. Bui
 - **Lattice** One small rule on every square of a sheet
 - **Spanner** Local stops, plus a few long shortcuts
 
-**The curvature of spacetime around a black hole, seen through the bending of light** A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The film was rendered in the cloud. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole concept: Mohammad Asghar. Star positions: d3-celestial, Copyright (c) 2015, Olaf Frohn, [BSD license](https://covalentnpu.com/media/star-list-license.txt)
+**The curvature of spacetime around a black hole, seen through the bending of light** A comparison, not how the software works. The road network in the film follows a rule that is not yet tested on the NPU. The film was rendered in the cloud. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole concept: Mohammad Asghar. Star positions: d3-celestial, Copyright (c) 2015, Olaf Frohn, [BSD license](https://covalentnpu.com/media/star-list-license.txt)
 
 The picture
 
@@ -214,7 +214,7 @@ The rule moves in eight directions, so the bands look slightly angular beside a 
 
 A web of fine blue roads with a few gold highways
 
-**The structure of a graph spanner: a sparse network with bounded detours**
+**The structure of a graph spanner: a sparse network with bounded detours** Drawn from the rule described here, which is not yet tested on the NPU.
 
 Spanner
 
@@ -337,7 +337,7 @@ The constant was then set to nine values from 0.375 to 2.4, with 32,768 rays eac
 
 A branching power network, gold at the upper left and blue toward the right
 
-**The response of a transmission network to a local increase in demand**
+**The response of a transmission network to a local increase in demand** The flow calculation behind this picture is not yet tested on the NPU. The grid solver is.
 
 Power grids
 
