@@ -48,20 +48,12 @@ $$('.twin').forEach(t => {
 // A story's side column that is taller than the window scrolls until its last line shows, then stays
 const side = document.querySelector('.ar aside .stay');
 if (side) { const fit = () => side.style.setProperty('--stay', Math.min(84, innerHeight - side.offsetHeight - 24) + 'px'); fit(); addEventListener('resize', fit); addEventListener('load', fit); }
-// A film that starts by itself, silent, once it is on screen, with its own pause button that never hides. Someone who asked for less motion or less data sees the still and can press Play.
-// The visitor log should count a press, not an automatic start or stop, so those two events are held back from it; how far the film got (a quarter, half, three quarters, the end) is still counted.
-$$('video.selfplay').forEach(v => {
-  const k = v.parentNode.querySelector('.filmkeys'), b = k.querySelector('.pp'), f = k.querySelector('.fs'); let mine = true, own = '';
-  v.controls = false; k.hidden = false;
-  const say = () => { const t = v.ended ? 'Play again' : v.paused ? 'Play' : 'Pause'; b.textContent = t; b.setAttribute('aria-label', t + ' the film'); };
-  document.addEventListener('play', e => { if (e.target !== v) return; if (own === 'play') e.stopImmediatePropagation(); own = ''; say(); }, true);
-  document.addEventListener('pause', e => { if (e.target !== v) return; if (own === 'pause') e.stopImmediatePropagation(); own = ''; say(); }, true);
-  v.addEventListener('ended', () => { mine = false; say(); });
-  const press = () => { mine = false; own = ''; v.paused ? v.play().catch(() => {}) : v.pause(); };
-  b.addEventListener('click', press); v.addEventListener('click', press);
-  if (v.requestFullscreen || v.webkitEnterFullscreen) f.addEventListener('click', () => v.requestFullscreen ? v.requestFullscreen().catch(() => {}) : v.webkitEnterFullscreen()); else f.hidden = true;
-  say(); if (still || (navigator.connection && navigator.connection.saveData)) return;
-  new IntersectionObserver(([e]) => { if (!mine) return;
-    if (e.isIntersecting && v.paused) { own = 'play'; v.play().catch(() => { own = ''; }); } else if (!e.isIntersecting && !v.paused) { own = 'pause'; v.pause(); } }, { threshold: .4 }).observe(v);
+// A film behind one play button (Mo, Dec 29 10:36am ET: "lets have a play button"). A press starts it from the beginning and brings the whole film on screen; the browser's own controls then show. It pauses when scrolled fully away, so the quarter marks in the visitor log mean the film was on screen.
+$$('video.pressplay').forEach(v => {
+  const b = v.parentNode.querySelector('.playit'), say = b.querySelector('b');
+  const wait = again => { v.controls = false; b.hidden = false; if (again) { say.textContent = 'Play again'; b.setAttribute('aria-label', 'Play the film again'); } };
+  const go = () => { if (v.currentTime) v.currentTime = 0; b.hidden = true; v.controls = true; v.focus({ preventScroll: true }); v.scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' }); v.play().catch(() => wait()); };
+  b.addEventListener('click', go); v.addEventListener('ended', () => wait(true)); wait();
+  new IntersectionObserver(([e]) => { if (!e.isIntersecting && !v.paused) v.pause(); }).observe(v);
 });
 }

@@ -137,7 +137,7 @@ Publisher: Covalent (covalentnpu.com)
 
 The Idea
 
-Covalent builds small AI models and power-grid software for the NPU, the AI chip in new PCs.
+Covalent builds small AI models and power-⁠grid software for the NPU, the AI chip in new PCs.
 
 [Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
 
