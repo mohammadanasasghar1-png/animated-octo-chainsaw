@@ -1,6 +1,6 @@
 # Three Questions Behind Every Power Trade
 
-> The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the AI chip in new PCs can carry.
+> The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the NPU can carry.
 
 Source: https://covalentnpu.com/thesis  
 Publisher: Covalent (covalentnpu.com)
@@ -19,7 +19,7 @@ The Covalent thesis for readers outside engineering
 
 Demand for electricity is rising as data centers come onto the grid, while wind and solar make supply swing by the hour. Buying power where it is cheapest saves money, but wires have fixed capacity: when one fills up, cheap power cannot get through and the price behind the jam spikes. Every trader, grid operator and battery owner therefore faces the same three questions: which path, which hour, and what price. Answering them is one problem repeated thousands of times a day: recalculate the whole grid, exactly, for every what-if, before the market moves.
 
-Covalent presents Ripple and Certify, software that runs these grid calculations on the AI chip (NPU) already built into new PCs. It lays the power grid across the chip's grid of cores, sends each step to the chip that does it best, and attaches a proof to every answer. In tests on real French demand and public benchmark grids, all 25,200 grid-hours matched HiGHS, the leading open solver. Whole-grid prices came 4.0x to 18.4x faster than HiGHS solving each hour from scratch, and battery charge plans used 2.5x less energy than the best batched processor version. Against HiGHS reusing the previous hour's answer, Covalent's processor route leads on the two larger grids while the NPU route still trails.
+Covalent presents Ripple and Certify, software that runs these grid calculations on the NPU. It lays the power grid across the chip's grid of cores, sends each step to the chip that does it best, and attaches a proof to every answer. In tests on real French demand and public benchmark grids, all 25,200 grid-hours matched HiGHS, the leading open solver. Whole-grid prices came 4.0x to 18.4x faster than HiGHS solving each hour from scratch, and battery charge plans used 2.5x less energy than the best batched processor version. Against HiGHS reusing the previous hour's answer, Covalent's processor route leads on the two larger grids while the NPU route still trails.
 
 Covalent · New York City · December 21, 2026 · 4 minute read
 
@@ -50,7 +50,7 @@ Each answer needs the same thing: a full calculation of the grid (a "solve") for
 
 Ripple and Certify
 
-**The AI chip in every new PC is a grid, and so is the power system: Covalent maps one onto the other, sends each step to the part of the computer that does it best, and proves every answer.**
+**The NPU is a grid, and so is the power system: Covalent maps one onto the other, sends each step to the part of the computer that does it best, and proves every answer.**
 
 The NPU is a small grid of cores, each talking only to its neighbours, and it mostly sits idle. Covalent lays the power grid across those cores, lets prices and flows ripple from core to core, and hands the last exact step to the processor. Every answer ships with a certificate: every wire inside its limit, prices and plan agreeing to the cent, or a proof that no legal plan exists. No black box.
 
@@ -98,7 +98,7 @@ One full calculation of the grid for one hour: the cheapest legal plan plus the 
 
 NPU
 
-Neural processing unit: the AI chip built into new PCs, a small grid of cores.
+Neural processing unit: a chip made for AI work, a small grid of cores.
 
 HiGHS
 

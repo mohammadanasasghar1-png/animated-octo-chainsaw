@@ -21,7 +21,7 @@ Founder
 
 Founder, Covalent · New York City
 
-A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
+A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the NPU solve power grids exactly.
 
 Mo grew up in Lahore and came to Colgate University on a full-ride scholarship. He studied computer science and economics, worked in data analytics at a healthcare startup, wrote software for a bank's payments team, and spent the next years at EY-Parthenon on private-equity diligence, energy transition and supply chain work. In December 2026 he founded Covalent in New York City.
 
@@ -89,7 +89,7 @@ Saw at first hand that grid clearing, dispatch and storage scheduling all reduce
 
 ### Covalent, founder, December 2026
 
-Started Covalent to turn the AI chip in every new PC, the NPU, into an exact solver for power grids and markets. Works as a solo founder: more than 90 numbered tests in the first month, each logged against an outside baseline, losses included.
+Started Covalent to turn the NPU into an exact solver for power grids and markets. Works as a solo founder: more than 90 numbered tests in the first month, each logged against an outside baseline, losses included.
 
 ## Research Roots
 

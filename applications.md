@@ -1,6 +1,6 @@
 # Grid problems, solved on the NPU
 
-> Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU, the AI chip in new PCs: up to 18.4x faster than HiGHS solving each hour from scratch.
+> Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU: up to 18.4x faster than HiGHS solving each hour from scratch.
 
 Source: https://covalentnpu.com/applications  
 Publisher: Covalent (covalentnpu.com)

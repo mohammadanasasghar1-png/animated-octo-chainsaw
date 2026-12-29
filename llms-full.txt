@@ -2,7 +2,7 @@
 
 > STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets, built on XUDA for the NPU. The power-grid software solves dispatch and prices, battery schedules and outage screening exactly, with a certificate for every answer.
 
-Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets. Ripple and Certify is its software that solves problems shaped like grids on the NPU, the AI chip built into new PCs, and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
+Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets. Ripple and Certify is its software that solves problems shaped like grids on the NPU and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
 
 ---
 
@@ -40,7 +40,7 @@ Sources: the Results, Power grids, Battery scheduling and Outage screening pages
 
 ### What is Covalent?
 
-Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company that builds software for the NPU, the AI chip built into new PCs, to solve problems shaped like grids: power-grid dispatch and prices, battery charge schedules and outage screening. It was founded in December 2026 by Mohammad (Mo) Asghar and is not related to other companies named Covalent.
+Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company that builds software for the NPU to solve problems shaped like grids: power-grid dispatch and prices, battery charge schedules and outage screening. It was founded in December 2026 by Mohammad (Mo) Asghar and is not related to other companies named Covalent.
 
 [Company and team](https://covalentnpu.com/company)
 
@@ -66,7 +66,7 @@ Yes. Covalent is raising a $3.5M pre-seed round to take its engine from AI PCs t
 
 ### What is an NPU, and why use it for grid problems?
 
-An NPU (neural processing unit) is the AI chip built into new PCs: 32 small compute tiles, each with its own memory and wired to its neighbours. A power grid is also a sheet of neighbours (buses joined by lines), so each tile can hold one patch of the grid and exchange prices only with the tiles beside it.
+An NPU (neural processing unit) is a chip made for AI work: 32 small compute tiles, each with its own memory and wired to its neighbours. A power grid is also a sheet of neighbours (buses joined by lines), so each tile can hold one patch of the grid and exchange prices only with the tiles beside it.
 
 [Ripple and Certify](https://covalentnpu.com/method)
 
@@ -130,16 +130,16 @@ Every result on the site names its baseline, its date and whether it is a real t
 
 # STEM AI for hard problems
 
-> Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, the AI chip in new PCs, starting with power grids, battery scheduling, outage screening and markets.
+> Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets.
 
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
-Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is our proprietary software architecture for chips.
 
 [Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
 
-## Picture our AI models as a black hole
+## Picture our AI models as a black hole star
 
 - **Ripple** Passes information between nearby characters
 - **Ocean** Adds up the waves every letter makes
@@ -164,7 +164,7 @@ Where it starts
 
 The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead. Each works mostly with what is near, one step after another, until the whole picture is there.
 
-The NPU, the AI chip in new PCs, is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.
+The NPU is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.
 
 Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. A short program works out one equation, and the numbers it gives become the colors.
 
@@ -675,7 +675,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Company
 
-Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is our proprietary software architecture for chips.
 
 Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 
@@ -833,7 +833,7 @@ Founder
 
 Founder, Covalent · New York City
 
-A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
+A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the NPU solve power grids exactly.
 
 Mo grew up in Lahore and came to Colgate University on a full-ride scholarship. He studied computer science and economics, worked in data analytics at a healthcare startup, wrote software for a bank's payments team, and spent the next years at EY-Parthenon on private-equity diligence, energy transition and supply chain work. In December 2026 he founded Covalent in New York City.
 
@@ -901,7 +901,7 @@ Saw at first hand that grid clearing, dispatch and storage scheduling all reduce
 
 ### Covalent, founder, December 2026
 
-Started Covalent to turn the AI chip in every new PC, the NPU, into an exact solver for power grids and markets. Works as a solo founder: more than 90 numbered tests in the first month, each logged against an outside baseline, losses included.
+Started Covalent to turn the NPU into an exact solver for power grids and markets. Works as a solo founder: more than 90 numbered tests in the first month, each logged against an outside baseline, losses included.
 
 ## Research Roots
 
@@ -964,7 +964,7 @@ Investors, grid operators and NPU vendors welcome
 
 # Grid problems, solved on the NPU
 
-> Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU, the AI chip in new PCs: up to 18.4x faster than HiGHS solving each hour from scratch.
+> Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU: up to 18.4x faster than HiGHS solving each hour from scratch.
 
 Source: https://covalentnpu.com/applications  
 Publisher: Covalent (covalentnpu.com)
@@ -1995,7 +1995,7 @@ What the method does, what each stage guarantees, and a certificate you can chec
 
 # Three Questions Behind Every Power Trade
 
-> The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the AI chip in new PCs can carry.
+> The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the NPU can carry.
 
 Source: https://covalentnpu.com/thesis  
 Publisher: Covalent (covalentnpu.com)
@@ -2014,7 +2014,7 @@ The Covalent thesis for readers outside engineering
 
 Demand for electricity is rising as data centers come onto the grid, while wind and solar make supply swing by the hour. Buying power where it is cheapest saves money, but wires have fixed capacity: when one fills up, cheap power cannot get through and the price behind the jam spikes. Every trader, grid operator and battery owner therefore faces the same three questions: which path, which hour, and what price. Answering them is one problem repeated thousands of times a day: recalculate the whole grid, exactly, for every what-if, before the market moves.
 
-Covalent presents Ripple and Certify, software that runs these grid calculations on the AI chip (NPU) already built into new PCs. It lays the power grid across the chip's grid of cores, sends each step to the chip that does it best, and attaches a proof to every answer. In tests on real French demand and public benchmark grids, all 25,200 grid-hours matched HiGHS, the leading open solver. Whole-grid prices came 4.0x to 18.4x faster than HiGHS solving each hour from scratch, and battery charge plans used 2.5x less energy than the best batched processor version. Against HiGHS reusing the previous hour's answer, Covalent's processor route leads on the two larger grids while the NPU route still trails.
+Covalent presents Ripple and Certify, software that runs these grid calculations on the NPU. It lays the power grid across the chip's grid of cores, sends each step to the chip that does it best, and attaches a proof to every answer. In tests on real French demand and public benchmark grids, all 25,200 grid-hours matched HiGHS, the leading open solver. Whole-grid prices came 4.0x to 18.4x faster than HiGHS solving each hour from scratch, and battery charge plans used 2.5x less energy than the best batched processor version. Against HiGHS reusing the previous hour's answer, Covalent's processor route leads on the two larger grids while the NPU route still trails.
 
 Covalent · New York City · December 21, 2026 · 4 minute read
 
@@ -2045,7 +2045,7 @@ Each answer needs the same thing: a full calculation of the grid (a "solve") for
 
 Ripple and Certify
 
-**The AI chip in every new PC is a grid, and so is the power system: Covalent maps one onto the other, sends each step to the part of the computer that does it best, and proves every answer.**
+**The NPU is a grid, and so is the power system: Covalent maps one onto the other, sends each step to the part of the computer that does it best, and proves every answer.**
 
 The NPU is a small grid of cores, each talking only to its neighbours, and it mostly sits idle. Covalent lays the power grid across those cores, lets prices and flows ripple from core to core, and hands the last exact step to the processor. Every answer ships with a certificate: every wire inside its limit, prices and plan agreeing to the cent, or a proof that no legal plan exists. No black box.
 
@@ -2093,7 +2093,7 @@ One full calculation of the grid for one hour: the cheapest legal plan plus the 
 
 NPU
 
-Neural processing unit: the AI chip built into new PCs, a small grid of cores.
+Neural processing unit: a chip made for AI work, a small grid of cores.
 
 HiGHS
 
@@ -5357,7 +5357,7 @@ Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 
 ## About Covalent
 
-Covalent builds STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets. It is built on XUDA, our software for the NPU, the AI chip in new PCs. Economics counts as STEM here. The name Covalent means neighbours sharing a bond, the way each tile works with the tiles beside it.
+Covalent builds STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets. It is built on XUDA, our proprietary software architecture for chips. Economics counts as STEM here. The name Covalent means neighbours sharing a bond, the way each tile works with the tiles beside it.
 
 One founder and a team of AI agents ran every test on this site between December 4 and December 15, 2026, on the NPU of an AI PC.
 

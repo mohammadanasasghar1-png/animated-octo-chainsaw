@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Company
 
-Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is our proprietary software architecture for chips.
 
 Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 

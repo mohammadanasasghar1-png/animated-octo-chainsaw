@@ -11,7 +11,7 @@ Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 
 ## About Covalent
 
-Covalent builds STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets. It is built on XUDA, our software for the NPU, the AI chip in new PCs. Economics counts as STEM here. The name Covalent means neighbours sharing a bond, the way each tile works with the tiles beside it.
+Covalent builds STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets. It is built on XUDA, our proprietary software architecture for chips. Economics counts as STEM here. The name Covalent means neighbours sharing a bond, the way each tile works with the tiles beside it.
 
 One founder and a team of AI agents ran every test on this site between December 4 and December 15, 2026, on the NPU of an AI PC.
 

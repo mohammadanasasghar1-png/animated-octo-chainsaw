@@ -2,21 +2,21 @@
 
 > STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets, built on XUDA for the NPU. The power-grid software solves dispatch and prices, battery schedules and outage screening exactly, with a certificate for every answer.
 
-Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets. Ripple and Certify is its software that solves problems shaped like grids on the NPU, the AI chip built into new PCs, and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
+Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets. Ripple and Certify is its software that solves problems shaped like grids on the NPU and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
 
 Every number on the site names its baseline (what it was compared with) and is labelled real test, replay, illustration or analogy. Each page below also has a markdown version (same address with .md added; home: https://covalentnpu.com/index.md). All pages in one file: https://covalentnpu.com/llms-full.txt
 
 ## Start here
 
 - [Covalent in Plain Questions](https://covalentnpu.com/questions.md): Short answers about Covalent (covalentnpu.com): NPU software that solves power-grid, battery and outage problems exactly, with every number shown next to its baseline.
-- [STEM AI for hard problems](https://covalentnpu.com/index.md): Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, the AI chip in new PCs, starting with power grids, battery scheduling, outage screening and markets.
+- [STEM AI for hard problems](https://covalentnpu.com/index.md): Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets.
 - [Today at Covalent](https://covalentnpu.com/headlines.md): Each day's most important Covalent test result, newest first, with what it is compared against.
 - [STEM AI for hard problems](https://covalentnpu.com/company.md): Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
 - [From Lahore to a Solo NPU Company](https://covalentnpu.com/founder.md): Mohammad (Mo) Asghar, founder of Covalent: from Lahore to Colgate, Deutsche Bank and EY-Parthenon, to a solo NPU company.
 
 ## Applications
 
-- [Grid problems, solved on the NPU](https://covalentnpu.com/applications.md): Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU, the AI chip in new PCs: up to 18.4x faster than HiGHS solving each hour from scratch.
+- [Grid problems, solved on the NPU](https://covalentnpu.com/applications.md): Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU: up to 18.4x faster than HiGHS solving each hour from scratch.
 - [Power Grids](https://covalentnpu.com/grids.md): Every grid-hour certified exact on the NPU: 25,200 hours of real French demand, up to 18.4x faster and 23.9x less energy than HiGHS solving each hour from scratch.
 - [Battery Scheduling](https://covalentnpu.com/battery.md): 10,000 exact battery charge plans at once on the NPU, at 2.5x less energy per plan than the best batched CPU version.
 - [Outage Screening](https://covalentnpu.com/screening.md): Every single-line outage on a 9,241-bus grid checked every hour on the NPU: 0 of 162,000 true overloads missed, 1.8x less energy than tuned CPU code.
@@ -26,7 +26,7 @@ Every number on the site names its baseline (what it was compared with) and is l
 
 - [Ripple and Certify](https://covalentnpu.com/method.md): How one grid hour is solved on the NPU: prices ripple across 32 tiles, an exact finish lands the answer, and a certificate proves it optimal or infeasible.
 - [Technology](https://covalentnpu.com/technology.md): Three ways Covalent puts a problem on the NPU's 32 tiles: lattice cells for battery schedules, a ripple wave for markets, and a tile LP for power grids.
-- [Three Questions Behind Every Power Trade](https://covalentnpu.com/thesis.md): The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the AI chip in new PCs can carry.
+- [Three Questions Behind Every Power Trade](https://covalentnpu.com/thesis.md): The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the NPU can carry.
 - [Grid What-If Desk](https://covalentnpu.com/grid-desk.md): Try a what-if on a toy grid (heat wave, windy night, data center, line repair), then see measured results for Covalent's NPU and processor routes, each with its baseline.
 
 ## Results and evidence

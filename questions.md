@@ -32,7 +32,7 @@ Sources: the Results, Power grids, Battery scheduling and Outage screening pages
 
 ### What is Covalent?
 
-Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company that builds software for the NPU, the AI chip built into new PCs, to solve problems shaped like grids: power-grid dispatch and prices, battery charge schedules and outage screening. It was founded in December 2026 by Mohammad (Mo) Asghar and is not related to other companies named Covalent.
+Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company that builds software for the NPU to solve problems shaped like grids: power-grid dispatch and prices, battery charge schedules and outage screening. It was founded in December 2026 by Mohammad (Mo) Asghar and is not related to other companies named Covalent.
 
 [Company and team](https://covalentnpu.com/company)
 
@@ -58,7 +58,7 @@ Yes. Covalent is raising a $3.5M pre-seed round to take its engine from AI PCs t
 
 ### What is an NPU, and why use it for grid problems?
 
-An NPU (neural processing unit) is the AI chip built into new PCs: 32 small compute tiles, each with its own memory and wired to its neighbours. A power grid is also a sheet of neighbours (buses joined by lines), so each tile can hold one patch of the grid and exchange prices only with the tiles beside it.
+An NPU (neural processing unit) is a chip made for AI work: 32 small compute tiles, each with its own memory and wired to its neighbours. A power grid is also a sheet of neighbours (buses joined by lines), so each tile can hold one patch of the grid and exchange prices only with the tiles beside it.
 
 [Ripple and Certify](https://covalentnpu.com/method)
 

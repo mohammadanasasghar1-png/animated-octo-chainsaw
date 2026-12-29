@@ -1,15 +1,15 @@
 # STEM AI for hard problems
 
-> Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, the AI chip in new PCs, starting with power grids, battery scheduling, outage screening and markets.
+> Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets.
 
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
-Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is our proprietary software architecture for chips.
 
 [Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
 
-## Picture our AI models as a black hole
+## Picture our AI models as a black hole star
 
 - **Ripple** Passes information between nearby characters
 - **Ocean** Adds up the waves every letter makes
@@ -34,7 +34,7 @@ Where it starts
 
 The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead. Each works mostly with what is near, one step after another, until the whole picture is there.
 
-The NPU, the AI chip in new PCs, is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.
+The NPU is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.
 
 Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. A short program works out one equation, and the numbers it gives become the colors.
 
