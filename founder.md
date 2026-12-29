@@ -23,7 +23,7 @@ Founder, Covalent · New York City
 
 A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
 
-Mo grew up in Lahore and came to Colgate University on a full-ride scholarship. He studied computer science and economics, wrote software for a bank's payments team, and spent the next years at EY-Parthenon on private-equity diligence, energy transition and supply chain work. In December 2026 he founded Covalent in New York City.
+Mo grew up in Lahore and came to Colgate University on a full-ride scholarship. He studied computer science and economics, worked in data analytics at a healthcare startup, wrote software for a bank's payments team, and spent the next years at EY-Parthenon on private-equity diligence, energy transition and supply chain work. In December 2026 he founded Covalent in New York City.
 
 Education
 
@@ -31,7 +31,7 @@ BA, Computer Science and Economics, Colgate, magna cum laude
 
 Before Covalent
 
-EY-Parthenon · Deutsche Bank
+EY-Parthenon · Deutsche Bank · BetterHealthcare
 
 Research
 
@@ -43,7 +43,7 @@ December 2026, New York City
 
 ## The Path
 
-Five stops, one thread: getting the exact answer
+Six stops, one thread: getting the exact answer
 
 - Lahore, Pakistan
 
@@ -60,6 +60,14 @@ Where the physics comes from: the waves and ripples that shape Covalent's engine
 BA in Computer Science and Economics, magna cum laude. An inaugural Presidential Ambassador. Co-author with Reyan Ahmed of “Large Network Visualization using Graph Spanners” (2022), a study of exact against approximate graph algorithms.
 
 The trade-off between an exact answer and a fast one is the same trade-off Covalent is built on.
+
+- New York City
+
+### BetterHealthcare, data analytics
+
+Part-time, on contract, for two years at a Series A startup that lets patients book care online. Worked across data, marketing and operations with the COO, CMO and CTO. Built more than 15 Looker dashboards on 20+ datasets for 2,500+ clients, and mapped how data moved between Salesforce, Snowflake and Looker.
+
+A number is only useful when people can trace where it came from. Covalent names a baseline beside every result for the same reason.
 
 - Cary, North Carolina
 

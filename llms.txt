@@ -23,6 +23,7 @@ Every number on the site names its baseline (what it was compared with) and is l
 
 ## Technology
 
+- [The Idea](https://covalentnpu.com/idea.md): The idea behind Covalent's AI models: work with what is near and let the answer spread. Ripple, Ocean, Lattice and Spanner, shown from one drop of water to a black hole.
 - [Ripple and Certify](https://covalentnpu.com/method.md): How one grid hour is solved on the NPU: prices ripple across 32 tiles, an exact finish lands the answer, and a certificate proves it optimal or infeasible.
 - [Technology](https://covalentnpu.com/technology.md): Three ways Covalent puts a problem on the NPU's 32 tiles: lattice cells for battery schedules, a ripple wave for markets, and a tile LP for power grids.
 - [Three Questions Behind Every Power Trade](https://covalentnpu.com/thesis.md): The Covalent thesis in plain words: every power trade asks which path, which hour and what price, and each answer is a whole-grid calculation the AI chip in new PCs can carry.

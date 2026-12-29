@@ -33,4 +33,18 @@ $$('.open-list').forEach(box => { const list = $$('details', box), pics = $$('.s
   list.forEach((d, i) => d.querySelector('summary').addEventListener('click', e => { e.preventDefault(); auto = false; box.classList.remove('timed'); pick(i); }));
   const eye = new IntersectionObserver(([e]) => { seen = e.isIntersecting; box.classList.toggle('timed', auto && seen); next(); }, { threshold: .35 }); eye.observe(box); });
 $$('[data-play]').forEach(b => b.addEventListener('click', () => { const v = document.getElementById(b.dataset.play); v.controls = true; v.classList.add('on'); v.play().catch(() => {}); v.focus(); }));
+// The Concept: the gravity switch. Starts flat and bends by itself the first time it is seen; the buttons take over after that
+$$('.twin').forEach(t => {
+  const [off, on] = $$('button', t), set = v => { t.dataset.on = v; on.setAttribute('aria-pressed', v == 1); off.setAttribute('aria-pressed', v == 0); };
+  let mine = true; off.addEventListener('click', () => { mine = false; set(0); }); on.addEventListener('click', () => { mine = false; set(1); });
+  if (still) return;
+  set(0); const o = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { o.disconnect(); setTimeout(() => mine && set(1), 1400); } }, { threshold: .55 }); o.observe(t.querySelector('figure'));
+});
+// A story's side column that is taller than the window scrolls until its last line shows, then stays
+const side = document.querySelector('.ar aside .stay');
+if (side) { const fit = () => side.style.setProperty('--stay', Math.min(84, innerHeight - side.offsetHeight - 24) + 'px'); fit(); addEventListener('resize', fit); addEventListener('load', fit); }
+// A film that starts by itself, silent, once it is on screen; not for people who asked for less motion or less data
+$$('video.selfplay').forEach(v => { if (still || (navigator.connection && navigator.connection.saveData)) return;
+  let mine = true; const o = new IntersectionObserver(([e]) => { if (!mine) return; if (e.isIntersecting) v.play().catch(() => {}); else if (!v.paused) v.pause(); }, { threshold: .4 }); o.observe(v);
+  v.addEventListener('click', () => { mine = false; }); v.addEventListener('ended', () => { mine = false; }); });
 }
