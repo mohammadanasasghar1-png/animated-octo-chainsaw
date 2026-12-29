@@ -16,7 +16,7 @@ Starting with power grids, battery scheduling, outage screening and markets. Bui
 - **Lattice** One small rule on every square of a sheet
 - **Spanner** Local stops, plus a few long shortcuts
 
-**The curvature of spacetime around a black hole, seen through the bending of light** A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole concept: Mohammad Asghar
+**The curvature of spacetime around a black hole, seen through the bending of light** A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The film was rendered in the cloud. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole concept: Mohammad Asghar. Star positions: d3-celestial, Copyright (c) 2015, Olaf Frohn, [BSD license](https://covalentnpu.com/media/star-list-license.txt)
 
 The picture
 
