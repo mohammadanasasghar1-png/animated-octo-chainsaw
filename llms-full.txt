@@ -1444,7 +1444,7 @@ The transformer, the standard design behind chat-style AI, compares every piece 
 
 They are small models, made for the NPU, the AI chip in new PCs.
 
-Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. Each one is drawn from math.
+Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. Each one is an illustration drawn from math, not a measurement, and none was made on the NPU.
 
 Rings spreading from one point, pale gold at the center and blue at the edges
 
@@ -1556,10 +1556,6 @@ Covalent's grid solver is separate software from the AI models. [See the grid re
 ### How the picture comes about
 
 A public model of a power grid, gold where a change is felt most. It is drawn from math, and it is not a map.
-
-## What is real, and what is drawn
-
-The pictures are illustrations, drawn from math. None was computed on the NPU, and none measures speed, energy or accuracy. The scores for Lattice and in the table are real tests. The black hole is a comparison; Covalent's software does not use its physics.
 
 [See all results](https://covalentnpu.com/results) [Read the founder's story](https://covalentnpu.com/founder)
 

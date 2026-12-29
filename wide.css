@@ -228,3 +228,4 @@ header.bar .go,header.bar .right>a{white-space:nowrap}@media(min-width:1001px) a
 .start.named h1{max-width:1000px}.start.named .mono{margin:0 auto 18px;font-size:14px}.w .start.named p.rise{max-width:640px;margin-top:22px}.start.named{padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(28px,3vw,44px)}
 .vista.wide169 img,.vista video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:var(--night)}
 .w .made>p{font-size:17px;line-height:1.5;margin:0;max-width:720px;color:var(--soft)}.w .switch .made>p{color:#d5dae0}.made h3{margin-bottom:8px}
+.where-next{padding:clamp(8px,2vw,28px) var(--gut,24px) clamp(56px,7vw,104px)}.where-next .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0}
