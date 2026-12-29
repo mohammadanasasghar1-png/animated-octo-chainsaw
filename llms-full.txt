@@ -137,43 +137,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Custom NPU kernels and a scheduler run each step where it fits on the NPU, CPU or GPU.
 
-[View the deck](https://covalentnpu.com/deck.pdf)
-
-## Latest headlines
-
-[All headlines →](https://covalentnpu.com/headlines)
-
-[
-
-**Ripple on the NPU**
-
-Real testNPU
-
-### On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer
-
-Dec 28, 2026
-
-](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu) [
-
-**n, not n²**
-
-Real testN against n²
-
-### Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer
-
-Dec 27, 2026
-
-](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step) [
-
-**Mailbox as a graph**
-
-Real testEmail as a graph
-
-### Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately
-
-Dec 26, 2026
-
-](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph)
+[Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
 
 **Power grids** Real French demand, 2019
 
@@ -191,6 +155,16 @@ Chained finishCPU, Covalent0.86 s
 
 Real test, Dec 14, 2026. Seconds on the charger, joules on battery. Baseline: HiGHS, the leading open solver, from scratch and reusing the last hour's answer. The chained finish comes from a separate CPU-only session.
 
+Mohammad (Mo) Asghar, founder of Covalent
+
+Founder
+
+## Mohammad (Mo) Asghar
+
+A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
+
+[Read the founder's story](https://covalentnpu.com/founder) [For investors](https://covalentnpu.com/investors)
+
 Tested on public data, against named baselines
 
 - PGLib grids
@@ -205,16 +179,6 @@ Tested on public data, against named baselines
 The problem, the method and the NPU results, each with its baseline
 
 Moving pictures are illustrations of the rules, not recorded chip runs. Numbers are real tests on the NPU, December 2026.
-
-Mohammad (Mo) Asghar, founder of Covalent
-
-Founder
-
-## Mohammad (Mo) Asghar
-
-A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
-
-[Read the founder's story](https://covalentnpu.com/founder) [For investors](https://covalentnpu.com/investors)
 
 ## One method, many markets
 
