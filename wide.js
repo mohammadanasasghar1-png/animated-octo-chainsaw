@@ -50,8 +50,8 @@ const side = document.querySelector('.ar aside .stay');
 if (side) { const fit = () => side.style.setProperty('--stay', Math.min(84, innerHeight - side.offsetHeight - 24) + 'px'); fit(); addEventListener('resize', fit); addEventListener('load', fit); }
 // A film behind one play button (Mo, Dec 29 10:36am ET: "lets have a play button"). A press starts it from the beginning and brings the whole film on screen; the browser's own controls then show. It pauses when scrolled fully away, so the quarter marks in the visitor log mean the film was on screen.
 $$('video.pressplay').forEach(v => {
-  const b = v.parentNode.querySelector('.playit'), say = b.querySelector('b');
-  const wait = again => { v.controls = false; b.hidden = false; if (again) { say.textContent = 'Play again'; b.setAttribute('aria-label', 'Play the film again'); } };
+  const b = v.parentNode.querySelector('.playit');
+  const wait = again => { v.controls = false; b.hidden = false; if (again) { v.load(); b.setAttribute('aria-label', 'Play the film again'); } };
   const go = () => { if (v.currentTime) v.currentTime = 0; b.hidden = true; v.controls = true; v.focus({ preventScroll: true }); v.scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' }); v.play().catch(() => wait()); };
   b.addEventListener('click', go); v.addEventListener('ended', () => wait(true)); wait();
   new IntersectionObserver(([e]) => { if (!e.isIntersecting && !v.paused) v.pause(); }).observe(v);
