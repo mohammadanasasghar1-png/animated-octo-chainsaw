@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Engineering record
 
-66 dated technical results on models, power grids, batteries and the scheduler. Updated December 29, 2026, 2:56 PM ET
+72 dated technical results on models, power grids, batteries and the scheduler. Updated December 29, 2026, 5:22 PM ET
 
 32 mazes at once
 
@@ -17,6 +17,24 @@ Engineering record
 
 The newest tests, newest first, wins and losses
 
+- Dec 29
+
+Physics in the cloudThe Sun as a plain ball of gas with its mass and size, against 21 of its measured tones, server processor. Average spacing between tones: **124.8 microhertz** , against 135.3 measured, 7.7% low; the mark was 10%. Every single tone is about 8% low. An open-book test, and the physics is known. Real testDone
+- Dec 29
+
+Physics in the cloudTop speed of a falling raindrop with one fixed drag number, against speeds measured in 1949, server processor. A miss: **13.9% too fast**  at 1.0 mm, where the mark was 10% from 1 to 3 mm. Drops from 1.2 to 4.6 mm are within 10%. Adding the thickness of air brings 0.1 to 1.8 mm within 9% but makes the largest drops worse. Real testMissed
+- Dec 29
+
+ModelsNested brackets, three levels deep, run again on a server processor: 2,000 unseen puzzles, 10 minutes of training. Ripple **49.8%**  right, mean of three runs; Lattice 46.8% and transformer 34.7%, one run each. A rule that ignores the brackets gets 31.4%. December 25 gave 49.1, 47.0 and 35.1%. Real testDone
+- Dec 29
+
+Physics in the cloudThe wind speed miss, tested again against weather balloons, server processor. At the picture's own height it is still a miss: 24% too slow, 169 comparisons. With the air taken about 2 km lower, one number fitted on those nine days and then frozen, nine new days give **97% of balloon speed** , 170 comparisons, against 73% at the old height on the same days. Real testDone
+- Dec 29
+
+Physics in the cloudThe lengthwise miss in the uranium-molybdenum alloy, tested again, server processor. A corrected rule, set on part of the data, has a typical error of **0.69 meV**  on 29 measurements it was never shown, against 8.24 before. One other direction is still 3.42 meV off. The physics is known. Real testDone
+- Dec 29
+
+Physics in the cloudThe orbit of the star S2 against a newer study from 2024, server processor. The rule is within **1.3 error bars**  of all three of its results; Newton's gravity alone is 4.5 to 10 error bars off. An open-book test. Real testDone
 - Dec 29
 
 Physics on the NPUA wave rule learned from 12 simulated waters, then frozen and tested on 20 it had never seen. Largest gap after 400 steps: **0.0061%**  of the wave's peak, against 0.0074% for a rule set by hand and 118% for one average wave speed; the mark was 1%. On the NPU, 0 of 655,360 values were wrong in each of five runs. No speed win: 3.0 to 3.4 ms on the NPU, 1.7 to 4.0 ms on four processor threads. Real testDone
