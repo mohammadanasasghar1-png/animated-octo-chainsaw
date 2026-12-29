@@ -71,4 +71,4 @@ Known is called known
 
 The physics in these papers was found by others first. The equations are theirs. The runs are Covalent's.
 
-[See the idea behind the models](https://covalentnpu.com/) [See all results](https://covalentnpu.com/results) [Read the founder's story](https://covalentnpu.com/founder)
+[See the idea behind the models](https://covalentnpu.com/) [See all results](https://covalentnpu.com/results) [See the benchmarks](https://covalentnpu.com/benchmarks) [Read the founder's story](https://covalentnpu.com/founder)

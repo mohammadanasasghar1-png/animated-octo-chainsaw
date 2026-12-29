@@ -32,6 +32,7 @@ Every number on the site names its baseline (what it was compared with) and is l
 ## Results and evidence
 
 - [Results](https://covalentnpu.com/results.md): Every Covalent test result in date order, wins, ties and losses alike, each against its own baseline.
+- [The right model depends on the task.](https://covalentnpu.com/benchmarks.md): Every Covalent model's score by task, for accuracy and for speed, next to a transformer of similar size and a simple yardstick. Losses included.
 - [Exploring.](https://covalentnpu.com/research.md): Four short papers testing simple neighbor rules against measured data and known answers: a uranium alloy, a learned wave rule on the NPU, satellite wind and the star S2. Includes what missed.
 - [Vibrations in a uranium-molybdenum alloy follow a grid more closely than the smooth wave equation](https://covalentnpu.com/research-alloys.md): Working paper: a grid rule with nothing fitted against 48 measured vibrations in a uranium-molybdenum alloy. Sideways waves pass, lengthwise waves miss.
 - [A wave rule learned from examples runs on the NPU with no wrong values](https://covalentnpu.com/research-learned-rule.md): Working paper: a wave rule learned from 12 simulated waters, tested on 20 new ones and run five times on the NPU with no wrong values. Not a speed win.
