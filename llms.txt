@@ -1,17 +1,17 @@
 # Covalent (Covalent NPU / covalentnpu.com)
 
-> STEM AI for hard problems, starting with power grids, built on the NPU. The power-grid software solves dispatch and prices, battery schedules and outage screening exactly, with a certificate for every answer.
+> STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets, built on XUDA for the NPU. The power-grid software solves dispatch and prices, battery schedules and outage screening exactly, with a certificate for every answer.
 
-Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems on the NPU, starting with power grids. Ripple and Certify is its software that solves problems shaped like grids on the NPU, the AI chip built into new PCs, and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
+Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets. Ripple and Certify is its software that solves problems shaped like grids on the NPU, the AI chip built into new PCs, and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
 
 Every number on the site names its baseline (what it was compared with) and is labelled real test, replay, illustration or analogy. Each page below also has a markdown version (same address with .md added; home: https://covalentnpu.com/index.md). All pages in one file: https://covalentnpu.com/llms-full.txt
 
 ## Start here
 
 - [Covalent in Plain Questions](https://covalentnpu.com/questions.md): Short answers about Covalent (covalentnpu.com): NPU software that solves power-grid, battery and outage problems exactly, with every number shown next to its baseline.
-- [Picture our AI models as a black hole](https://covalentnpu.com/index.md): Covalent (covalentnpu.com) builds STEM AI for hard problems on the NPU, the AI chip in new PCs, starting with power grids. The idea behind the models, told from one drop of water to a black hole.
+- [STEM AI for hard problems](https://covalentnpu.com/index.md): Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, the AI chip in new PCs, starting with power grids, battery scheduling, outage screening and markets.
 - [Today at Covalent](https://covalentnpu.com/headlines.md): Each day's most important Covalent test result, newest first, with what it is compared against.
-- [STEM AI for hard problems, starting with power grids.](https://covalentnpu.com/company.md): Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
+- [STEM AI for hard problems](https://covalentnpu.com/company.md): Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
 - [From Lahore to a Solo NPU Company](https://covalentnpu.com/founder.md): Mohammad (Mo) Asghar, founder of Covalent: from Lahore to Colgate, Deutsche Bank and EY-Parthenon, to a solo NPU company.
 
 ## Applications
@@ -61,5 +61,5 @@ Every number on the site names its baseline (what it was compared with) and is l
 ## Optional
 
 - [Investors](https://covalentnpu.com/investors.md): Covalent is raising a $3.5M pre-seed to take Ripple and Certify from AI PCs to grid operators: the deck, use of funds by line item and milestones.
-- [About](https://covalentnpu.com/about.md): About Covalent: STEM AI for hard problems, built on the NPU, its working rules (fair baselines, labelled results) and where the baseline is stronger.
+- [About](https://covalentnpu.com/about.md): About Covalent: STEM AI for hard problems, built on XUDA for the NPU, its working rules (fair baselines, labelled results) and where the baseline is stronger.
 - [Privacy](https://covalentnpu.com/privacy.md): How covalentnpu.com logs visits: what is recorded and why, with no third-party trackers and nothing sold or shared with advertisers.

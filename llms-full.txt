@@ -1,8 +1,8 @@
 # Covalent: all pages
 
-> STEM AI for hard problems, starting with power grids, built on the NPU. The power-grid software solves dispatch and prices, battery schedules and outage screening exactly, with a certificate for every answer.
+> STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets, built on XUDA for the NPU. The power-grid software solves dispatch and prices, battery schedules and outage screening exactly, with a certificate for every answer.
 
-Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems on the NPU, starting with power grids. Ripple and Certify is its software that solves problems shaped like grids on the NPU, the AI chip built into new PCs, and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
+Covalent (covalentnpu.com), also written Covalent NPU, is a New York City company founded in December 2026 by Mohammad (Mo) Asghar. It builds STEM AI for hard problems, on XUDA for the NPU, starting with power grids, battery scheduling, outage screening and markets. Ripple and Certify is its software that solves problems shaped like grids on the NPU, the AI chip built into new PCs, and certifies every answer as optimal or proven infeasible. On real French 2019 demand, all 25,200 grid-hours matched HiGHS (the leading open solver) or were proven infeasible, and the NPU route was up to 18.4x faster than HiGHS solving each hour from scratch on 8 CPU cores. It is not related to other companies named Covalent.
 
 ---
 
@@ -128,18 +128,23 @@ Every result on the site names its baseline, its date and whether it is a real t
 
 ---
 
-# Picture our AI models as a black hole
+# STEM AI for hard problems
 
-> Covalent (covalentnpu.com) builds STEM AI for hard problems on the NPU, the AI chip in new PCs, starting with power grids. The idea behind the models, told from one drop of water to a black hole.
+> Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, the AI chip in new PCs, starting with power grids, battery scheduling, outage screening and markets.
 
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
-The Idea
-
-**STEM AI for hard problems, starting with power grids.**  Built on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
 
 [Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
+
+## Picture our AI models as a black hole
+
+- **Ripple** Passes information between nearby characters
+- **Ocean** Adds up the waves every letter makes
+- **Lattice** One small rule on every square of a sheet
+- **Spanner** Local stops, plus a few long shortcuts
 
 A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole idea: Mohammad Asghar
 
@@ -661,7 +666,7 @@ All results are real tests measured in-house on the NPU of an AI PC, December 20
 
 ---
 
-# STEM AI for hard problems, starting with power grids.
+# STEM AI for hard problems
 
 > Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
 
@@ -670,7 +675,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Company
 
-Built on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
 
 Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 
@@ -4823,7 +4828,7 @@ Recipe and replays after NDA and patent filing
 
 # About
 
-> About Covalent: STEM AI for hard problems, built on the NPU, its working rules (fair baselines, labelled results) and where the baseline is stronger.
+> About Covalent: STEM AI for hard problems, built on XUDA for the NPU, its working rules (fair baselines, labelled results) and where the baseline is stronger.
 
 Source: https://covalentnpu.com/about  
 Publisher: Covalent (covalentnpu.com)
@@ -4834,7 +4839,7 @@ Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 
 ## About Covalent
 
-Covalent builds STEM AI for hard problems, starting with power grids. It is built on the NPU, the AI chip in new PCs. Economics counts as STEM here. The name Covalent means neighbours sharing a bond, the way each tile works with the tiles beside it.
+Covalent builds STEM AI for hard problems, starting with power grids, battery scheduling, outage screening and markets. It is built on XUDA, our software for the NPU, the AI chip in new PCs. Economics counts as STEM here. The name Covalent means neighbours sharing a bond, the way each tile works with the tiles beside it.
 
 One founder and a team of AI agents ran every test on this site between December 4 and December 15, 2026, on the NPU of an AI PC.
 

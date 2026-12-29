@@ -1,15 +1,20 @@
-# Picture our AI models as a black hole
+# STEM AI for hard problems
 
-> Covalent (covalentnpu.com) builds STEM AI for hard problems on the NPU, the AI chip in new PCs, starting with power grids. The idea behind the models, told from one drop of water to a black hole.
+> Covalent (covalentnpu.com) builds STEM AI for hard problems, on XUDA for the NPU, the AI chip in new PCs, starting with power grids, battery scheduling, outage screening and markets.
 
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
-The Idea
-
-**STEM AI for hard problems, starting with power grids.**  Built on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
 
 [Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
+
+## Picture our AI models as a black hole
+
+- **Ripple** Passes information between nearby characters
+- **Ocean** Adds up the waves every letter makes
+- **Lattice** One small rule on every square of a sheet
+- **Spanner** Local stops, plus a few long shortcuts
 
 A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole idea: Mohammad Asghar
 

@@ -1,4 +1,4 @@
-# STEM AI for hard problems, starting with power grids.
+# STEM AI for hard problems
 
 > Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
 
@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Company
 
-Built on the NPU, the AI chip in new PCs.
+Starting with power grids, battery scheduling, outage screening and markets. Built on XUDA. XUDA is how our software runs on the NPU, the AI chip in new PCs.
 
 Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 
