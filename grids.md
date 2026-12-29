@@ -5,6 +5,8 @@
 Source: https://covalentnpu.com/grids  
 Publisher: Covalent (covalentnpu.com)
 
+Applications
+
 Every hour certified exact on the NPU: up to 18.4x faster than HiGHS solving each hour from scratch
 
 [See the Results](https://covalentnpu.com/results) Compare

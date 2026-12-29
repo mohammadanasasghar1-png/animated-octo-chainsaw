@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-21-four-copies-85-percent  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Monday, December 21, 2026 › Real test · scaling
+[Headlines](https://covalentnpu.com/headlines)  › Monday, December 21, 2026 › Real test · scaling
 
 Real test · scaling
 
@@ -41,4 +41,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 - [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes) 8:20 PM ET · 2 min read
 - [Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids) 8:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Monday, December 21, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Monday, December 21, 2026

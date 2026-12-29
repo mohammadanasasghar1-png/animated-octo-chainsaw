@@ -50,7 +50,7 @@ Covalent plans to sell one engine three ways: Covalent Grid, certified clearing 
 
 ### Is Covalent raising money?
 
-Yes. Covalent is raising a $10M pre-seed round to take its engine from AI PCs to grid operators; the use of funds and the deck are on the Investors page.
+Yes. Covalent is raising a $3.5M pre-seed round to take its engine from AI PCs to grid operators; the use of funds and the deck are on the Investors page.
 
 [Investors](https://covalentnpu.com/investors)
 
@@ -76,7 +76,7 @@ Exact. On real French 2019 demand, all 25,200 grid-hours run on the NPU ended ce
 
 ### Which chip does Covalent run on?
 
-Covalent runs on the NPU in AI PCs, the chip that ships in about 55% of PCs sold in 2026 (Gartner, Aug 2025), with the CPU and GPU used for the steps that fit them better. The aim is server NPUs next.
+Covalent runs on the NPU in AI PCs, the chip Gartner expects in half of all PCs sold by 2028 (Feb 2026), with the CPU and GPU used for the steps that fit them better. The aim is server NPUs next.
 
 [Technology](https://covalentnpu.com/technology)
 

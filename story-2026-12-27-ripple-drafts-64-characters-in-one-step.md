@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Sunday, December 27, 2026 › Real test · n against n²
+[Headlines](https://covalentnpu.com/headlines)  › Sunday, December 27, 2026 › Real test · n against n²
 
 Real test · n against n²
 
@@ -170,4 +170,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Sunday, December 27, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Sunday, December 27, 2026

@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Sunday, December 20, 2026 › Real test · NPU
+[Headlines](https://covalentnpu.com/headlines)  › Sunday, December 20, 2026 › Real test · NPU
 
 Real test · NPU
 
@@ -80,4 +80,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Sunday, December 20, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Sunday, December 20, 2026

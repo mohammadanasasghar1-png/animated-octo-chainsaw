@@ -69,7 +69,7 @@ Shared on request (masghar@alumni.colgate.edu), as one folder or one zip file
 
 **Company and market** Problem, why now, market, business model, teamPDF
 
-**Use of funds** The $10M case by line item and by month, from the budget modelCSV
+**Use of funds** The $3.5M plan by line item, from the budget modelCSV
 
 ### 05 Diligence
 

@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Thursday, December 24, 2026 › Real test · grid congestion
+[Headlines](https://covalentnpu.com/headlines)  › Thursday, December 24, 2026 › Real test · grid congestion
 
 Real test · grid congestion
 
@@ -107,4 +107,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 ## More from this front page
 
 - [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs) 8:20 PM ET · 4 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Thursday, December 24, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Thursday, December 24, 2026

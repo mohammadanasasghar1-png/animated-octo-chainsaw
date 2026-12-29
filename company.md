@@ -19,15 +19,15 @@ Operators re-clear thousands of linked local markets every 5 minutes, on a hard 
 
 At stake
 
-$12–30B a year
+$80.5B in 2025
 
-5–10% of the $250–300B US wholesale bill, per FERC's chief economic adviser
+billed by PJM, the largest US grid operator, up 56% from $51.7B in 2024
 
 Proof it pays
 
-$250M a year
+$122M a year
 
-saved by PJM from one better generator-scheduling model
+PJM's 2009 gains from better dispatch, 0.46% of its $26.55B billings
 
 Where it runs
 
@@ -35,13 +35,13 @@ CPU solvers
 
 the same maths runs supply chains, freight and auctions
 
-Sources: R. O'Neill (FERC) and PJM via Physics Today, "Models poised to boost grid efficiency"; FERC technical conferences on market software.
+Sources: Monitoring Analytics, 2025 State of the Market Report for PJM; FERC, PJM RTO Metrics (2009). PJM's figures, not Covalent results.
 
 ## Why Now
 
 The chip shipped
 
-143M AI PCs ship in 2026, 55% of all PCs, each with an NPU that sits mostly idle (Gartner, Aug 2025).
+Gartner expects half of all PCs sold to be AI PCs by 2028, each with an NPU (Gartner, Feb 2026).
 
 The maths is ready
 
@@ -53,23 +53,25 @@ Grids must clear faster with more data every year; FERC held a July 2026 technic
 
 ## Market
 
-Start with grids, then every problem that clears like one
+Start with grid operators, inside a $250B yearly market
 
-Start: grid and energy
+First buyers
 
-$77B core grid management software by 2035 (ABI Research)
+$70M a year
 
-Grid operators, utilities, traders, grid-software vendors
+175 large US buyers × a planned $400K fee: 7 grid operators and 168 investor-owned utilities
 
-Expand: supply chain
+Where we can sell (SAM)
 
-$33B supply chain software in 2025, growing 9% a year (Mordor Intelligence)
+$41B a year
 
-Engine layer
+Energy management without buildings $36B, grid analytics $5B (Mordor Intelligence; Research and Markets)
 
-$2.2B optimization solver licences in 2025 (Global Growth Insights)
+Whole market (TAM)
 
-Runs on 143M new NPUs a year
+$250B a year
+
+Running AI, energy management, planning software, AI on devices, grid waste and grid analytics
 
 ## Business Model
 
@@ -106,7 +108,7 @@ Fast on very large models; scarce, high power; approximate unless finished on CP
 
 Covalent on the NPU
 
-In 55% of new PCs, servers next
+In half of PCs sold by 2028 (Gartner forecast), servers next
 
 Every answer certified; 19–22 W above idle vs HiGHS 28–37 W
 

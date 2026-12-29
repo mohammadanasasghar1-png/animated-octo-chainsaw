@@ -1,13 +1,13 @@
 # Investors
 
-> Covalent is raising a $10M pre-seed to take Ripple and Certify from AI PCs to grid operators: the deck, use of funds by line item and milestones.
+> Covalent is raising a $3.5M pre-seed to take Ripple and Certify from AI PCs to grid operators: the deck, use of funds by line item and milestones.
 
 Source: https://covalentnpu.com/investors  
 Publisher: Covalent (covalentnpu.com)
 
 The ask
 
-A $10M pre-seed to take Ripple and Certify from AI PCs to grid operators
+A $3.5M pre-seed to take Ripple and Certify from AI PCs to grid operators
 
 Illustration: tiles working in parallel
 
@@ -15,96 +15,94 @@ Illustration: tiles working in parallel
 
 The latest deck, free to read and download
 
-[ Cover slide of the Covalent pre-seed deck: the AI chip in every new PC, turned into an exact solver for power grids and markets ](https://covalentnpu.com/deck.pdf)
+[ Cover slide of the Covalent pre-seed deck: Nothing leaves the building
 
 Pre-seed · December 2026
 
-### Covalent pre-seed deck: the five-layer cake
+### Covalent pre-seed deck
 
-PDF · 23 slides · 346 KB · Updated December 2026
+PDF · 22 slides · 317 KB · Updated December 2026
 
-The full case in one file: the problem, the engine, measured results with every baseline named, the market and the $10M plan.
+The full case in one file: the problem, the engine, measured results with every baseline named, the market and the $3.5M plan.
 
 [View presentation](https://covalentnpu.com/deck.pdf) [Download PDF](https://covalentnpu.com/deck.pdf)
 
-[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
+[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/headlines)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
 
 ## The Round
 
-Use of funds is a proposal, built from line items (quantity × unit cost). Two thirds goes to technology and pilots, one quarter to people.
+Use of funds is a proposal, built from line items (quantity × unit cost). People take 36%, technology 32% and pilots 13%.
 
 Owned entirely by the founder today; not yet incorporated. Contact: masghar@alumni.colgate.edu.
 
-Pre-seed **$10M**
+Pre-seed **$3.5M**
 
-About $360K a month for 27 months
+About $149K a month for 23 months
 
 ## Use of Funds
 
-The $10M case, by line item
+The $3.5M plan, by line item, rounded
 
-Compute
+People
 
-$1.62M
+$1.26M
 
-Devices
+Founder and two senior engineers
 
-$0.20M
+Technology
 
-Chip vendor programmes
+$1.10M
 
-$0.90M, three vendors
-
-Contractors
-
-$1.08M
-
-Outside reruns and benchmarks
-
-$0.50M
-
-Data
-
-$0.70M
-
-AI agent fleet
-
-$0.41M
+20 NPU machines, device lab, contract engineer, data, compute
 
 Pilots
 
-$1.20M
+$0.45M
 
-Founder and 4 engineers
+Two design partners, nine months each
 
-$2.40M
+Operations and travel
 
-Patent and legal
+$0.30M
 
-$0.50M
+Insurance, accounting, tools, customer visits
 
-Operations and reserve
+Legal and patents
 
-$0.50M
+$0.18M
+
+Incorporation, round documents, first patent filings
+
+Independent proof
+
+$0.15M
+
+Outside team repeats our results
+
+Unallocated
+
+$0.06M
+
+Less than one month of spending
 
 ## What the Money Does
 
 Plan, not done
 
 
-### 0–6 Months
+### Months 1–2
 
-Outside rerun on more devices; patent and paper; 3 grid design partners; outage screening at operator scale
-
-
-### 6–18 Months
-
-Operator-size models on server NPUs; paid Covalent Grid pilots; engine SDK beta with silicon partners
+Incorporate, file the first patents in the company’s name, buy the NPU machines; add a technical co-founder or two senior engineers
 
 
-### 18–27 Months
+### Month 4
 
-A second application line; recurring revenue across grid and planning; Series A
+Have an outside team repeat our results; start two pilots
+
+
+### Months 9–12
+
+Raise the seed with savings measured so far on partner data; both pilots finish, with the goal of paid licenses
 
 ## How Every Test Runs
 

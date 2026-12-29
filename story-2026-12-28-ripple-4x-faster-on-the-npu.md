@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Monday, December 28, 2026 › Real test · NPU
+[Headlines](https://covalentnpu.com/headlines)  › Monday, December 28, 2026 › Real test · NPU
 
 Real test · NPU
 
@@ -145,4 +145,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Monday, December 28, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Monday, December 28, 2026

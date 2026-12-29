@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 23, 2026 › Real test · AI PC
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 23, 2026 › Real test · AI PC
 
 Real test · AI PC
 
@@ -84,4 +84,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 23, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 23, 2026

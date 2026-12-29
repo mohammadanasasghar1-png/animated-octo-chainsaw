@@ -1,27 +1,13 @@
 # Today at Covalent
 
-> Covalent (covalentnpu.com) solves grid problems on the NPU, the AI chip in new PCs. The front page carries each day's most important test result, newest first, with what it is compared against.
+> Each day's most important Covalent test result, newest first, with what it is compared against.
 
-Source: https://covalentnpu.com/  
+Source: https://covalentnpu.com/headlines  
 Publisher: Covalent (covalentnpu.com)
 
 **Monday, December 28, 2026** Today's front page · times are New York time
 
-Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/overview) [For investors →](https://covalentnpu.com/investors)
-
-6:00 PM ETReal test · NPU
-
-## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
-
-On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
-
-An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
-
-Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
-
-An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
-
-[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/) [For investors →](https://covalentnpu.com/investors)
 
 #### Time to read one text on the NPU (milliseconds, lower is better)
 
@@ -40,6 +26,20 @@ Transformer, 1,024 characters
 Ripple, 1,024 characters (Covalent)1.3 times faster
 
 4.39 ms
+
+6:00 PM ETReal test · NPU
+
+## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+
+On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
+
+An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
+
+Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
+
+An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
+
+[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
 
 **Same chip, same text** Both designs ran on the NPU of one AI PC, taking turns, against each other.
 

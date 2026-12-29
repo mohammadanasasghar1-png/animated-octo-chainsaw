@@ -5,6 +5,8 @@
 Source: https://covalentnpu.com/technology  
 Publisher: Covalent (covalentnpu.com)
 
+Technology
+
 Three ways to put a problem on 32 tiles
 
 Illustration: the three tile rules

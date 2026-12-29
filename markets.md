@@ -5,6 +5,8 @@
 Source: https://covalentnpu.com/markets  
 Publisher: Covalent (covalentnpu.com)
 
+Applications
+
 Opening direction, read from a ring of eight markets
 
 Illustration: a move travelling across the tiles

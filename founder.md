@@ -21,7 +21,7 @@ Founder
 
 Founder, Covalent · New York City
 
-A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the idle AI chip in every new PC solve power grids exactly.
+A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
 
 Mo grew up in Lahore and came to Colgate University on a full-ride scholarship. He studied computer science and economics, wrote software for a bank's payments team, and spent the next years at EY-Parthenon on private-equity diligence, energy transition and supply chain work. In December 2026 he founded Covalent in New York City.
 
@@ -108,7 +108,7 @@ The idea came from seeing grids and markets as the same thing
 
 At EY-Parthenon, Mo kept meeting the same problem under different names. A grid operator clearing the next five minutes, a utility scheduling batteries, a buyer sourcing equipment across suppliers: each one matches supply to demand across a network, at the lowest cost, without breaking a limit. Grid operators re-solve it thousands of times a day on software built for the CPU era.
 
-At the same time, almost every new PC was shipping with an NPU, a chip made of a small grid of compute tiles that mostly sits idle. Mo's insight was that the chip is shaped like the problem. Each tile can act like a piece of the grid, passing changes to its neighbours the way ripples spread across water, while the computer's main processor checks that every final answer is exact.
+At the same time, more and more new PCs were shipping with an NPU, a chip made of a small grid of compute tiles that mostly sits idle. Mo's insight was that the chip is shaped like the problem. Each tile can act like a piece of the grid, passing changes to its neighbours the way ripples spread across water, while the computer's main processor checks that every final answer is exact.
 
 “Anything to do with money is a market problem.”Mo Asghar, on why one engine can serve grids, storage and markets
 
@@ -120,7 +120,7 @@ Fair tests, every result logged, losses published
 
 Every Covalent result names its baseline. The comparison solver receives every tuning fix the engine gets, and where the baseline is stronger, the site says so on its own page. Results are numbered and logged as they happen, failures included, so an outside team can check them.
 
-Covalent runs as one founder today. Every headline result is checked twice before it is published, and Mo sets the ideas, the bar for every test and every decision that leaves the company. The $10M round turns that speed into a team of engineers who keep it.
+Covalent runs as one founder today. Every headline result is checked twice before it is published, and Mo sets the ideas, the bar for every test and every decision that leaves the company. The $3.5M round adds two senior engineers who keep that speed.
 
 ## Range in One Founder
 

@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Saturday, December 26, 2026 › Real test · email as a graph
+[Headlines](https://covalentnpu.com/headlines)  › Saturday, December 26, 2026 › Real test · email as a graph
 
 Real test · email as a graph
 
@@ -153,4 +153,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Saturday, December 26, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Saturday, December 26, 2026

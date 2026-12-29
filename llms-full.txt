@@ -58,7 +58,7 @@ Covalent plans to sell one engine three ways: Covalent Grid, certified clearing 
 
 ### Is Covalent raising money?
 
-Yes. Covalent is raising a $10M pre-seed round to take its engine from AI PCs to grid operators; the use of funds and the deck are on the Investors page.
+Yes. Covalent is raising a $3.5M pre-seed round to take its engine from AI PCs to grid operators; the use of funds and the deck are on the Investors page.
 
 [Investors](https://covalentnpu.com/investors)
 
@@ -84,7 +84,7 @@ Exact. On real French 2019 demand, all 25,200 grid-hours run on the NPU ended ce
 
 ### Which chip does Covalent run on?
 
-Covalent runs on the NPU in AI PCs, the chip that ships in about 55% of PCs sold in 2026 (Gartner, Aug 2025), with the CPU and GPU used for the steps that fit them better. The aim is server NPUs next.
+Covalent runs on the NPU in AI PCs, the chip Gartner expects in half of all PCs sold by 2028 (Feb 2026), with the CPU and GPU used for the steps that fit them better. The aim is server NPUs next.
 
 [Technology](https://covalentnpu.com/technology)
 
@@ -128,30 +128,284 @@ Every result on the site names its baseline, its date and whether it is a real t
 
 ---
 
-# Today at Covalent
+# Grid problems, solved on the NPU
 
-> Covalent (covalentnpu.com) solves grid problems on the NPU, the AI chip in new PCs. The front page carries each day's most important test result, newest first, with what it is compared against.
+> Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU, the AI chip in new PCs: up to 18.4x faster than HiGHS solving each hour from scratch.
 
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
+Custom NPU kernels and a scheduler run each step where it fits on the NPU, CPU or GPU.
+
+[View the deck](https://covalentnpu.com/deck.pdf)
+
+## Latest headlines
+
+[All headlines →](https://covalentnpu.com/headlines)
+
+[
+
+**Ripple on the NPU**
+
+Real testNPU
+
+### On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer
+
+Dec 28, 2026
+
+](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu) [
+
+**n, not n²**
+
+Real testN against n²
+
+### Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer
+
+Dec 27, 2026
+
+](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step) [
+
+**Mailbox as a graph**
+
+Real testEmail as a graph
+
+### Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately
+
+Dec 26, 2026
+
+](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph)
+
+**Power grids** Real French demand, 2019
+
+## 9,241-bus grid
+
+The same 504 hours, solved four ways. Lower is better.
+
+HiGHSfrom scratch102.6 s
+
+Chip pipelineNPU + CPU, Covalent8.06 s
+
+HiGHShot start2.85 s
+
+Chained finishCPU, Covalent0.86 s
+
+Real test, Dec 14, 2026. Seconds on the charger, joules on battery. Baseline: HiGHS, the leading open solver, from scratch and reusing the last hour's answer. The chained finish comes from a separate CPU-only session.
+
+Tested on public data, against named baselines
+
+- PGLib grids
+- ENTSO-E demand
+- CAISO prices
+- HiGHS
+- Long Range Arena
+- PF-Delta
+
+## Covalent in 76 Seconds
+
+The problem, the method and the NPU results, each with its baseline
+
+Moving pictures are illustrations of the rules, not recorded chip runs. Numbers are real tests on the NPU, December 2026.
+
+Mohammad (Mo) Asghar, founder of Covalent
+
+Founder
+
+## Mohammad (Mo) Asghar
+
+A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
+
+[Read the founder's story](https://covalentnpu.com/founder) [For investors](https://covalentnpu.com/investors)
+
+## One method, many markets
+
+Power grids
+
+### Every hour certified exact
+
+Real French demand on a 9,241-bus public grid: 18.4x faster on the NPU than HiGHS from scratch on Dec 7, 12.7x in the Dec 14 rerun.
+
+[Explore grids](https://covalentnpu.com/grids)
+
+#### Prices settle across the tiles
+
+Illustration, not a recorded chip run
+
+Battery scheduling
+
+### 10,000 charge plans at once
+
+Each one exact, at 2.5x less energy than the best batched CPU.
+
+[Explore batteries](https://covalentnpu.com/battery)
+
+#### Energy per schedule
+
+Real test on battery, single run, synthetic prices
+
+NPUall answers exact **2.85 µJ**
+
+Best batched CPU1.4x faster than the NPU on battery **7.05 µJ**
+
+Batch time, NPU10,000 schedules, on the charger **2.35 ms**
+
+Outage screening
+
+### Every line, every hour
+
+Every single-line outage checked, every hour, on the NPU, at 1.8x less energy than the tuned CPU.
+
+[Explore screening](https://covalentnpu.com/screening)
+
+#### One screening pass
+
+9,241 buses, 496 hours, Dec 14, 2026
+
+Outage-hours checkedevery single-line outage **8.1 million**
+
+True overloads missed162,000 in the test **0**
+
+Cases left unsureflagged for a full check **644**
+
+Markets
+
+### One close feeds the next open
+
+Opening direction, read from a ring of eight markets: 85–93% right on strong-signal days, against 55–71% on a placebo test.
+
+[Explore markets](https://covalentnpu.com/markets)
+
+#### A ring of eight markets
+
+Illustration. A plain linear model ties on direction.
+
+## How an hour is solved
+
+#### Prices rippling across the tiles
+
+Illustration, not a recorded chip run
+
+#### France 2019 on the NPU
+
+Grid-hours solved
+
+25,200
+
+Matching HiGHS
+
+25,194
+
+Proven to have no solution
+
+6
+
+Disagreements
+
+0
+
+Real test, Dec 15, 2026, three public grids
+
+#### A two-bus certificate
+
+The plan's cost, a ceiling
+
+$2,500
+
+50 × $20 + 30 × $50
+
+The price floor, from duality
+
+$2,500
+
+$20 × 20 + $50 × 60 − 30 × $30
+
+Verdict
+
+Optimal
+
+Ceiling equals floor, so no plan is cheaper
+
+Ripple on the NPU
+
+Prices and flows update round by round on 32 tiles, each tile talking only to its neighbours.
+
+- Integer arithmetic on the tiles
+- Matches a CPU copy bit for bit
+- 19–22 W above idle, against 28–37 W for HiGHS [Read the method →](https://covalentnpu.com/method)
+
+Exact finish
+
+The CPU lands the exact answer from the tiles' result.
+
+- The same lowest cost as HiGHS, to within 1e-8
+- 25,200 grid-hours of French demand
+- 0 disagreements with HiGHS [See the record →](https://covalentnpu.com/grids)
+
+Certificate
+
+Every line legal and the price floor equal to the plan's cost, or a proof that no plan exists.
+
+- A price floor that no plan can beat
+- Checked every hour
+- Small enough to check by hand on two buses [Check one by hand →](https://covalentnpu.com/method) [See all results](https://covalentnpu.com/results)
+
+## Results, each against its own baseline
+
+[
+
+**Power flow**
+
+Public benchmark
+
+### On a public MIT power-flow benchmark, Covalent's design makes 25% less error than a transformer
+
+Read more](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error) →
+
+[
+
+**Congestion**
+
+Grid solver
+
+### Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload
+
+Read more](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster) →
+
+[
+
+**Long reading**
+
+Public benchmark
+
+### Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs
+
+Read more](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs) →
+
+## Every number names its baseline
+
+A multiple means nothing without the thing it is measured against.
+
+[Labels and limits →](https://covalentnpu.com/labels)
+- **Real test** Ran on the chip or CPU, and was measured
+- **Illustration** Shows the rule, not a recorded run
+- **Analogy** A mapping, not yet tested
+- **Losses shown** Where the baseline is stronger, the pages say so
+
+## The full case, in one deck
+
+[View the deck](https://covalentnpu.com/deck.pdf)
+
+---
+
+# Today at Covalent
+
+> Each day's most important Covalent test result, newest first, with what it is compared against.
+
+Source: https://covalentnpu.com/headlines  
+Publisher: Covalent (covalentnpu.com)
+
 **Monday, December 28, 2026** Today's front page · times are New York time
 
-Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/overview) [For investors →](https://covalentnpu.com/investors)
-
-6:00 PM ETReal test · NPU
-
-## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
-
-On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
-
-An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
-
-Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
-
-An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
-
-[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/) [For investors →](https://covalentnpu.com/investors)
 
 #### Time to read one text on the NPU (milliseconds, lower is better)
 
@@ -170,6 +424,20 @@ Transformer, 1,024 characters
 Ripple, 1,024 characters (Covalent)1.3 times faster
 
 4.39 ms
+
+6:00 PM ETReal test · NPU
+
+## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+
+On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
+
+An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
+
+Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
+
+An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
+
+[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
 
 **Same chip, same text** Both designs ran on the NPU of one AI PC, taking turns, against each other.
 
@@ -287,62 +555,6 @@ All results are real tests measured in-house on the NPU of an AI PC, December 20
 
 ---
 
-# Grid Problems, Solved on the NPU
-
-> Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU, the AI chip in new PCs: up to 18.4x faster than HiGHS solving each hour from scratch.
-
-Source: https://covalentnpu.com/overview  
-Publisher: Covalent (covalentnpu.com)
-
-Custom NPU kernels and a scheduler run each step where it fits on the NPU, CPU or GPU.
-
-[See the Results](https://covalentnpu.com/results) [For Investors](https://covalentnpu.com/investors)
-
-- Electricity
-- Markets
-
-Illustration: the three tile rules
-
-## Covalent in 76 Seconds
-
-The problem, the method and the NPU results, each with its baseline
-
-Moving pictures are illustrations of the rules, not recorded chip runs · Numbers are real tests on the NPU, December 2026 · Sources: the evidence ledger
-
-### Covalent
-
-One method, many markets
-
-Custom NPU kernels plus a scheduler give off-the-shelf AI PC chips Apple-silicon-style coordination, each step running where it fits on the NPU, CPU or GPU. Tested on power grids, batteries and markets. Every number names its baseline.
-
-[
-
-**Power grids** Up to 18.4x faster on the NPU than HiGHS from scratch
-
-](https://covalentnpu.com/grids) [
-
-**Battery scheduling** 2.5x less energy vs the best batched CPU
-
-](https://covalentnpu.com/battery) [
-
-**Outage screening** 1.8x less energy vs the tuned CPU
-
-](https://covalentnpu.com/screening) [
-
-**Markets** 85–93% on strong-signal days, placebo 55–71%
-
-](https://covalentnpu.com/markets) [
-
-**Technology** Three NPU styles
-
-](https://covalentnpu.com/technology) [
-
-**Results** Wins, ties and losses
-
-](https://covalentnpu.com/results)
-
----
-
 # Company
 
 > Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
@@ -364,15 +576,15 @@ Operators re-clear thousands of linked local markets every 5 minutes, on a hard 
 
 At stake
 
-$12–30B a year
+$80.5B in 2025
 
-5–10% of the $250–300B US wholesale bill, per FERC's chief economic adviser
+billed by PJM, the largest US grid operator, up 56% from $51.7B in 2024
 
 Proof it pays
 
-$250M a year
+$122M a year
 
-saved by PJM from one better generator-scheduling model
+PJM's 2009 gains from better dispatch, 0.46% of its $26.55B billings
 
 Where it runs
 
@@ -380,13 +592,13 @@ CPU solvers
 
 the same maths runs supply chains, freight and auctions
 
-Sources: R. O'Neill (FERC) and PJM via Physics Today, "Models poised to boost grid efficiency"; FERC technical conferences on market software.
+Sources: Monitoring Analytics, 2025 State of the Market Report for PJM; FERC, PJM RTO Metrics (2009). PJM's figures, not Covalent results.
 
 ## Why Now
 
 The chip shipped
 
-143M AI PCs ship in 2026, 55% of all PCs, each with an NPU that sits mostly idle (Gartner, Aug 2025).
+Gartner expects half of all PCs sold to be AI PCs by 2028, each with an NPU (Gartner, Feb 2026).
 
 The maths is ready
 
@@ -398,23 +610,25 @@ Grids must clear faster with more data every year; FERC held a July 2026 technic
 
 ## Market
 
-Start with grids, then every problem that clears like one
+Start with grid operators, inside a $250B yearly market
 
-Start: grid and energy
+First buyers
 
-$77B core grid management software by 2035 (ABI Research)
+$70M a year
 
-Grid operators, utilities, traders, grid-software vendors
+175 large US buyers × a planned $400K fee: 7 grid operators and 168 investor-owned utilities
 
-Expand: supply chain
+Where we can sell (SAM)
 
-$33B supply chain software in 2025, growing 9% a year (Mordor Intelligence)
+$41B a year
 
-Engine layer
+Energy management without buildings $36B, grid analytics $5B (Mordor Intelligence; Research and Markets)
 
-$2.2B optimization solver licences in 2025 (Global Growth Insights)
+Whole market (TAM)
 
-Runs on 143M new NPUs a year
+$250B a year
+
+Running AI, energy management, planning software, AI on devices, grid waste and grid analytics
 
 ## Business Model
 
@@ -451,7 +665,7 @@ Fast on very large models; scarce, high power; approximate unless finished on CP
 
 Covalent on the NPU
 
-In 55% of new PCs, servers next
+In half of PCs sold by 2028 (Gartner forecast), servers next
 
 Every answer certified; 19–22 W above idle vs HiGHS 28–37 W
 
@@ -508,7 +722,7 @@ Founder
 
 Founder, Covalent · New York City
 
-A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the idle AI chip in every new PC solve power grids exactly.
+A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
 
 Mo grew up in Lahore and came to Colgate University on a full-ride scholarship. He studied computer science and economics, wrote software for a bank's payments team, and spent the next years at EY-Parthenon on private-equity diligence, energy transition and supply chain work. In December 2026 he founded Covalent in New York City.
 
@@ -595,7 +809,7 @@ The idea came from seeing grids and markets as the same thing
 
 At EY-Parthenon, Mo kept meeting the same problem under different names. A grid operator clearing the next five minutes, a utility scheduling batteries, a buyer sourcing equipment across suppliers: each one matches supply to demand across a network, at the lowest cost, without breaking a limit. Grid operators re-solve it thousands of times a day on software built for the CPU era.
 
-At the same time, almost every new PC was shipping with an NPU, a chip made of a small grid of compute tiles that mostly sits idle. Mo's insight was that the chip is shaped like the problem. Each tile can act like a piece of the grid, passing changes to its neighbours the way ripples spread across water, while the computer's main processor checks that every final answer is exact.
+At the same time, more and more new PCs were shipping with an NPU, a chip made of a small grid of compute tiles that mostly sits idle. Mo's insight was that the chip is shaped like the problem. Each tile can act like a piece of the grid, passing changes to its neighbours the way ripples spread across water, while the computer's main processor checks that every final answer is exact.
 
 “Anything to do with money is a market problem.”Mo Asghar, on why one engine can serve grids, storage and markets
 
@@ -607,7 +821,7 @@ Fair tests, every result logged, losses published
 
 Every Covalent result names its baseline. The comparison solver receives every tuning fix the engine gets, and where the baseline is stronger, the site says so on its own page. Results are numbered and logged as they happen, failures included, so an outside team can check them.
 
-Covalent runs as one founder today. Every headline result is checked twice before it is published, and Mo sets the ideas, the bar for every test and every decision that leaves the company. The $10M round turns that speed into a team of engineers who keep it.
+Covalent runs as one founder today. Every headline result is checked twice before it is published, and Mo sets the ideas, the bar for every test and every decision that leaves the company. The $3.5M round adds two senior engineers who keep that speed.
 
 ## Range in One Founder
 
@@ -635,6 +849,8 @@ Investors, grid operators and NPU vendors welcome
 
 Source: https://covalentnpu.com/grids  
 Publisher: Covalent (covalentnpu.com)
+
+Applications
 
 Every hour certified exact on the NPU: up to 18.4x faster than HiGHS solving each hour from scratch
 
@@ -920,6 +1136,8 @@ Method detail is held back until the patent is filed.
 Source: https://covalentnpu.com/battery  
 Publisher: Covalent (covalentnpu.com)
 
+Applications
+
 10,000 charge plans at once, each one exact, at 2.5x less energy than the best batched CPU
 
 [See the Results](https://covalentnpu.com/results) Specifications
@@ -1028,6 +1246,8 @@ Method detail is held back until the patent is filed.
 
 Source: https://covalentnpu.com/screening  
 Publisher: Covalent (covalentnpu.com)
+
+Applications
 
 Every single-line outage checked, every hour, on the NPU
 
@@ -1144,6 +1364,8 @@ About 1.3x less energy vs the tuned CPU
 
 Source: https://covalentnpu.com/markets  
 Publisher: Covalent (covalentnpu.com)
+
+Applications
 
 Opening direction, read from a ring of eight markets
 
@@ -1375,6 +1597,8 @@ The step-by-step recipe, meaning how the grid is mapped to the tiles, the number
 
 Source: https://covalentnpu.com/technology  
 Publisher: Covalent (covalentnpu.com)
+
+Technology
 
 Three ways to put a problem on 32 tiles
 
@@ -1913,24 +2137,16 @@ Covalent's own NPU-native language models, newest first
 
 - Dec 16
 
-Tile language model, efficiency race and first public benchmark (real tests). Same weight budget (~130-170k weights): ripple **91.1%** , spanner 85.9%, NCA 85.1%, ocean v2 81.6%, transformer **34.0%**  on the sealed test. Shakespeare: NCA best score **2.226 bpc with 396k**  weights vs transformer 2.243 with 612k (one run each; NCA trains 3x longer). WikiSQL, first public benchmark: ripple **12.0%**  exact on test (oldest published system 48.3%); fault = picking the filter column (reach too short). Dev fix without retraining: **47.2%**  exact with a certify step (execution-guided, like HydraNet+EG). Final test run pending; energy per question not measured. Real test
-
-In progress
+Tile language model, efficiency race and first public benchmark (real tests). Same weight budget (~130-170k weights): ripple **91.1%** , spanner 85.9%, NCA 85.1%, ocean v2 81.6%, transformer **34.0%**  on the sealed test. Shakespeare: NCA best score **2.226 bpc with 396k**  weights vs transformer 2.243 with 612k (one run each; NCA trains 3x longer). WikiSQL, first public benchmark: ripple **12.0%**  exact on test (oldest published system 48.3%); fault = picking the filter column (reach too short). Dev fix without retraining: **47.2%**  exact with a certify step (execution-guided, like HydraNet+EG). Final test run pending; energy per question not measured. Real testIn progress
 - Dec 16
 
-Tile language model, fair ranking (real test, cloud CPU): 3 seeds per block, scored on a sealed test of 3,000 questions in 36 never-seen wordings. Ripple **90.7%** ; NCA 85.1% with only **121k weights, 4 tiles** ; ocean v2 84.9%; spanner 84.4%; same-size transformer, best of 3 tunings, **70.2%** . Real test
-
-Done
+Tile language model, fair ranking (real test, cloud CPU): 3 seeds per block, scored on a sealed test of 3,000 questions in 36 never-seen wordings. Ripple **90.7%** ; NCA 85.1% with only **121k weights, 4 tiles** ; ocean v2 84.9%; spanner 84.4%; same-size transformer, best of 3 tunings, **70.2%** . Real testDone
 - Dec 16
 
-Own tile language model runs on the NPU (real chip run, plugged in): **322 of 324**  operations ran on the NPU, **2.0 ms**  per question at full accuracy (CPU 1.4 ms, so not a speed win yet; energy not measured). On the same chip and questions, Qwen3 1.7B scored **8 of 40**  at 2,073 ms vs Covalent's **36 of 40**  (specialist vs general model with 4 examples). Round 2 cloud, unseen phrasings: ripple **96.4%** , spanner 94.8%, NCA 94.2%, ocean v2 84.3%; fairly tuned transformer 20.1%. Real test
-
-In progress
+Own tile language model runs on the NPU (real chip run, plugged in): **322 of 324**  operations ran on the NPU, **2.0 ms**  per question at full accuracy (CPU 1.4 ms, so not a speed win yet; energy not measured). On the same chip and questions, Qwen3 1.7B scored **8 of 40**  at 2,073 ms vs Covalent's **36 of 40**  (specialist vs general model with 4 examples). Round 2 cloud, unseen phrasings: ripple **96.4%** , spanner 94.8%, NCA 94.2%, ocean v2 84.3%; fairly tuned transformer 20.1%. Real testIn progress
 - Dec 16
 
-Covalent's own NPU-tile language model, round 1 (real test, cloud CPU, NPU arithmetic simulated): turns a plain-English question into an exact database query, built only from Covalent's blocks (lattice/NCA, ripple, spanner, rhombus, ocean). On 40 hand-written questions NCA, spanner and ripple get **39 of 40**  vs **15**  for a same-size transformer and **4**  for the rules engine. NCA uses **121k weights, 4 tiles** . Int8 loses nothing. Weak spot: new phrasings about 50%. Ocean v2 level with ripple in a 300-step test. Round 2, NPU run and WikiSQL next. Real test
-
-In progress
+Covalent's own NPU-tile language model, round 1 (real test, cloud CPU, NPU arithmetic simulated): turns a plain-English question into an exact database query, built only from Covalent's blocks (lattice/NCA, ripple, spanner, rhombus, ocean). On 40 hand-written questions NCA, spanner and ripple get **39 of 40**  vs **15**  for a same-size transformer and **4**  for the rules engine. NCA uses **121k weights, 4 tiles** . Int8 loses nothing. Weak spot: new phrasings about 50%. Ocean v2 level with ripple in a 300-step test. Round 2, NPU run and WikiSQL next. Real testIn progress
 
 ## Power Grids
 
@@ -1938,84 +2154,52 @@ Hourly market clearing on published grids, real French demand
 
 - Dec 14
 
-NPU what-if screening: CPU baseline **0.15 ms per scenario**  on 9,241 buses (4 cloud cores). NPU estimate 0.03–0.07 ms, not yet run on the AMD Ryzen AI 300 hardware. Sim
-
-In progress
+NPU what-if screening: CPU baseline **0.15 ms per scenario**  on 9,241 buses (4 cloud cores). NPU estimate 0.03–0.07 ms, not yet run on the AMD Ryzen AI 300 hardware. SimIn progress
 - Dec 14
 
-G4: more chip steps vs the CPU check. Ceiling **~2x**  over Covalent's CPU method; today's tile method is far from it. Sim
-
-Done
+G4: more chip steps vs the CPU check. Ceiling **~2x**  over Covalent's CPU method; today's tile method is far from it. SimDone
 - Dec 14
 
-G1: L53 reproduced on the NPU (AC power). **2.3 / 4.6 / 13.8x**  vs cold HiGHS; slower on 2 of 3 grids vs hot HiGHS. Real test
-
-Done
+G1: L53 reproduced on the NPU (AC power). **2.3 / 4.6 / 13.8x**  vs cold HiGHS; slower on 2 of 3 grids vs hot HiGHS. Real testDone
 - Dec 14
 
-Grid toolkit and demand library: **19 countries** , 2015–2020, ~5,300 weeks. Weekly France sweep waits for the AMD Ryzen AI 300 hardware on AC. Real test
-
-In progress
+Grid toolkit and demand library: **19 countries** , 2015–2020, ~5,300 weeks. Weekly France sweep waits for the AMD Ryzen AI 300 hardware on AC. Real testIn progress
 - Dec 10
 
-L58 strict certificate recheck: **all**  PGLib and French headlines stand. Real test
-
-Done
+L58 strict certificate recheck: **all**  PGLib and French headlines stand. Real testDone
 - Dec 7
 
-L57a–c unit commitment (plant on/off): cost ties HiGHS MIP; search not reproducible. **Parked** . Real test
-
-Set aside
+L57a–c unit commitment (plant on/off): cost ties HiGHS MIP; search not reproducible. **Parked** . Real testSet aside
 - Dec 7
 
-L54 energy on real French demand: **5.6 / 7.6 / 19.7x**  less than HiGHS cold-started each hour. Real test
-
-Done
+L54 energy on real French demand: **5.6 / 7.6 / 19.7x**  less than HiGHS cold-started each hour. Real testDone
 - Dec 7
 
-L53 real French demand 2019, 504 hours per grid: **4.0 / 6.9 / 18.4x**  faster vs cold HiGHS. 2 infeasible hours proven. Real test
-
-Done
+L53 real French demand 2019, 504 hours per grid: **4.0 / 6.9 / 18.4x**  faster vs cold HiGHS. 2 infeasible hours proven. Real testDone
 - Dec 7
 
-L52 cold single run from launch: **1.75 / 2.46 / 7.9x**  faster than HiGHS solving each run from scratch. Real test
-
-Done
+L52 cold single run from launch: **1.75 / 2.46 / 7.9x**  faster than HiGHS solving each run from scratch. Real testDone
 - Dec 7
 
-L49 9,241-bus energy on battery: **0.48 J vs 7.0 J**  per exact answer (14.7x less, vs cold HiGHS). Real test
-
-Done
+L49 9,241-bus energy on battery: **0.48 J vs 7.0 J**  per exact answer (14.7x less, vs cold HiGHS). Real testDone
 - Dec 6–7
 
-L42–L51 tuning the 9,241-bus grid: **4.5x → 10.6x**  vs HiGHS 8 workers. Real test
-
-Done
+L42–L51 tuning the 9,241-bus grid: **4.5x → 10.6x**  vs HiGHS 8 workers. Real testDone
 - Dec 6
 
-L41 energy on battery, PGLib costs: **3.0x / 3.7x less energy** , 2.3x / 2.9x faster vs HiGHS 8 workers. Real test
-
-Done
+L41 energy on battery, PGLib costs: **3.0x / 3.7x less energy** , 2.3x / 2.9x faster vs HiGHS 8 workers. Real testDone
 - Dec 6
 
-L39–L40 first real-cost grid wins: **2.7x**  (1,354) and **3.0x**  (2,869) vs HiGHS 8 cores. Real test
-
-Done
+L39–L40 first real-cost grid wins: **2.7x**  (1,354) and **3.0x**  (2,869) vs HiGHS 8 cores. Real testDone
 - Dec 6
 
-L35–L38 real PEGASE grids exact on the chip; first slower, then **1.27x**  vs parallel HiGHS. Real test
-
-Done
+L35–L38 real PEGASE grids exact on the chip; first slower, then **1.27x**  vs parallel HiGHS. Real testDone
 - Dec 6
 
-L33–L34 big synthetic DC market proven exact: **1.6–3.5x**  vs HiGHS. Real test · synthetic data
-
-Done
+L33–L34 big synthetic DC market proven exact: **1.6–3.5x**  vs HiGHS. Real test · synthetic dataDone
 - Dec 6
 
-Coupled electricity-market lattice on tiles: **18.5x less energy** , 8.7x faster than HiGHS on synthetic 16x16 markets (approximate prices, 99.9% within $0.50). Real test · synthetic data
-
-Done
+Coupled electricity-market lattice on tiles: **18.5x less energy** , 8.7x faster than HiGHS on synthetic 16x16 markets (approximate prices, 99.9% within $0.50). Real test · synthetic dataDone
 
 ## Recheck
 
@@ -2023,29 +2207,19 @@ The Dec 14 audit of the grid and battery results
 
 - Dec 14
 
-R7 battery energy, NPU on battery, all four setups in one session. Chip pipeline draws the least power (**19–22 W** ) but hot HiGHS uses less total energy. Real test
-
-Done
+R7 battery energy, NPU on battery, all four setups in one session. Chip pipeline draws the least power (**19–22 W** ) but hot HiGHS uses less total energy. Real testDone
 - Dec 14
 
-R6 AMD Ryzen AI 300 hardware CPU confirmation: Covalent's CPU finish **0.14 / 0.83 / 0.86 s**  = tie / 2.5x / 3.1x faster than hot HiGHS, exact. Real test
-
-Done
+R6 AMD Ryzen AI 300 hardware CPU confirmation: Covalent's CPU finish **0.14 / 0.83 / 0.86 s**  = tie / 2.5x / 3.1x faster than hot HiGHS, exact. Real testDone
 - Dec 14
 
-R4 battery race: a batched CPU baseline reaches **4.88M/s**  vs NPU 4.25M/s, so the speed lead is near parity. Real test
-
-Done
+R4 battery race: a batched CPU baseline reaches **4.88M/s**  vs NPU 4.25M/s, so the speed lead is near parity. Real testDone
 - Dec 14
 
-R2 fairness finding: earlier baseline rebuilt HiGHS cold every hour. Hot-started HiGHS is **10–51x**  faster. Real test
-
-Done
+R2 fairness finding: earlier baseline rebuilt HiGHS cold every hour. Hot-started HiGHS is **10–51x**  faster. Real testDone
 - Dec 14
 
-R1 exactness stands: **1,512**  French hours match an independent model to 8+ digits. Real test
-
-Done
+R1 exactness stands: **1,512**  French hours match an independent model to 8+ digits. Real testDone
 
 ## Battery Scheduling
 
@@ -2053,19 +2227,13 @@ Charge and discharge plans across price scenarios
 
 - Dec 14
 
-R4: against a batched CPU baseline the NPU speed lead is **~parity**  (4.25 vs 4.88M/s). Energy vs that baseline not yet measured. Real test
-
-In progress
+R4: against a batched CPU baseline the NPU speed lead is **~parity**  (4.25 vs 4.88M/s). Energy vs that baseline not yet measured. Real testIn progress
 - Dec 6
 
-L12 real CAISO prices, 7,630 days: NPU **2.81M/s**  vs numba 0.98M/s (2.9x), all exact. Real test
-
-Done
+L12 real CAISO prices, 7,630 days: NPU **2.81M/s**  vs numba 0.98M/s (2.9x), all exact. Real testDone
 - Dec 5
 
-Battery race: **10,000 schedules in 2.35 ms**  on 32 tiles (4.25M/s), exact; 21x faster than NumPy. Real test · synthetic data
-
-Done
+Battery race: **10,000 schedules in 2.35 ms**  on 32 tiles (4.25M/s), exact; 21x faster than NumPy. Real test · synthetic dataDone
 
 ## Early Tests
 
@@ -2073,34 +2241,22 @@ December 5: what the NPU is good at
 
 - Dec 5
 
-Maze race: learned 9K-parameter rule solved **100/100**  unseen mazes, but classical CPU search still uses about 6x less energy than the learned rule, after fixes. Real test
-
-Done
+Maze race: learned 9K-parameter rule solved **100/100**  unseen mazes, but classical CPU search still uses about 6x less energy than the learned rule, after fixes. Real testDone
 - Dec 5
 
-Test 7: NPU+GPU scheduled 71% faster but **73% more energy**  than NPU alone. A pure scheduler looks thin. Real test
-
-Done
+Test 7: NPU+GPU scheduled 71% faster but **73% more energy**  than NPU alone. A pure scheduler looks thin. Real testDone
 - Dec 5
 
-Test 6 tile scaling: **430 GOPS → 14.8 TOPS**  from 1 to 32 tiles, near linear. Real test
-
-Done
+Test 6 tile scaling: **430 GOPS → 14.8 TOPS**  from 1 to 32 tiles, near linear. Real testDone
 - Dec 5
 
-Test 3 energy: NPU **0.39x**  the GPU's joules per correct answer (74 vs 192 J). Real test
-
-Done
+Test 3 energy: NPU **0.39x**  the GPU's joules per correct answer (74 vs 192 J). Real testDone
 - Dec 5
 
-Test 2: GPU wins short prompts (<1–2K tokens), NPU wins long ones (>2–4K). CPU never wins. Real test
-
-Done
+Test 2: GPU wins short prompts (<1–2K tokens), NPU wins long ones (>2–4K). CPU never wins. Real testDone
 - Dec 5
 
-Test 1: small LLM on the NPU **1.7x**  faster than CPU, CPU only 11% busy. Real test
-
-Done
+Test 1: small LLM on the NPU **1.7x**  faster than CPU, CPU only 11% busy. Real testDone
 
 ---
 
@@ -2175,7 +2331,7 @@ Shared on request (masghar@alumni.colgate.edu), as one folder or one zip file
 
 **Company and market** Problem, why now, market, business model, teamPDF
 
-**Use of funds** The $10M case by line item and by month, from the budget modelCSV
+**Use of funds** The $3.5M plan by line item, from the budget modelCSV
 
 ### 05 Diligence
 
@@ -2216,7 +2372,7 @@ Each application keeps its own numbers: power grids, outage screening, battery s
 Source: https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Monday, December 28, 2026 › Real test · NPU
+[Headlines](https://covalentnpu.com/headlines)  › Monday, December 28, 2026 › Real test · NPU
 
 Real test · NPU
 
@@ -2356,7 +2512,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Monday, December 28, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Monday, December 28, 2026
 
 ---
 
@@ -2367,7 +2523,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Sunday, December 27, 2026 › Real test · n against n²
+[Headlines](https://covalentnpu.com/headlines)  › Sunday, December 27, 2026 › Real test · n against n²
 
 Real test · n against n²
 
@@ -2532,7 +2688,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Sunday, December 27, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Sunday, December 27, 2026
 
 ---
 
@@ -2543,7 +2699,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Saturday, December 26, 2026 › Real test · email as a graph
+[Headlines](https://covalentnpu.com/headlines)  › Saturday, December 26, 2026 › Real test · email as a graph
 
 Real test · email as a graph
 
@@ -2691,7 +2847,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Saturday, December 26, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Saturday, December 26, 2026
 
 ---
 
@@ -2702,7 +2858,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Friday, December 25, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/headlines)  › Friday, December 25, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -2807,7 +2963,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 ## More from this front page
 
 - [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions) 3:15 AM ET · 3 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Friday, December 25, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Friday, December 25, 2026
 
 ---
 
@@ -2818,7 +2974,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Friday, December 25, 2026 › Real test · electricity markets
+[Headlines](https://covalentnpu.com/headlines)  › Friday, December 25, 2026 › Real test · electricity markets
 
 Real test · electricity markets
 
@@ -2918,7 +3074,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Friday, December 25, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Friday, December 25, 2026
 
 ---
 
@@ -2929,7 +3085,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Thursday, December 24, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/headlines)  › Thursday, December 24, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -3032,7 +3188,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Thursday, December 24, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Thursday, December 24, 2026
 
 ---
 
@@ -3043,7 +3199,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Thursday, December 24, 2026 › Real test · grid congestion
+[Headlines](https://covalentnpu.com/headlines)  › Thursday, December 24, 2026 › Real test · grid congestion
 
 Real test · grid congestion
 
@@ -3145,7 +3301,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 ## More from this front page
 
 - [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs) 8:20 PM ET · 4 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Thursday, December 24, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Thursday, December 24, 2026
 
 ---
 
@@ -3156,7 +3312,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 23, 2026 › Real test · AI PC
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 23, 2026 › Real test · AI PC
 
 Real test · AI PC
 
@@ -3235,7 +3391,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 23, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 23, 2026
 
 ---
 
@@ -3246,7 +3402,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Tuesday, December 22, 2026 › Real test · scheduler
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 22, 2026 › Real test · scheduler
 
 Real test · scheduler
 
@@ -3333,7 +3489,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Tuesday, December 22, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 22, 2026
 
 ---
 
@@ -3344,7 +3500,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Monday, December 21, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/headlines)  › Monday, December 21, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -3427,7 +3583,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 - [Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids) 8:20 PM ET · 1 min read
 - [Four copies of a Covalent model on four cores now keep 85% of a straight four-fold gain, up from 24%](https://covalentnpu.com/story-2026-12-21-four-copies-85-percent) 8:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Monday, December 21, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Monday, December 21, 2026
 
 ---
 
@@ -3438,7 +3594,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Monday, December 21, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/headlines)  › Monday, December 21, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -3488,7 +3644,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 - [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes) 8:20 PM ET · 2 min read
 - [Four copies of a Covalent model on four cores now keep 85% of a straight four-fold gain, up from 24%](https://covalentnpu.com/story-2026-12-21-four-copies-85-percent) 8:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Monday, December 21, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Monday, December 21, 2026
 
 ---
 
@@ -3499,7 +3655,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-21-four-copies-85-percent  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Monday, December 21, 2026 › Real test · scaling
+[Headlines](https://covalentnpu.com/headlines)  › Monday, December 21, 2026 › Real test · scaling
 
 Real test · scaling
 
@@ -3535,7 +3691,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 - [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes) 8:20 PM ET · 2 min read
 - [Covalent's grid solver now gives certified answers on 57 of 65 public test grids, up from 42](https://covalentnpu.com/story-2026-12-21-grid-solver-57-of-65-public-grids) 8:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Monday, December 21, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Monday, December 21, 2026
 
 ---
 
@@ -3546,7 +3702,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Sunday, December 20, 2026 › Real test · NPU
+[Headlines](https://covalentnpu.com/headlines)  › Sunday, December 20, 2026 › Real test · NPU
 
 Real test · NPU
 
@@ -3621,7 +3777,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Sunday, December 20, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Sunday, December 20, 2026
 
 ---
 
@@ -3632,7 +3788,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-17-per-part-repair-public-benchmark  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Thursday, December 17, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/headlines)  › Thursday, December 17, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -3732,7 +3888,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Thursday, December 17, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Thursday, December 17, 2026
 
 ---
 
@@ -3743,7 +3899,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Real test · on the NPU
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 16, 2026 › Real test · on the NPU
 
 Real test · on the NPU
 
@@ -3798,7 +3954,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 - [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget) 3:30 PM ET · 1 min read
 - [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu) 9:15 AM ET · 1 min read
 - [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark) 3:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 16, 2026
 
 ---
 
@@ -3809,7 +3965,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Real test · AI models
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 16, 2026 › Real test · AI models
 
 Real test · AI models
 
@@ -3967,7 +4123,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 - [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget) 3:30 PM ET · 1 min read
 - [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu) 9:15 AM ET · 1 min read
 - [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark) 3:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 16, 2026
 
 ---
 
@@ -3978,7 +4134,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-16-running-on-the-npu  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Real test · runs on the chip
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 16, 2026 › Real test · runs on the chip
 
 Real test · runs on the chip
 
@@ -4024,7 +4180,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 - [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster) 9:15 AM ET · 1 min read
 - [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget) 3:30 PM ET · 1 min read
 - [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark) 3:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 16, 2026
 
 ---
 
@@ -4035,7 +4191,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 Source: https://covalentnpu.com/story-2026-12-16-next-public-benchmark  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Work in progress
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 16, 2026 › Work in progress
 
 Work in progress
 
@@ -4061,7 +4217,7 @@ Work in progress: measured, not simulated. Every number names what it is compare
 - [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster) 9:15 AM ET · 1 min read
 - [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget) 3:30 PM ET · 1 min read
 - [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu) 9:15 AM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 16, 2026
 
 ---
 
@@ -4072,7 +4228,7 @@ Work in progress: measured, not simulated. Every number names what it is compare
 Source: https://covalentnpu.com/story-2026-12-16-equal-size-budget  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Real test · efficiency race
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 16, 2026 › Real test · efficiency race
 
 Real test · efficiency race
 
@@ -4144,20 +4300,20 @@ Real test: measured, not simulated. Every number names what it is compared again
 - [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster) 9:15 AM ET · 1 min read
 - [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu) 9:15 AM ET · 1 min read
 - [Next benchmark: a public one outsiders trust, then the energy cost of each answer](https://covalentnpu.com/story-2026-12-16-next-public-benchmark) 3:20 PM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 16, 2026
 
 ---
 
 # Investors
 
-> Covalent is raising a $10M pre-seed to take Ripple and Certify from AI PCs to grid operators: the deck, use of funds by line item and milestones.
+> Covalent is raising a $3.5M pre-seed to take Ripple and Certify from AI PCs to grid operators: the deck, use of funds by line item and milestones.
 
 Source: https://covalentnpu.com/investors  
 Publisher: Covalent (covalentnpu.com)
 
 The ask
 
-A $10M pre-seed to take Ripple and Certify from AI PCs to grid operators
+A $3.5M pre-seed to take Ripple and Certify from AI PCs to grid operators
 
 Illustration: tiles working in parallel
 
@@ -4165,96 +4321,94 @@ Illustration: tiles working in parallel
 
 The latest deck, free to read and download
 
-[ Cover slide of the Covalent pre-seed deck: the AI chip in every new PC, turned into an exact solver for power grids and markets ](https://covalentnpu.com/deck.pdf)
+[ Cover slide of the Covalent pre-seed deck: Nothing leaves the building
 
 Pre-seed · December 2026
 
-### Covalent pre-seed deck: the five-layer cake
+### Covalent pre-seed deck
 
-PDF · 23 slides · 346 KB · Updated December 2026
+PDF · 22 slides · 317 KB · Updated December 2026
 
-The full case in one file: the problem, the engine, measured results with every baseline named, the market and the $10M plan.
+The full case in one file: the problem, the engine, measured results with every baseline named, the market and the $3.5M plan.
 
 [View presentation](https://covalentnpu.com/deck.pdf) [Download PDF](https://covalentnpu.com/deck.pdf)
 
-[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
+[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/headlines)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
 
 ## The Round
 
-Use of funds is a proposal, built from line items (quantity × unit cost). Two thirds goes to technology and pilots, one quarter to people.
+Use of funds is a proposal, built from line items (quantity × unit cost). People take 36%, technology 32% and pilots 13%.
 
 Owned entirely by the founder today; not yet incorporated. Contact: masghar@alumni.colgate.edu.
 
-Pre-seed **$10M**
+Pre-seed **$3.5M**
 
-About $360K a month for 27 months
+About $149K a month for 23 months
 
 ## Use of Funds
 
-The $10M case, by line item
+The $3.5M plan, by line item, rounded
 
-Compute
+People
 
-$1.62M
+$1.26M
 
-Devices
+Founder and two senior engineers
 
-$0.20M
+Technology
 
-Chip vendor programmes
+$1.10M
 
-$0.90M, three vendors
-
-Contractors
-
-$1.08M
-
-Outside reruns and benchmarks
-
-$0.50M
-
-Data
-
-$0.70M
-
-AI agent fleet
-
-$0.41M
+20 NPU machines, device lab, contract engineer, data, compute
 
 Pilots
 
-$1.20M
+$0.45M
 
-Founder and 4 engineers
+Two design partners, nine months each
 
-$2.40M
+Operations and travel
 
-Patent and legal
+$0.30M
 
-$0.50M
+Insurance, accounting, tools, customer visits
 
-Operations and reserve
+Legal and patents
 
-$0.50M
+$0.18M
+
+Incorporation, round documents, first patent filings
+
+Independent proof
+
+$0.15M
+
+Outside team repeats our results
+
+Unallocated
+
+$0.06M
+
+Less than one month of spending
 
 ## What the Money Does
 
 Plan, not done
 
 
-### 0–6 Months
+### Months 1–2
 
-Outside rerun on more devices; patent and paper; 3 grid design partners; outage screening at operator scale
-
-
-### 6–18 Months
-
-Operator-size models on server NPUs; paid Covalent Grid pilots; engine SDK beta with silicon partners
+Incorporate, file the first patents in the company’s name, buy the NPU machines; add a technical co-founder or two senior engineers
 
 
-### 18–27 Months
+### Month 4
 
-A second application line; recurring revenue across grid and planning; Series A
+Have an outside team repeat our results; start two pilots
+
+
+### Months 9–12
+
+Raise the seed with savings measured so far on partner data; both pilots finish, with the goal of paid licenses
 
 ## How Every Test Runs
 
@@ -4336,6 +4490,8 @@ Recipe and replays after NDA and patent filing
 
 Source: https://covalentnpu.com/about  
 Publisher: Covalent (covalentnpu.com)
+
+Company
 
 Illustration: the three tile rules
 

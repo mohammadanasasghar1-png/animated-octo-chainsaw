@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-16-next-public-benchmark  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Wednesday, December 16, 2026 › Work in progress
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 16, 2026 › Work in progress
 
 Work in progress
 
@@ -31,4 +31,4 @@ Work in progress: measured, not simulated. Every number names what it is compare
 - [Tiny NPU-native model answers 1,000 times faster and five times more accurately than a general model](https://covalentnpu.com/story-2026-12-16-tiny-npu-model-1000x-faster) 9:15 AM ET · 1 min read
 - [Given the same size budget, the new architectures score 82 to 91%; the standard design scores 34%](https://covalentnpu.com/story-2026-12-16-equal-size-budget) 3:30 PM ET · 1 min read
 - [Built for the chip, the models run almost entirely on the NPU, not the CPU](https://covalentnpu.com/story-2026-12-16-running-on-the-npu) 9:15 AM ET · 1 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Wednesday, December 16, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 16, 2026

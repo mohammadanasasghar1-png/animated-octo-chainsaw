@@ -5,6 +5,8 @@
 Source: https://covalentnpu.com/screening  
 Publisher: Covalent (covalentnpu.com)
 
+Applications
+
 Every single-line outage checked, every hour, on the NPU
 
 Illustration: many outage checks running at once

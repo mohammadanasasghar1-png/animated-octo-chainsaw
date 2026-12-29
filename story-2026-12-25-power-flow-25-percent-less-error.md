@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Friday, December 25, 2026 › Real test · public benchmark
+[Headlines](https://covalentnpu.com/headlines)  › Friday, December 25, 2026 › Real test · public benchmark
 
 Real test · public benchmark
 
@@ -110,4 +110,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 ## More from this front page
 
 - [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions) 3:15 AM ET · 3 min read
-- [← Back to Headlines](https://covalentnpu.com/) All of Friday, December 25, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Friday, December 25, 2026

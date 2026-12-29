@@ -5,6 +5,8 @@
 Source: https://covalentnpu.com/battery  
 Publisher: Covalent (covalentnpu.com)
 
+Applications
+
 10,000 charge plans at once, each one exact, at 2.5x less energy than the best batched CPU
 
 [See the Results](https://covalentnpu.com/results) Specifications

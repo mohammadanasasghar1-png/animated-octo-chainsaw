@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library  
 Publisher: Covalent (covalentnpu.com)
 
-[Headlines](https://covalentnpu.com/)  › Tuesday, December 22, 2026 › Real test · scheduler
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 22, 2026 › Real test · scheduler
 
 Real test · scheduler
 
@@ -92,4 +92,4 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ## More from this front page
 
-- [← Back to Headlines](https://covalentnpu.com/) All of Tuesday, December 22, 2026
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 22, 2026

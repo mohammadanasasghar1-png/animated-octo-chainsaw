@@ -1,156 +1,265 @@
-# Today at Covalent
+# Grid problems, solved on the NPU
 
-> Covalent (covalentnpu.com) solves grid problems on the NPU, the AI chip in new PCs. The front page carries each day's most important test result, newest first, with what it is compared against.
+> Covalent (covalentnpu.com) solves power-grid, battery and outage problems exactly on the NPU, the AI chip in new PCs: up to 18.4x faster than HiGHS solving each hour from scratch.
 
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
-**Monday, December 28, 2026** Today's front page · times are New York time
+Custom NPU kernels and a scheduler run each step where it fits on the NPU, CPU or GPU.
 
-Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/overview) [For investors →](https://covalentnpu.com/investors)
+[View the deck](https://covalentnpu.com/deck.pdf)
 
-6:00 PM ETReal test · NPU
+## Latest headlines
 
-## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+[All headlines →](https://covalentnpu.com/headlines)
 
-On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
+[
 
-An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
+**Ripple on the NPU**
 
-Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
+Real testNPU
 
-An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
+### On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer
 
-[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+Dec 28, 2026
 
-#### Time to read one text on the NPU (milliseconds, lower is better)
+](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu) [
 
-Transformer, 2,048 charactersthe standard design
+**n, not n²**
 
-26.27 ms
+Real testN against n²
 
-Ripple, 2,048 characters (Covalent)4.0 times faster
+### Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer
 
-6.51 ms
+Dec 27, 2026
 
-Transformer, 1,024 characters
+](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step) [
 
-5.89 ms
+**Mailbox as a graph**
 
-Ripple, 1,024 characters (Covalent)1.3 times faster
+Real testEmail as a graph
 
-4.39 ms
+### Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately
 
-**Same chip, same text** Both designs ran on the NPU of one AI PC, taking turns, against each other.
+Dec 26, 2026
 
-**The lead grows with length** 1.3 times at 1,024 characters, 4.0 times at 2,048.
+](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph)
 
-**Same answers on the NPU** Ripple's top guess matched the processor's on 98.1% of 4,800 characters.
+**Power grids** Real French demand, 2019
 
-## Earlier front pages
+## 9,241-bus grid
 
-Sunday, December 27, 2026
+The same 504 hours, solved four ways. Lower is better.
 
-Real test · n against n²
+HiGHSfrom scratch102.6 s
 
-### [Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step)
+Chip pipelineNPU + CPU, Covalent8.06 s
 
-A transformer compares every character with every other, so its work grows with the square of a text's length, n²; Ripple's grows with n. On one server processor core that put Ripple 3.6 times ahead at 1,024 characters and 9.4 times at 2,048. Ripple also drafted 64 characters of Wikipedia text in one 2.4-millisecond pass, with sharper first guesses than a same-size transformer: 3.27 bits of doubt against 3.80. [Read the story →](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step)
+HiGHShot start2.85 s
 
-Saturday, December 26, 2026
+Chained finishCPU, Covalent0.86 s
 
-Real test · email as a graph
+Real test, Dec 14, 2026. Seconds on the charger, joules on battery. Baseline: HiGHS, the leading open solver, from scratch and reusing the last hour's answer. The chained finish comes from a separate CPU-only session.
 
-### [Covalent's Ripple reads a whole mailbox 7.9x faster than a transformer, and more accurately](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph)
+Tested on public data, against named baselines
 
-Ripple read 2,346 email threads and 1,040 people in 25 milliseconds, against 193 for a full transformer, and named more hidden topics in every run. Turned into a graph, the same mailbox put the right email in the top five for 23 of 24 questions, against 10 for ordinary mail search. [Read the story →](https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph)
+- PGLib grids
+- ENTSO-E demand
+- CAISO prices
+- HiGHS
+- Long Range Arena
+- PF-Delta
 
-Friday, December 25, 2026
+## Covalent in 76 Seconds
 
-Real test · electricity markets
+The problem, the method and the NPU results, each with its baseline
 
-### [Cheapest for Whom? Four Questions Behind Every Electricity Market](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions)
+Moving pictures are illustrations of the rules, not recorded chip runs. Numbers are real tests on the NPU, December 2026.
 
-The goal, local power, trading with neighbors and battery timing decide what residents pay for electricity. Nevada shows how the four questions work. [Read the story →](https://covalentnpu.com/story-2026-12-25-cheapest-for-whom-four-questions)  [Also that day: 25% less error than a transformer on a public power-flow benchmark →](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error)
+Mohammad (Mo) Asghar, founder of Covalent
 
-Thursday, December 24, 2026
+Founder
 
-Real test · public benchmark
+## Mohammad (Mo) Asghar
 
-### [Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs)
+A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
 
-Given the same training, Ripple judged 83.6% of 25,000 unseen movie reviews correctly against 63.9% for a transformer, ran 3.7 times faster on an AI PC and used about 1.5 times less energy on the NPU. [Read the story →](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs)  [Also that day: grid solver clears congestion cases 17 times faster →](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster)
+[Read the founder's story](https://covalentnpu.com/founder) [For investors](https://covalentnpu.com/investors)
 
-Wednesday, December 23, 2026
+## One method, many markets
 
-Real test · AI PC
+Power grids
 
-### [Covalent's Ripple design does long-email-sized jobs 3.7x faster, with 1.5x less energy, on an AI PC](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy)
+### Every hour certified exact
 
-Each job was one long input, about the length of a long email, and one answer. Ripple finished a job in 1.75 ms; a transformer of comparable size took 6.40 ms. On the NPU, Ripple used 52.6 mJ per job against 81.1 mJ. [Read the story →](https://covalentnpu.com/story-2026-12-23-ripple-long-jobs-faster-less-energy)
+Real French demand on a 9,241-bus public grid: 18.4x faster on the NPU than HiGHS from scratch on Dec 7, 12.7x in the Dec 14 rerun.
 
-Tuesday, December 22, 2026
+[Explore grids](https://covalentnpu.com/grids)
 
-Real test · scheduler
+#### Prices settle across the tiles
 
-### [Covalent's main library now records each scheduling decision in 0.15 ms, down from 4.0 ms](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library)
+Illustration, not a recorded chip run
 
-An internal audit of Covalent's own software found where the scheduler wasted time. The fixes are now in the main version of the library, with new tests that run eight threads at once. [Read the story →](https://covalentnpu.com/story-2026-12-22-scheduler-fixes-join-main-library)
+Battery scheduling
 
-Monday, December 21, 2026
+### 10,000 charge plans at once
 
-Real test · public benchmark
+Each one exact, at 2.5x less energy than the best batched CPU.
 
-### [Given the same 30 minutes, Covalent's Ripple model scores 78.3% on a standard long-text benchmark](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes)
+[Explore batteries](https://covalentnpu.com/battery)
 
-On the text task of Long Range Arena, a standard test of reading long inputs, Ripple scored 78.3% and Lattice 72.3%. A transformer given the same 30 minutes on the same processor scored 58.5%. [Read the story →](https://covalentnpu.com/story-2026-12-21-ripple-long-text-benchmark-30-minutes)
+#### Energy per schedule
 
-Sunday, December 20, 2026
+Real test on battery, single run, synthetic prices
 
-Real test · NPU
+NPUall answers exact **2.85 µJ**
 
-### [Covalent's chip scheduler now keeps its records in about 1 ms per job, down from 31 ms](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms)
+Best batched CPU1.4x faster than the NPU on battery **7.05 µJ**
 
-Writing down each decision used to take longer than the job itself. After a fix found in a live run, record-keeping adds about one millisecond to each job on the NPU. [Read the story →](https://covalentnpu.com/story-2026-12-20-scheduler-record-keeping-1-ms)
+Batch time, NPU10,000 schedules, on the charger **2.35 ms**
 
-Thursday, December 17, 2026
+Outage screening
 
-Real test · public benchmark
+### Every line, every hour
 
-### [Fixing only the one wrong part of an answer lifts accuracy to 73.8% on a public benchmark](https://covalentnpu.com/story-2026-12-17-per-part-repair-public-benchmark)
+Every single-line outage checked, every hour, on the NPU, at 1.8x less energy than the tuned CPU.
 
-Most wrong answers had just one wrong piece. Covalent now scores each piece of an answer separately and replaces only the weak one, instead of throwing the whole answer away. [Read the story →](https://covalentnpu.com/story-2026-12-17-per-part-repair-public-benchmark)
+[Explore screening](https://covalentnpu.com/screening)
 
-Wednesday, December 16, 2026
+#### One screening pass
 
-Real test · AI models
+9,241 buses, 496 hours, Dec 14, 2026
 
-### [Three new AI architectures built for the NPU outscore the standard design on a held-out benchmark](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures)
+Outage-hours checkedevery single-line outage **8.1 million**
 
-Covalent wrote its own small AI models from scratch, shaped like the NPU chip itself, and ran them on the same benchmark as a standard model of the same size. All three new architectures passed comfortably; the standard design scored well below them. [Read the story →](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures)
+True overloads missed162,000 in the test **0**
 
-Tuesday, December 15, 2026
+Cases left unsureflagged for a full check **644**
 
-Real test · power grids
+Markets
 
-### 23,856 hours of real French electricity demand solved on the NPU, every answer exact
+### One close feeds the next open
 
-The grid sweep finished with zero disagreements against HiGHS: 2.7x / 4.9x / 17x faster than HiGHS solving each hour from scratch, on three grid sizes. [Grids →](https://covalentnpu.com/grids)
+Opening direction, read from a ring of eight markets: 85–93% right on strong-signal days, against 55–71% on a placebo test.
 
-Monday, December 14, 2026
+[Explore markets](https://covalentnpu.com/markets)
 
-Real test · batteries
+#### A ring of eight markets
 
-### 10,000 battery charge plans at once on the NPU, at 2.5x less energy than the best batched CPU
+Illustration. A plain linear model ties on direction.
 
-2.85 microjoules per schedule, compared with 7.05 on the best batched CPU, at 0.7x its speed. Same day: grid energy rerun, 6.0x / 8.8x / 23.9x less than HiGHS from scratch. [Battery →](https://covalentnpu.com/battery)
+## How an hour is solved
 
-Monday, December 7, 2026
+#### Prices rippling across the tiles
 
-Real test · power grids
+Illustration, not a recorded chip run
 
-### Real French demand on the NPU: up to 18.4x faster and 19.7x less energy
+#### France 2019 on the NPU
 
-4.0x / 6.9x / 18.4x faster than HiGHS solving each hour from scratch on its best 8 cores; every hour certified exact. [Results →](https://covalentnpu.com/results)
+Grid-hours solved
 
-All results are real tests measured in-house on the NPU of an AI PC, December 2026. Method detail is held back until the patent is filed.
+25,200
+
+Matching HiGHS
+
+25,194
+
+Proven to have no solution
+
+6
+
+Disagreements
+
+0
+
+Real test, Dec 15, 2026, three public grids
+
+#### A two-bus certificate
+
+The plan's cost, a ceiling
+
+$2,500
+
+50 × $20 + 30 × $50
+
+The price floor, from duality
+
+$2,500
+
+$20 × 20 + $50 × 60 − 30 × $30
+
+Verdict
+
+Optimal
+
+Ceiling equals floor, so no plan is cheaper
+
+Ripple on the NPU
+
+Prices and flows update round by round on 32 tiles, each tile talking only to its neighbours.
+
+- Integer arithmetic on the tiles
+- Matches a CPU copy bit for bit
+- 19–22 W above idle, against 28–37 W for HiGHS [Read the method →](https://covalentnpu.com/method)
+
+Exact finish
+
+The CPU lands the exact answer from the tiles' result.
+
+- The same lowest cost as HiGHS, to within 1e-8
+- 25,200 grid-hours of French demand
+- 0 disagreements with HiGHS [See the record →](https://covalentnpu.com/grids)
+
+Certificate
+
+Every line legal and the price floor equal to the plan's cost, or a proof that no plan exists.
+
+- A price floor that no plan can beat
+- Checked every hour
+- Small enough to check by hand on two buses [Check one by hand →](https://covalentnpu.com/method) [See all results](https://covalentnpu.com/results)
+
+## Results, each against its own baseline
+
+[
+
+**Power flow**
+
+Public benchmark
+
+### On a public MIT power-flow benchmark, Covalent's design makes 25% less error than a transformer
+
+Read more](https://covalentnpu.com/story-2026-12-25-power-flow-25-percent-less-error) →
+
+[
+
+**Congestion**
+
+Grid solver
+
+### Covalent's grid solver clears congestion cases 17 times faster by skipping lines that can't overload
+
+Read more](https://covalentnpu.com/story-2026-12-24-grid-solver-17-times-faster) →
+
+[
+
+**Long reading**
+
+Public benchmark
+
+### Pound for pound, Covalent's small AI designs out-read a same-size transformer on long reading jobs
+
+Read more](https://covalentnpu.com/story-2026-12-24-pound-for-pound-long-reading-jobs) →
+
+## Every number names its baseline
+
+A multiple means nothing without the thing it is measured against.
+
+[Labels and limits →](https://covalentnpu.com/labels)
+- **Real test** Ran on the chip or CPU, and was measured
+- **Illustration** Shows the rule, not a recorded run
+- **Analogy** A mapping, not yet tested
+- **Losses shown** Where the baseline is stronger, the pages say so
+
+## The full case, in one deck
+
+[View the deck](https://covalentnpu.com/deck.pdf)
