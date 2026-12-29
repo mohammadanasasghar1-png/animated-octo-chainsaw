@@ -5,11 +5,11 @@
 Source: https://covalentnpu.com/idea  
 Publisher: Covalent (covalentnpu.com)
 
-Work with what is near, and let the answer spread. That is the idea behind Covalent's AI models, told here in pictures drawn from equations.
+Work with what is near, and let the answer spread. That is the idea behind Covalent's AI models, told here in pictures drawn from math.
 
 Blue and gold ripple rings bent up and over a black disc
 
-A ripple around a black hole. The black hole is a comparison, not how the software works. Black hole idea: Mohammad Asghar
+A ripple around a black hole. The black hole is a comparison, not how the software works. Pictures on this page are illustrations, not measurements, and were not made on the NPU. Black hole idea: Mohammad Asghar
 
 Where it starts
 
@@ -19,7 +19,7 @@ The transformer, the standard design behind chat-style AI, compares every piece 
 
 They are small models, made for the NPU, the AI chip in new PCs.
 
-Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. Each one is an illustration drawn from math, not a measurement, and none was made on the NPU.
+Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. Each one is drawn from math.
 
 Rings spreading from one point, pale gold at the center and blue at the edges
 
