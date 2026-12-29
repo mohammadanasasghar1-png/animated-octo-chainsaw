@@ -1,0 +1,99 @@
+# A rule learned from satellite pictures finds the wind's direction, but not its speed
+
+> Working paper: ten days of NOAA GOES-19 pictures. The learned rule finds the wind's direction on every day, but is 27% too slow and misses its mark.
+
+Source: https://covalentnpu.com/research-satellite  
+Publisher: Covalent (covalentnpu.com)
+
+[Research](https://covalentnpu.com/research)
+
+Mohammad Asghar, Covalent, New York
+
+December 29, 2026. Working paper, not peer reviewed.
+
+## Abstract
+
+We test whether a simple rule about neighbors, learned only from satellite pictures, picks up the wind. Over ten days of water vapor pictures from NOAA's GOES-19, the direction it learned was within 10° of NOAA's own winds on 10 of 10 days. Its forecast was the best of three simple ones 5 minutes ahead on all ten days, but 30 minutes ahead on only 8, where 9 were needed. The test therefore missed its mark. The learned speed was 27% too low, and the cause is open. The work ran in the cloud, not on the NPU.
+
+## 1. Introduction
+
+Real data is messier than simulated water. Clouds and water vapor move with the wind, but they also grow, fade and pass over each other at different heights.
+
+In [the learned rule paper](https://covalentnpu.com/research-learned-rule) , the form of the equation was given. Here, nothing was: no equation and no word about wind. This paper asks whether a rule about neighbors, learned from the pictures alone, finds the wind anyway.
+
+## 2. Data and method
+
+**Data.**  NOAA's GOES-19 satellite photographs water vapor over the United States every five minutes [1]. The test used five hours of pictures on each of ten days, December 19 to 28, 2026.
+
+**Method.**  Each day, the rule learned from the first three hours and was then frozen. It had to forecast the pictures that followed.
+
+**Pass mark, set before the ten days were downloaded.**  Two conditions, each on at least 9 of 10 days: a smaller error than both simple forecasts, 5 and 30 minutes ahead; and a typical direction within 10° of NOAA's winds.
+
+**Baselines.**  "Nothing moves", and a simpler learned rule.
+
+## 3. Results
+
+### 3.1 Direction
+
+The learned direction was within 10° of NOAA's winds on 10 of 10 days. The typical gap ran from 1.3° to 9.3°.
+
+**Figure 1.**  Directions the rule learned from the pictures alone (gold), on December 29, 2026, 1:01pm ET. This was a first look before the ten-day test.
+
+Water vapor over the United States in blue and white, with gold arrows pointing east and northeast
+
+Water vapor data: NOAA GOES-19. NOAA does not endorse this work.
+
+### 3.2 Forecast
+
+Five minutes ahead, the rule won every day. Thirty minutes ahead, it lost on December 19 and 20, the days with the fastest winds.
+
+**Table 1.**  Days on which the rule had the smallest error of the three forecasts.
+
+| Ahead | Days it was best | Needed |
+|---|---|---|
+| 5 minutes | 10 of 10 | 9 |
+| 30 minutes | 8 of 10 | 9 |
+| 60 minutes | 8 of 10 | not set |
+
+## 4. Discussion
+
+### 4.1 What was different
+
+The learned speed was below NOAA's on every one of the ten days, by 27% at the median. Resampling the days gives a range of 20% to 34%. We expected the height of the wind to explain it, and it does not. The gap grows with wind speed.
+
+An hour ahead, the forecast went badly wrong on December 19 and 20, with errors of 17 and 22 kelvin.
+
+### 4.2 Limits
+
+NOAA works out its winds from the same pictures, so this is not a fully independent check. Ten winter days and one region are a small sample. The rule is not a weather forecast to rely on, and it has not run on the NPU.
+
+## 5. Conclusion
+
+A rule about neighbors can find the wind's direction from pictures alone. It cannot yet be trusted for speed, or for half an hour ahead on windy days. The next step is to find out why it is slow.
+
+## Appendix: day by day
+
+Table A1. All ten days
+
+| Day, 2026 | Direction gap | Speed too low by | Error at 30 min: ours | Simpler rule | Nothing moves |
+|---|---|---|---|---|---|
+| Dec 19 | 1.5° | 35% | 1.80 K | 1.71 K | 2.06 K |
+| Dec 20 | 1.3° | 13% | 2.20 K | 2.09 K | 2.43 K |
+| Dec 21 | 3.8° | 14% | 1.01 K | 1.26 K | 1.77 K |
+| Dec 22 | 8.3° | 36% | 0.71 K | 0.91 K | 1.46 K |
+| Dec 23 | 4.4° | 22% | 1.13 K | 1.36 K | 2.07 K |
+| Dec 24 | 5.7° | 35% | 1.11 K | 1.18 K | 1.89 K |
+| Dec 25 | 5.4° | 39% | 0.87 K | 0.97 K | 1.45 K |
+| Dec 26 | 4.6° | 32% | 0.42 K | 0.45 K | 0.92 K |
+| Dec 27 | 5.9° | 32% | 0.75 K | 0.88 K | 1.41 K |
+| Dec 28 | 9.3° | 45% | 0.32 K | 0.36 K | 0.71 K |
+
+K is kelvin, the unit of the temperature in the pictures. Each row is a median or a root mean square for that day.
+
+Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+
+## References
+
+- NOAA. [GOES-19 images and derived winds](https://registry.opendata.aws/noaa-goes/) . Open data.
+
+[All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
