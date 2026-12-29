@@ -1440,9 +1440,9 @@ Where it starts
 
 ## Water drips into a pond. Nobody tells the far bank, yet the rings arrive.
 
-The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead. Each works mostly with what is near, one step after another, until the whole picture is there.
+The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead: work with what is near, and let the answer spread.
 
-The NPU, the AI chip in new PCs, is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.
+They are small models, made for the NPU, the AI chip in new PCs.
 
 Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. Each one is drawn from math.
 
@@ -1454,7 +1454,7 @@ Ripple
 
 The story begins with still water and one spot where it drips. A ring opens, and then another. No point of water sees the whole pond. Each feels only the points beside it, moves a little, and passes the movement on.
 
-**Ripple**  reads a text this way. It passes information between nearby characters, instead of comparing every character with every other.
+**Ripple**  is named after those rings, and it reads a text in the same spirit.
 
 ### How the picture comes about
 
@@ -1482,7 +1482,7 @@ Lattice
 
 Now the pond has walls. Water poured in at the gold spot feels its way along corridors, around corners and into every dead end. When it stops, every spot in the maze knows its shortest way back, and no spot ever saw the maze.
 
-**Lattice**  is a sheet of graph paper on which every square follows the same small rule about its neighbors, again and again. It is the smallest of the four. It got 85% right on Covalent's own 3,000-question benchmark with about 121,000 weights, the numbers a model learns. The transformer it was compared with has about 599,000 and got 70%. [See the test](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures) .
+**Lattice**  works in that spirit, and it is the smallest of the four. It got 85% right on Covalent's own 3,000-question benchmark with about 121,000 weights, the numbers a model learns. The transformer it was compared with has about 599,000 and got 70%. [See the test](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures) .
 
 ### How the picture comes about
 
@@ -1496,7 +1496,7 @@ Spanner
 
 Passing news from neighbor to neighbor has a price: far is slow. Countries solved this long ago with highways.
 
-**Spanner**  is built in that spirit, like a subway map with express lines. It has mostly local stops, plus a few long shortcuts, so that words at opposite ends of a question can reach each other quickly.
+**Spanner**  is built in that spirit, like a subway map with express lines.
 
 ### How the picture comes about
 
@@ -1535,7 +1535,7 @@ Now take the rings from the pond and set them around a black hole. Nothing is do
 
 The light has no map of the black hole. At each step a ray responds only to gravity at the spot where it is, and turns a little. Many small turns later, the arch is there.
 
-That is the idea the four designs share. Water feels the water beside it. Raindrops add up wherever they meet. A square asks its neighbors. A road map works through local streets, with a few highways for the long trips.
+That is the idea the four designs share: start with what is near, and let the answer spread.
 
 The team ends the way the picture does. Every point of a photograph is where light arriving by its own route meets the eye. Several models take their own routes through a question, and their answers meet in one place.
 
@@ -1551,7 +1551,7 @@ Power grids
 
 The same thought runs through Covalent's work on power grids. Ask for more power at one point of a grid and the effect travels outward, strongest nearby.
 
-Covalent's grid solver is separate software from the AI models. It lets prices ripple across the NPU's tiles in the same spirit, before an exact finish settles the answer. [See the grid results](https://covalentnpu.com/grids) .
+Covalent's grid solver is separate software from the AI models. [See the grid results](https://covalentnpu.com/grids) .
 
 ### How the picture comes about
 
