@@ -5,7 +5,7 @@
 Source: https://covalentnpu.com/idea  
 Publisher: Covalent (covalentnpu.com)
 
-Work with what is near, and let the answer spread. That is the idea behind Covalent's AI models, told here in pictures drawn from math.
+Work with what is near, and let the answer spread. That is the idea behind Covalent's AI models, told here in pictures drawn from equations.
 
 Blue and gold ripple rings bent up and over a black disc
 
@@ -15,11 +15,11 @@ Where it starts
 
 ## Water drips into a pond. Nobody tells the far bank, yet the rings arrive.
 
-The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead: work with what is near, and let the answer spread.
+The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead. Each works mostly with what is near, one step after another, until the whole picture is there.
 
-They are small models, made for the NPU, the AI chip in new PCs.
+The NPU, the AI chip in new PCs, is built in much the same way: a sheet of small tiles that talk mostly to their neighbors.
 
-Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. Each one is drawn from math.
+Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. A short program works out one equation, and the numbers it gives become the colors.
 
 Rings spreading from one point, pale gold at the center and blue at the edges
 
@@ -29,11 +29,27 @@ Ripple
 
 The story begins with still water and one spot where it drips. A ring opens, and then another. No point of water sees the whole pond. Each feels only the points beside it, moves a little, and passes the movement on.
 
-**Ripple**  is named after those rings, and it reads a text in the same spirit.
+**Ripple**  reads a text this way. It passes information between nearby characters, instead of comparing every character with every other.
 
 ### How the picture comes about
 
-Rings spreading from one drip on still water. It is drawn from math, not photographed.
+- **The start**
+
+A flat pond, laid over 32 tiles, the number on the NPU. One spot is pushed up and down in a steady rhythm.
+
+- **The rule**
+
+This is the wave equation, taken 1,721 small steps forward. Every point looks at its neighbors and moves toward them.
+
+next height = 2 × height now − height before + speed² × how far the neighbors sit above or below
+
+- **The color**
+
+Height becomes color: troughs are dark, crests are pale. Near the drip, the crests turn gold.
+
+- **What was invented**
+
+Each tile carries the wave at a slightly different speed. That is why the rings kink where they cross from one tile to the next.
 
 Many overlapping ring patterns in blue with gold peaks
 
@@ -47,7 +63,23 @@ Where two crests meet, the water stands higher. Where a crest meets a trough, th
 
 ### How the picture comes about
 
-Many drips on the same water, and the pattern where their rings meet. It is drawn from math, not photographed.
+- **The start**
+
+Thirty-two raindrops, one for each tile, each with its own ring width.
+
+- **The rule**
+
+Plain addition. At every point, take the height of all 32 waves and add them up. Each wave fades with distance.
+
+height at a point = the sum of all the waves passing through it
+
+- **The color**
+
+The deeper blues are low water and the paler blues are high. Only the highest peaks, where waves agree, are gold.
+
+- **What was invented**
+
+Where each drop lands inside its tile, and how wide its rings are.
 
 A maze flooded by blue wavefronts from a gold center
 
@@ -57,11 +89,27 @@ Lattice
 
 Now the pond has walls. Water poured in at the gold spot feels its way along corridors, around corners and into every dead end. When it stops, every spot in the maze knows its shortest way back, and no spot ever saw the maze.
 
-**Lattice**  works in that spirit, and it is the smallest of the four. It got 85% right on Covalent's own 3,000-question benchmark with about 121,000 weights, the numbers a model learns. The transformer it was compared with has about 599,000 and got 70%. [See the test](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures) .
+**Lattice**  is a sheet of graph paper on which every square follows the same small rule about its neighbors, again and again. It is the smallest of the four. It got 85% right on Covalent's own 3,000-question benchmark with about 121,000 weights, the numbers a model learns. The transformer it was compared with has about 599,000 and got 70%. [See the test](https://covalentnpu.com/story-2026-12-16-three-new-npu-architectures) .
 
 ### How the picture comes about
 
-Water finding its way through a maze, gold where it started. It is drawn from math, not photographed.
+- **The start**
+
+A maze of 1,440 rooms, 48 across and 30 down, with some walls opened so that streams can meet again.
+
+- **The rule**
+
+Each spot asks its neighbors how far they are from the gold spot, takes the smallest answer and adds one step.
+
+time to reach a spot = the smallest time among its neighbors + one more step
+
+- **The color**
+
+Each band, from dark to pale, is one equal stretch of travel time. Gold is where the water arrived first.
+
+- **What was invented**
+
+The maze. The travel times through it are worked out exactly as the rule says.
 
 A web of fine blue roads with a few gold highways
 
@@ -71,11 +119,27 @@ Spanner
 
 Passing news from neighbor to neighbor has a price: far is slow. Countries solved this long ago with highways.
 
-**Spanner**  is built in that spirit, like a subway map with express lines.
+**Spanner**  is built in that spirit, like a subway map with express lines. It has mostly local stops, plus a few long shortcuts, so that words at opposite ends of a question can reach each other quickly.
 
 ### How the picture comes about
 
-A web of small roads with a few golden highways. It is drawn from math, not photographed.
+- **The start**
+
+900 places, set out the way a sunflower arranges its seeds, and 10,835 possible local roads between them.
+
+- **The rule**
+
+Take the roads from shortest to longest and build one only if it saves a long detour. Only 2,268 survive, about one in five.
+
+keep a road only if the trip without it would be more than 1.5 times as long
+
+- **The color**
+
+Fine blue lines are local roads. The same kind of rule then runs again for every fifth place, in pale blue, and for every twentieth, in gold: the highways.
+
+- **What was invented**
+
+The places, and the curves of the roads. The rule measures straight lines.
 
 Together
 
@@ -110,13 +174,29 @@ Now take the rings from the pond and set them around a black hole. Nothing is do
 
 The light has no map of the black hole. At each step a ray responds only to gravity at the spot where it is, and turns a little. Many small turns later, the arch is there.
 
-That is the idea the four designs share: start with what is near, and let the answer spread.
+That is the idea the four designs share. Water feels the water beside it. Raindrops add up wherever they meet. A square asks its neighbors. A road map works through local streets, with a few highways for the long trips.
 
 The team ends the way the picture does. Every point of a photograph is where light arriving by its own route meets the eye. Several models take their own routes through a question, and their answers meet in one place.
 
 ### How the picture comes about
 
-A ripple seen near a black hole, with gravity switched off and on. It is drawn from the known physics of light; a real black hole is ringed by hot gas, not water.
+- **The start**
+
+A flat ripple around a black hole that does not spin, and an eye ten degrees above the water.
+
+- **The rule**
+
+Einstein's equations say how a ray of light bends. The program follows each ray backwards, from the eye to the place it came from, in small steps.
+
+pull toward the center = 1.5 × size of the black hole × (sideways motion)² ÷ distance⁴
+
+- **The color**
+
+A ray that lands on a crest is pale, and on a trough dark. Rings close to the hole are gold. One side is brighter because the rings are set to orbit, and light from something moving toward you brightens.
+
+- **What was invented**
+
+The ripple itself. A real black hole is ringed by hot gas, not water.
 
 A branching power network, gold at the upper left and blue toward the right
 
@@ -126,10 +206,26 @@ Power grids
 
 The same thought runs through Covalent's work on power grids. Ask for more power at one point of a grid and the effect travels outward, strongest nearby.
 
-Covalent's grid solver is separate software from the AI models. [See the grid results](https://covalentnpu.com/grids) .
+Covalent's grid solver is separate software from the AI models. It lets prices ripple across the NPU's tiles in the same spirit, before an exact finish settles the answer. [See the grid results](https://covalentnpu.com/grids) .
 
 ### How the picture comes about
 
-A public model of a power grid, gold where a change is felt most. It is drawn from math, and it is not a map.
+- **The start**
+
+A public model of Great Britain's transmission grid, with 2,224 points and 3,207 links (Bukhsh and McKinnon, University of Edinburgh, 2013).
+
+- **The rule**
+
+Add demand at the busiest point and let the flows settle, using the strength of every link in the data.
+
+at every point, power in = power out
+
+- **The color**
+
+Gold is where the grid feels the change most. The shading steps outward to where it feels it least.
+
+- **What was invented**
+
+The extra demand. The layout is the one stored with the data, so it does not look like a map of Britain.
 
 [See all results](https://covalentnpu.com/results) [Read the founder's story](https://covalentnpu.com/founder)
