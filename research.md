@@ -1,4 +1,4 @@
-# Write the answer first. Then check it against nature.
+# Exploring.
 
 > Four short papers testing simple neighbor rules against measured data and known answers: a uranium alloy, a learned wave rule on the NPU, satellite wind and the star S2. Includes what missed.
 

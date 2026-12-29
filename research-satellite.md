@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Blue and gold streams flowing and turning from left to right Computed live in your browser. Tap to start a ripple.
 
-The wind over ten days, from December 19 at the left to December 28 at the right. The directions come from NOAA's winds, blended together, with their northward part drawn 2.2 times too strong so the turns show.
+**Ten days of atmospheric flow, drawn from NOAA wind data** The wind over ten days, from December 19 at the left to December 28 at the right. The directions come from NOAA's winds, blended together, with their northward part drawn 2.2 times too strong so the turns show.
 
 [Research](https://covalentnpu.com/research)
 
@@ -45,7 +45,7 @@ The learned direction was within 10° of NOAA's winds on 10 of 10 days. The typi
 
 Water vapor over the United States in blue and white, with gold arrows pointing east and northeast
 
-Water vapor data: NOAA GOES-19. NOAA does not endorse this work.
+**Atmospheric water vapor, with the directions of motion inferred by the learned rule** Water vapor data: NOAA GOES-19. NOAA does not endorse this work.
 
 ### 3.2 Forecast
 

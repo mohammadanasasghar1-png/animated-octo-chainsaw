@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Blue and gold rings spreading from one point and bending as they go Computed live in your browser. Tap to start a ripple.
 
-Rings from one drip, over a sea floor that is not flat. They slow down where the water is shallow, and bend. An illustration, not one of the test waters.
+**Refraction of a circular wavefront over water of varying depth** Rings from one drip, over a sea floor that is not flat. They slow down where the water is shallow, and bend. An illustration, not one of the test waters.
 
 [Research](https://covalentnpu.com/research)
 

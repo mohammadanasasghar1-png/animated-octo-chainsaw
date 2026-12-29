@@ -5,9 +5,9 @@
 Source: https://covalentnpu.com/research-alloys  
 Publisher: Covalent (covalentnpu.com)
 
-Blue and gold bands lying flat at the right and breaking into sharp folds behind a front Computed live in your browser. Tap to start a ripple.
+Sharp blue and gold wave crests leaning left, with calm bands ahead of them Computed live in your browser. Tap to start a ripple.
 
-One tap on a crystal, a moment later. The long waves run ahead, and the short ones trail behind because the crystal has layers. Time runs down. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the known equation, not from a measurement.
+**The dispersion of an impulse in a layered crystal** One tap on a crystal, somewhere off to the right, and the wave it sends to the left, caught at one moment. The long waves lead, and the short ones trail behind because the crystal has layers. The stripes are a backdrop: where they bend, the layers have moved. Drawn from the known equation, not from a measurement, and leaned to the left for the picture.
 
 [Research](https://covalentnpu.com/research)
 

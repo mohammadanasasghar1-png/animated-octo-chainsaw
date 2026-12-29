@@ -16,7 +16,7 @@ Starting with power grids, battery scheduling, outage screening and markets. Bui
 - **Lattice** One small rule on every square of a sheet
 - **Spanner** Local stops, plus a few long shortcuts
 
-A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole idea: Mohammad Asghar
+**The curvature of spacetime around a black hole, seen through the bending of light** A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole concept: Mohammad Asghar
 
 The picture
 
@@ -26,7 +26,7 @@ At each step it feels only the gravity where it is, and still the whole picture 
 
 Blue and gold ripple rings around a black disc, seen from higher above the water
 
-The same rings around the same black hole, seen from higher up.
+**Gravitational lensing of concentric rings, observed from a higher vantage point** The same rings around the same black hole, seen from higher up.
 
 Where it starts
 
@@ -34,7 +34,7 @@ Where it starts
 
 A drop falling toward a dark pond at dusk, with rings spreading to a low bank
 
-Rings from one spot, worked out with the wave equation and seen from just above the water. The drop, hills and sky are drawn.
+**The radial propagation of waves from a single point of disturbance** Rings from one spot, worked out with the wave equation and seen from just above the water. The drop, hills and sky are drawn.
 
 The transformer, the standard design behind chat-style AI, compares every piece of a text with every other piece. Covalent's four designs, Ripple, Ocean, Lattice and Spanner, start from the pond instead. Each works mostly with what is near, one step after another, until the whole picture is there.
 
@@ -43,6 +43,8 @@ The NPU is built in much the same way: a sheet of small tiles that talk mostly t
 Each design has its own scene below, and each scene has a picture. No picture is a photo or came from an image generator. A short program works out one equation, and the numbers it gives become the colors.
 
 Rings spreading from one point, pale gold at the center and blue at the edges
+
+**Concentric wavefronts emitted by a periodic point source**
 
 Ripple
 
@@ -76,7 +78,7 @@ Each tile carries the wave at a slightly different speed. That is why the rings 
 
 Rings spreading from one drip, drawn from values the NPU computed
 
-Drawn from the values the NPU computed, Dec 29, 2026.
+**Numerical solution of the wave equation for one oscillating source** Drawn from the values the NPU computed, Dec 29, 2026.
 
 What we ran
 
@@ -103,6 +105,8 @@ The constant, worked out backwards
 The wave speed built in was 0.5 squares per step. The NPU's rings fit 0.4975. Theory predicts 0.4976 for a sheet this coarse. With the sheet's own speed for every wavelength, the gap from the textbook falls from 5.5% to 0.08%.
 
 Many overlapping ring patterns in blue with gold peaks
+
+**The interference of thirty-two circular waves**
 
 Ocean
 
@@ -136,7 +140,7 @@ Where each drop lands inside its tile, and how wide its rings are.
 
 Many overlapping rings, drawn from values the NPU computed
 
-Drawn from the values the NPU computed, Dec 29, 2026.
+**Numerical solution of the wave equation for thirty-two oscillating sources** Drawn from the values the NPU computed, Dec 29, 2026.
 
 What we ran
 
@@ -155,6 +159,8 @@ What was different
 All 32 drips together match the sum of the 32 single drips to within 0.0015% of the peak, not perfectly. Whole numbers are rounded at every step.
 
 A maze flooded by blue wavefronts from a gold center
+
+**Shortest-path distances propagating through a maze from a single origin**
 
 Lattice
 
@@ -188,7 +194,7 @@ The maze. The travel times through it are worked out exactly as the rule says.
 
 A maze flooded from a gold center, drawn from distances the NPU computed
 
-Drawn from the values the NPU computed, Dec 29, 2026.
+**Shortest-path distances through a maze** Drawn from the values the NPU computed, Dec 29, 2026.
 
 What we ran
 
@@ -207,6 +213,8 @@ What was different
 The rule moves in eight directions, so the bands look slightly angular beside a true circle.
 
 A web of fine blue roads with a few gold highways
+
+**The structure of a graph spanner: a sparse network with bounded detours**
 
 Spanner
 
@@ -261,9 +269,9 @@ The same rings lying flat, like ripples on a pond
 
 Blue and gold ripple rings bent up and over a black disc
 
-The same flat rings both times, seen from just above the water. Only gravity changes.
+**Concentric rings in the absence of gravity, for comparison** The same flat rings both times, seen from just above the water. Only gravity changes.
 
-Black hole idea: Mohammad Asghar
+**The same concentric rings under spacetime curvature** Black hole concept: Mohammad Asghar
 
 Now take the rings from the pond and set them around a black hole. Nothing is done to the rings. Yet the far side rises up and arches over the top, the shape made famous by the film [Interstellar](https://arxiv.org/abs/1502.03808) . You are seeing behind the hole.
 
@@ -297,7 +305,7 @@ The ripple itself. A real black hole is ringed by hot gas, not water.
 
 Ripple rings bent around a black disc, drawn from light rays the NPU computed
 
-Drawn from the values the NPU computed, Dec 29, 2026.
+**The trajectories of light near the edge of a black hole** Drawn from the values the NPU computed, Dec 29, 2026.
 
 What we ran
 
@@ -328,6 +336,8 @@ Nine strengths of gravity
 The constant was then set to nine values from 0.375 to 2.4, with 32,768 rays each. The NPU recovered each one within 0.000017 (p = 6e-41 for the nine points). We chose the nine strengths; they are not measurements of nature.
 
 A branching power network, gold at the upper left and blue toward the right
+
+**The response of a transmission network to a local increase in demand**
 
 Power grids
 
