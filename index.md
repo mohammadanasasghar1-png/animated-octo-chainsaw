@@ -25,16 +25,6 @@ Chained finishCPU, Covalent0.86 s
 
 Real test, Dec 14, 2026. Seconds on the charger, joules on battery. Baseline: HiGHS, the leading open solver, from scratch and reusing the last hour's answer. The chained finish comes from a separate CPU-only session.
 
-Mohammad (Mo) Asghar, founder of Covalent
-
-Founder
-
-## Mohammad (Mo) Asghar
-
-A physics student from Lahore who became a computer scientist, a payments engineer and an energy strategy consultant, and then put all four to work on one problem: making the AI chip in new PCs solve power grids exactly.
-
-[Read the founder's story](https://covalentnpu.com/founder) [For investors](https://covalentnpu.com/investors)
-
 Tested on public data, against named baselines
 
 - PGLib grids
