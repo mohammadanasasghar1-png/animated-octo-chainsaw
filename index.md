@@ -11,7 +11,7 @@ Covalent builds small AI models and power-⁠grid software for the NPU, the AI c
 
 [Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
 
-A ripple around a black hole, drawn from Einstein's equations. The black hole is the picture that ties the four designs together, not how the software works. Pictures on this page are illustrations, not measurements, and were not made on the NPU. The 4x in the film is measured: on the same NPU, Ripple reads 2,048 characters in 6.51 ms and a transformer in 26.27 ms. Black hole idea: Mohammad Asghar
+A comparison, not how the software works. Pictures on this page are illustrations drawn from math, not made on the NPU. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole idea: Mohammad Asghar
 
 The picture
 
