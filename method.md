@@ -9,7 +9,7 @@ The method
 
 How one grid hour is solved on the NPU and proven exact
 
-Illustration: prices rippling across the tiles
+Replay of an NPU run, Dec 29, 2026: the wave equation
 
 ## The Idea in Three Pictures
 

@@ -9,7 +9,7 @@ Founder
 
 The founder behind Covalent, and why this problem
 
-Illustration: a change rippling across tiles
+Computed live in your browser. Tap to start a ripple.
 
 Portrait of Mohammad (Mo) Asghar, founder of Covalent
 

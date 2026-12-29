@@ -11,7 +11,7 @@ Every hour certified exact on the NPU: up to 18.4x faster than HiGHS solving eac
 
 [See the Results](https://covalentnpu.com/results) Compare
 
-Illustration: prices rippling across the tiles
+Replay of an NPU run, Dec 29, 2026: a simple averaging rule, not the grid solver
 
 ## Solved on the NPU
 
@@ -35,7 +35,7 @@ Less energy on the NPU, 9,241 buses **23.9** x
 
 178 J against 4,252 J for 504 hours vs HiGHS from scratch, on battery, Dec 14
 
-Real test, on battery, energy above idle · Dec 15 rough repeat (machine in use): about 6x / 12x / 26x, same baseline · figure is an illustration
+Real test, on battery, energy above idle · Dec 15 rough repeat (machine in use): about 6x / 12x / 26x, same baseline · figure: replay of an NPU run, Dec 29, 2026, a simple averaging rule, not the grid solver
 
 ## Fifty Weeks of Demand
 
@@ -47,7 +47,7 @@ Grid-hours solved, France 2019 **25,200** h
 
 Median week on the 1,354 / 2,869 / 9,241-bus grids: 2.7x / 4.9x / 16.7x faster than HiGHS from scratch, 5.0x / 3.7x / 2.6x slower than hot-started HiGHS.
 
-Real test, on the charger, Dec 15 · figure is an illustration, not a recorded run
+Real test, on the charger, Dec 15 · figure: replay of an NPU run, Dec 29, 2026, 32 mazes at once
 
 ## Same Method on the CPU
 
@@ -115,7 +115,7 @@ NPU route powerabove idle, on battery
 
 Chip
 
-Ryzen AI 300, XDNA NPU
+The NPU of one AI PC
 
 Grid sizes
 
@@ -151,7 +151,7 @@ Every hour, optimal or infeasible
 
 Machine
 
-AMD Ryzen AI 300, single sessions
+One AI PC, single sessions
 
 ## Grid Setups Compared
 
@@ -272,7 +272,7 @@ All four solve the same 504 French hours from different starting points
 
 The NPU route draws the least power; hot-started HiGHS, the stronger baseline, uses less energy
 
-*AMD Ryzen AI 300, Dec 14, 2026. Seconds on the charger, joules on battery. The chained-finish column and the 2.5x and 3.1x figures come from a separate CPU-only session, where hot-started HiGHS took 0.14 / 2.03 / 2.70 s; the other three columns come from the session with the chip running. On Dec 7 the NPU route was 18.4x faster than HiGHS from scratch on 9,241 buses; in this Dec 14 rerun HiGHS from scratch ran faster (unexplained) and the ratio was 12.7x, or 13.8x against HiGHS cold-started with its model kept. The 2,869-bus hot-start cell is the least certain. A second phase on seven other countries has started; its one miss so far, one hour in Germany, stays on the record. A rough Dec 15 battery repeat (machine in use) found the NPU route about 6x / 12x / 26x less energy than HiGHS from scratch and 1.7–1.8x more than hot-started HiGHS, all exact; the Dec 14 quiet run stays the quoted one.
+*One AI PC, Dec 14, 2026. Seconds on the charger, joules on battery. The chained-finish column and the 2.5x and 3.1x figures come from a separate CPU-only session, where hot-started HiGHS took 0.14 / 2.03 / 2.70 s; the other three columns come from the session with the chip running. On Dec 7 the NPU route was 18.4x faster than HiGHS from scratch on 9,241 buses; in this Dec 14 rerun HiGHS from scratch ran faster (unexplained) and the ratio was 12.7x, or 13.8x against HiGHS cold-started with its model kept. The 2,869-bus hot-start cell is the least certain. A second phase on seven other countries has started; its one miss so far, one hour in Germany, stays on the record. A rough Dec 15 battery repeat (machine in use) found the NPU route about 6x / 12x / 26x less energy than HiGHS from scratch and 1.7–1.8x more than hot-started HiGHS, all exact; the Dec 14 quiet run stays the quoted one.
 
 ## Power Grids
 

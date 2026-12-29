@@ -38,7 +38,7 @@ Tested on public data, against named baselines
 
 The problem, the method and the NPU results, each with its baseline
 
-Moving pictures are illustrations of the rules, not recorded chip runs. Numbers are real tests on the NPU, December 2026.
+The tile pictures replay NPU runs from Dec 29, 2026. The ring of markets is an illustration. Numbers are real tests on the NPU, December 2026.
 
 ## One method, many markets
 
@@ -52,7 +52,7 @@ Real French demand on a 9,241-bus public grid: 18.4x faster on the NPU than HiGH
 
 #### Prices settle across the tiles
 
-Illustration, not a recorded chip run
+Replay of an NPU run, Dec 29, 2026: a simple averaging rule, not the grid solver
 
 Battery scheduling
 
@@ -106,7 +106,7 @@ Illustration. A plain linear model ties on direction.
 
 #### Prices rippling across the tiles
 
-Illustration, not a recorded chip run
+Replay of an NPU run, Dec 29, 2026: the wave equation
 
 #### France 2019 on the NPU
 

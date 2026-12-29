@@ -34,7 +34,7 @@ For a business the lesson is not that general models are bad. It is that a job d
 
 Qwen was not trained on this job, so Covalent gave it every advantage a prompt can give: four worked examples, the full list of allowed categories and the exact answer format. Its answers were scored with the same rules as Lattice's. Lattice, by contrast, was trained for this job, so the fair reading is “a specialist beats a much larger generalist”, not “the small model is smarter”.
 
-Both ran on the same AMD Ryzen AI 300 NPU. Qwen ran through FastFlowLM, a popular tool for running language models on these chips.
+Both ran on the same NPU. Qwen ran through FastFlowLM, a popular tool for running language models on these chips.
 
 ### Key numbers
 

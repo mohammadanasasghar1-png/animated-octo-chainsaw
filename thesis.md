@@ -9,7 +9,7 @@ The idea in plain words
 
 Path, hour and price: why each answer is a whole-grid calculation, and why the chip in every new PC can carry it
 
-Illustration: a change rippling across tiles
+Computed live in your browser. Tap to start a ripple.
 
 ## Why It Matters
 

@@ -13,9 +13,9 @@ A model built for the NPU should actually live on the NPU. Almost every step of 
 
 **Covalent**  · 9:15 AM ET, Wednesday, December 16, 2026 (New York) · 1 min read
 
-Covalent's Lattice and Ocean models ran almost entirely on the NPU of an AMD Ryzen AI 300 chip: 322 of 324 steps for Lattice and 525 of 527 for Ocean. Each answered a question in 2.0 and 6.2 milliseconds, with no loss of accuracy.
+Covalent's Lattice and Ocean models ran almost entirely on the NPU: 322 of 324 steps for Lattice and 525 of 527 for Ocean. Each answered a question in 2.0 and 6.2 milliseconds, with no loss of accuracy.
 
-That is less routine than it sounds. When a model's steps do not fit the NPU, the software quietly sends them to the main processor (CPU), and the “NPU” result is really a CPU result. Covalent's first attempt today did exactly that and was thrown out; the second, through AMD's own tools, kept the work on the chip.
+That is less routine than it sounds. When a model's steps do not fit the NPU, the software quietly sends them to the main processor (CPU), and the “NPU” result is really a CPU result. Covalent's first attempt today did exactly that and was thrown out; the second, through the chip maker's own tools, kept the work on the chip.
 
 |  | Lattice | Ocean |
 |---|---|---|

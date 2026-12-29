@@ -9,7 +9,7 @@ Engineering record
 
 Three new model families for the NPU, and 34 dated technical results
 
-Illustration: tiles working in parallel
+Replay of an NPU run, Dec 29, 2026: 32 mazes at once
 
 **Real test** : ran on real data or real hardware. **Sim** : a bit-exact simulation of the chip, not timed on it. **Analogy** : an idea mapped onto data and tested statistically. Every speed or energy multiple names its baseline.
 
@@ -23,7 +23,7 @@ Held-out benchmark · 3,000 questions, 36 unseen wordings **90.7%**
 
 Best family (waves) · lattice 85.1%, spanner 84.4% · same-size transformer 70.2%
 
-Same chip, same questions · AMD NPU **85.8% vs 16.2%**
+Same chip, same questions · NPU **85.8% vs 16.2%**
 
 Lattice (121k weights, 2.0 ms a question) against Qwen3 1.7B (1.7B weights, 2,073 ms a question)
 
@@ -56,7 +56,7 @@ Hourly market clearing on published grids, real French demand
 
 - Dec 14
 
-NPU what-if screening: CPU baseline **0.15 ms per scenario**  on 9,241 buses (4 cloud cores). NPU estimate 0.03–0.07 ms, not yet run on the AMD Ryzen AI 300 hardware. SimIn progress
+NPU what-if screening: CPU baseline **0.15 ms per scenario**  on 9,241 buses (4 cloud cores). NPU estimate 0.03–0.07 ms, not yet run on the NPU. SimIn progress
 - Dec 14
 
 G4: more chip steps vs the CPU check. Ceiling **~2x**  over Covalent's CPU method; today's tile method is far from it. SimDone
@@ -65,7 +65,7 @@ G4: more chip steps vs the CPU check. Ceiling **~2x**  over Covalent's CPU metho
 G1: L53 reproduced on the NPU (AC power). **2.3 / 4.6 / 13.8x**  vs cold HiGHS; slower on 2 of 3 grids vs hot HiGHS. Real testDone
 - Dec 14
 
-Grid toolkit and demand library: **19 countries** , 2015–2020, ~5,300 weeks. Weekly France sweep waits for the AMD Ryzen AI 300 hardware on AC. Real testIn progress
+Grid toolkit and demand library: **19 countries** , 2015–2020, ~5,300 weeks. Weekly France sweep waits for the AI PC on AC power. Real testIn progress
 - Dec 10
 
 L58 strict certificate recheck: **all**  PGLib and French headlines stand. Real testDone
@@ -112,7 +112,7 @@ The Dec 14 audit of the grid and battery results
 R7 battery energy, NPU on battery, all four setups in one session. Chip pipeline draws the least power (**19–22 W** ) but hot HiGHS uses less total energy. Real testDone
 - Dec 14
 
-R6 AMD Ryzen AI 300 hardware CPU confirmation: Covalent's CPU finish **0.14 / 0.83 / 0.86 s**  = tie / 2.5x / 3.1x faster than hot HiGHS, exact. Real testDone
+R6 CPU confirmation on the AI PC: Covalent's CPU finish **0.14 / 0.83 / 0.86 s**  = tie / 2.5x / 3.1x faster than hot HiGHS, exact. Real testDone
 - Dec 14
 
 R4 battery race: a batched CPU baseline reaches **4.88M/s**  vs NPU 4.25M/s, so the speed lead is near parity. Real testDone

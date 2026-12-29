@@ -1,6 +1,6 @@
 # Labels and Limits
 
-> What each label means (real test, illustration, analogy), how time and energy were measured, and what the results leave out.
+> What each label means (real test, replay, illustration, analogy), how time and energy were measured, and what the results leave out.
 
 Source: https://covalentnpu.com/labels  
 Publisher: Covalent (covalentnpu.com)
@@ -11,9 +11,10 @@ Last updated: December 15, 2026
 
 A multiple means nothing without the thing it is measured against. Each one on this site says what it is compared with, for example HiGHS solving each hour from scratch, HiGHS reusing the last hour's answer, or the best batched CPU version.
 
-## Three labels
+## Four labels
 
 - Real test: it ran on the chip or the CPU, and the result was measured.
+- Replay of an NPU run: a figure that plays back values the NPU computed on the date given, slowed down so you can follow it. It shows that the rule ran correctly on the chip. It says nothing about how well the language models read.
 - Illustration: a figure that shows the rule. It is not a recording of a chip run.
 - Analogy: a mapping from one problem to another that has not been tested yet.
 

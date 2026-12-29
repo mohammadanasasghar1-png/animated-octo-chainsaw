@@ -1,15 +1,15 @@
-# Company
+# STEM AI for hard problems, starting with power grids.
 
 > Why grid problems need a new solver, why the NPU and why now, the market, the business model and the team behind Covalent.
 
 Source: https://covalentnpu.com/company  
 Publisher: Covalent (covalentnpu.com)
 
-Covalent
+Company
 
-NPU-first software for problems shaped like grids
+Built on the NPU, the AI chip in new PCs.
 
-Illustration: the three tile rules
+Replay of an NPU run, Dec 29, 2026: a maze, a wave and an averaging rule
 
 ## The Problem
 

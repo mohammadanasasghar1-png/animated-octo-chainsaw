@@ -1,23 +1,27 @@
 # Picture our AI models as a black hole
 
-> Covalent (covalentnpu.com) builds small AI models and power-grid software for the NPU, the AI chip in new PCs. The idea behind the models, told from one drop of water to a black hole.
+> Covalent (covalentnpu.com) builds STEM AI for hard problems on the NPU, the AI chip in new PCs, starting with power grids. The idea behind the models, told from one drop of water to a black hole.
 
 Source: https://covalentnpu.com/  
 Publisher: Covalent (covalentnpu.com)
 
 The Idea
 
-Covalent builds small AI models and power-⁠grid software for the NPU, the AI chip in new PCs.
+**STEM AI for hard problems, starting with power grids.**  Built on the NPU, the AI chip in new PCs.
 
 [Read the founder's story](https://covalentnpu.com/founder) [View the deck](https://covalentnpu.com/deck.pdf)
 
-A comparison, not how the software works. Pictures on this page are illustrations drawn from math, not made on the NPU. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole idea: Mohammad Asghar
+A comparison, not how the software works. The film and the large pictures are illustrations drawn from math, not made on the NPU. The pictures under "What we ran on the NPU" are drawn from NPU values. The 4x in the film is measured: 2,048 characters in 6.51 ms, against 26.27 ms for a transformer on the same NPU. Black hole idea: Mohammad Asghar
 
 The picture
 
 ## Near a black hole, light has no map.
 
 At each step it feels only the gravity where it is, and still the whole picture arrives. Covalent's AI models work in that spirit: each step uses what is near, and the answer spreads.
+
+Blue and gold ripple rings around a black disc, seen from higher above the water
+
+The same rings around the same black hole, seen from higher up.
 
 Where it starts
 
@@ -59,6 +63,36 @@ Height becomes color: troughs are dark, crests are pale. Near the drip, the cres
 
 Each tile carries the wave at a slightly different speed. That is why the rings kink where they cross from one tile to the next.
 
+**What we ran on the NPU** 400 steps on 32,768 points, 0 wrong
+
+Rings spreading from one drip, drawn from values the NPU computed
+
+Drawn from the values the NPU computed, Dec 29, 2026.
+
+What we ran
+
+The wave equation on a sheet of 128 by 256 points, for 400 steps, with one drip. Five separate runs.
+
+Result
+
+0 wrong of 32,768 heights at the end, and 0 wrong of 1,638,400 heights over 50 recorded moments. The largest gap from a double precision calculation was 0.0043% of the wave's peak.
+
+Regression
+
+NPU heights against double precision: R² above 0.99999999, p below 1e-300.
+
+Time
+
+3.35 ms on the NPU, against 4.16 ms on one processor core and 1.72 ms on four threads of the same PC.
+
+What was different
+
+On even water, one drip is 5.5% away from the textbook formula. The processor shows the same gap, so it comes from the sheet, not the chip.
+
+The constant, worked out backwards
+
+The wave speed built in was 0.5 squares per step. The NPU's rings fit 0.4975. Theory predicts 0.4976 for a sheet this coarse. With the sheet's own speed for every wavelength, the gap from the textbook falls from 5.5% to 0.08%.
+
 Many overlapping ring patterns in blue with gold peaks
 
 Ocean
@@ -89,6 +123,28 @@ The deeper blues are low water and the paler blues are high. Only the highest pe
 
 Where each drop lands inside its tile, and how wide its rings are.
 
+**What we ran on the NPU** 32 drips at once on 32,768 points, 0 wrong
+
+Many overlapping rings, drawn from values the NPU computed
+
+Drawn from the values the NPU computed, Dec 29, 2026.
+
+What we ran
+
+The same wave equation with 32 drips at once, and then each drip alone. Five separate runs.
+
+Result
+
+0 wrong of 32,768 heights at the end, and 0 wrong of 1,638,400 heights over 50 recorded moments. The largest gap from a double precision calculation was 0.045% of the peak.
+
+Regression
+
+NPU heights against double precision: R² above 0.9999998, p below 1e-300.
+
+What was different
+
+All 32 drips together match the sum of the 32 single drips to within 0.0015% of the peak, not perfectly. Whole numbers are rounded at every step.
+
 A maze flooded by blue wavefronts from a gold center
 
 Lattice
@@ -118,6 +174,28 @@ Each band, from dark to pale, is one equal stretch of travel time. Gold is where
 - **What was invented**
 
 The maze. The travel times through it are worked out exactly as the rule says.
+
+**What we ran on the NPU** 100 mazes, 3,276,800 points, 0 wrong
+
+A maze flooded from a gold center, drawn from distances the NPU computed
+
+Drawn from the values the NPU computed, Dec 29, 2026.
+
+What we ran
+
+100 mazes of 128 by 256 points, each solved by the rule above. Five separate runs. Then 3,200 small mazes, twice.
+
+Result
+
+0 wrong of 3,276,800 points against the exact shortest distances. All 3,200 small mazes were exact too, so the true failure rate for mazes like these is below 0.1%, with 95% confidence.
+
+Time
+
+14.8 ms per maze on the NPU, against 0.37 ms for the best ordinary method on one processor core of the same PC. The processor is about 40 times faster here.
+
+What was different
+
+The rule moves in eight directions, so the bands look slightly angular beside a true circle.
 
 A web of fine blue roads with a few gold highways
 
@@ -206,6 +284,40 @@ A ray that lands on a crest is pale, and on a trough dark. Rings close to the ho
 
 The ripple itself. A real black hole is ringed by hot gas, not water.
 
+**What we ran on the NPU** 1,600,000 light rays, 0 wrong
+
+Ripple rings bent around a black disc, drawn from light rays the NPU computed
+
+Drawn from the values the NPU computed, Dec 29, 2026.
+
+What we ran
+
+First 32,768 light rays in five runs, then 1,600,000 rays in two runs, enough for the picture here. Each ray was followed with u″ = 1.5u² − u, where u is one over the distance from the hole.
+
+Result
+
+0 wrong of 32,768 rays. In the larger run, each ray was checked at three meetings with the rings: 0 wrong of 4,800,000. In the main image, rays landed within 0.0024 hole radii of a finer calculation.
+
+Regression
+
+Where 449,956 NPU rays landed, against the finer calculation: slope 0.9999975, R² 0.999999994, p below 1e-300.
+
+Time
+
+For 32,768 rays: 1.21 ms on the NPU, against 0.93 ms on one processor thread and 0.21 ms on 16 threads of the same PC.
+
+What was different
+
+At the edge of the shadow, 10 of the 32,768 rays were called differently from the textbook edge, which has 840 rays falling in. Those rays pass within 0.6% of the edge and were still falling in when the program stopped. In the larger run, 374 rays that pass right at that edge land up to 2.21 hole radii from the finer calculation. The processor gives the same values, so the cause is step size and rounding, not the chip.
+
+The constant, worked out backwards
+
+The 1.5 in the equation, recovered only from where 11,502 NPU rays landed, comes out at 1.49999. With the hole removed, it comes out at −0.00001, where 0 is exact.
+
+Nine strengths of gravity
+
+The constant was then set to nine values from 0.375 to 2.4, with 32,768 rays each. The NPU recovered each one within 0.000017 (p = 6e-41 for the nine points). We chose the nine strengths; they are not measurements of nature.
+
 A branching power network, gold at the upper left and blue toward the right
 
 Power grids
@@ -235,5 +347,25 @@ Gold is where the grid feels the change most. The shading steps outward to where
 - **What was invented**
 
 The extra demand. The layout is the one stored with the data, so it does not look like a map of Britain.
+
+Notes for researchers
+
+## How the runs were checked
+
+Wrong means different
+
+Every value was compared with the same whole-number calculation on a processor. For mazes, it was compared with the exact shortest distance. All runs were on December 29, 2026, on the NPU of one AI PC. Times are medians for one call, without loading the input or reading the answer back. The processor's wave and light-ray times use ordinary decimal numbers.
+
+What went wrong first
+
+The first small Ripple program gave wrong values at every point, the same way in five of five runs. It was a storage bug in the program, not the chip or the physics. Copying that one bug on a processor reproduced every wrong value, and it was fixed the same day.
+
+What a p-value shows
+
+A tiny p-value only rules out "no relation at all", and neighboring points are not independent. The stronger evidence is the count of wrong values and the largest gap.
+
+Limits
+
+These runs show that the NPU computes these equations correctly at this size. They say nothing about how well the language models read. The color, smoothing, glow and background sky were added on a processor.
 
 [See what it solves](https://covalentnpu.com/applications) [See all results](https://covalentnpu.com/results) [Read the founder's story](https://covalentnpu.com/founder)
