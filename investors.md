@@ -174,4 +174,4 @@ mohammad@covalentnpu.com masghar@alumni.colgate.edu
 
 Recipe and replays after NDA and patent filing
 
-[See the Results](https://covalentnpu.com/results)
+[See the Results](https://covalentnpu.com/results) [Questions and Answers](https://covalentnpu.com/questions)

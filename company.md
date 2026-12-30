@@ -138,4 +138,4 @@ First hires
 
 NPU kernel engineers and optimization scientists, funded by this round.
 
-[For Investors](https://covalentnpu.com/investors)
+[For Investors](https://covalentnpu.com/investors) [About Covalent](https://covalentnpu.com/about)

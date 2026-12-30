@@ -122,7 +122,7 @@ Against HiGHS reusing the previous hour's answer, the NPU route is slower on two
 
 ### How can I check Covalent's numbers?
 
-Every result on the site names its baseline, its date and whether it is a real test, an illustration or an analogy. The Results page lists wins, ties and losses; Labels and limits explains how time and energy were measured; the Work log lists every test in order.
+Every result on the site names its baseline, its date and whether it is a real test, an illustration or an analogy. The Results page lists wins, ties and losses; Labels and limits explains how time and energy were measured; the [Work log](https://covalentnpu.com/worklog)  lists every test in order.
 
 [Labels and limits](https://covalentnpu.com/labels)
 
@@ -728,7 +728,7 @@ First hires
 
 NPU kernel engineers and optimization scientists, funded by this round.
 
-[For Investors](https://covalentnpu.com/investors)
+[For Investors](https://covalentnpu.com/investors) [About Covalent](https://covalentnpu.com/about)
 
 ---
 
@@ -2228,7 +2228,7 @@ Wins, ties and losses, each against its own baseline
 
 Latest result
 
-## From the Work Log
+## From the [Work Log](https://covalentnpu.com/worklog)
 
 [
 
@@ -3257,6 +3257,8 @@ Power grids, battery scheduling, outage screening and markets are separate appli
 
 Patent detail is not on this site. The method is described only as far as the published notes already do.
 
+[See the Results](https://covalentnpu.com/results) [Open the Work Log](https://covalentnpu.com/worklog)
+
 ---
 
 # Work Log
@@ -3539,6 +3541,8 @@ Test 2: GPU wins short prompts (<1–2K tokens), NPU wins long ones (>2–4K). C
 - Dec 5
 
 Test 1: small LLM on the NPU **1.7x**  faster than CPU, CPU only 11% busy. Real testDone
+
+[See the Results](https://covalentnpu.com/results) [Labels and Limits](https://covalentnpu.com/labels)
 
 ---
 
@@ -5762,7 +5766,7 @@ mohammad@covalentnpu.com masghar@alumni.colgate.edu
 
 Recipe and replays after NDA and patent filing
 
-[See the Results](https://covalentnpu.com/results)
+[See the Results](https://covalentnpu.com/results) [Questions and Answers](https://covalentnpu.com/questions)
 
 ---
 

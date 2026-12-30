@@ -114,6 +114,6 @@ Against HiGHS reusing the previous hour's answer, the NPU route is slower on two
 
 ### How can I check Covalent's numbers?
 
-Every result on the site names its baseline, its date and whether it is a real test, an illustration or an analogy. The Results page lists wins, ties and losses; Labels and limits explains how time and energy were measured; the Work log lists every test in order.
+Every result on the site names its baseline, its date and whether it is a real test, an illustration or an analogy. The Results page lists wins, ties and losses; Labels and limits explains how time and energy were measured; the [Work log](https://covalentnpu.com/worklog)  lists every test in order.
 
 [Labels and limits](https://covalentnpu.com/labels)

@@ -278,3 +278,5 @@ Test 2: GPU wins short prompts (<1–2K tokens), NPU wins long ones (>2–4K). C
 - Dec 5
 
 Test 1: small LLM on the NPU **1.7x**  faster than CPU, CPU only 11% busy. Real testDone
+
+[See the Results](https://covalentnpu.com/results) [Labels and Limits](https://covalentnpu.com/labels)

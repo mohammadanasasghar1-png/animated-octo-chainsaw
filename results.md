@@ -13,7 +13,7 @@ Wins, ties and losses, each against its own baseline
 
 Latest result
 
-## From the Work Log
+## From the [Work Log](https://covalentnpu.com/worklog)
 
 [
 

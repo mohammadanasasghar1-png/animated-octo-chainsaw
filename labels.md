@@ -37,3 +37,5 @@ Power grids, battery scheduling, outage screening and markets are separate appli
 ## Left out on purpose
 
 Patent detail is not on this site. The method is described only as far as the published notes already do.
+
+[See the Results](https://covalentnpu.com/results) [Open the Work Log](https://covalentnpu.com/worklog)
