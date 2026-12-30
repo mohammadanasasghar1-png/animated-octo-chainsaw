@@ -35,6 +35,16 @@ This paper takes the first step. It asks two questions. Can the settings be lear
 
 **Baselines.**  The learned rule was compared with a rule set by hand from the true laws, as a yardstick, and with one average wave speed everywhere.
 
+Two sets of blue and gold rings spreading toward each other and meeting along a line
+
+Finding
+
+On 20 waters it had never seen, the learned rule's largest gap was 0.0061% of the wave's peak.
+
+The test allowed 1%. One average wave speed everywhere missed by as much as 118%. The waters were simulated.
+
+**The meeting of two wavefronts over uneven depth.**  Rings from two drips, drawn up to the line where they meet. They bunch up where the water is shallow and slow. An illustration, not one of the test waters.
+
 ## 3. Results
 
 ### 3.1 Accuracy

@@ -39,6 +39,16 @@ The second line is the textbook formula for such a grid. The software's own valu
 
 **Pass mark, set beforehand.**  The grid's typical error (root mean square) had to be less than half that of the smooth equation. The predictions were saved before scoring. Two of the 48 alloy values had already been seen while looking for data.
 
+Rows of blue and gold rings, squeezed in some places and stretched in others
+
+Finding
+
+For sideways waves, our grid's error is 1.86 meV, against 4.76 for the smooth wave equation.
+
+19 measured points in a uranium-molybdenum alloy. Lengthwise waves missed the mark: 8.24 meV against 14.09.
+
+**The displacement of atoms by a lengthwise wave.**  Each ring is one atom in a square crystal. A wave is passing through, so some rows are squeezed and others stretched. An illustration: the push is drawn far too large, and the alloy's own crystal has a different shape.
+
 ## 3. Results
 
 ### 3.1 The alloy

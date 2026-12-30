@@ -37,6 +37,16 @@ The last term is Einstein's. Without it, the rule is Newton's. The picture of li
 
 **Expectation.**  The rule and the expected answer were written down before the run.
 
+Bands of blue and gold fanning out from a small black disc, with a thin pale oval across them
+
+Finding
+
+Our rule turns the star's orbit by 12.149 arcminutes a lap. Einstein's equation says 12.156.
+
+Measured: 13.4 ± 2.3. Newton's gravity alone gives 0. The answer was known before the test.
+
+**Equal intervals of time along the orbit of S2.**  The pale line is the oval of S2, in its measured shape. Every band of color is the same length of time. Thin bands: the star is far away and slow. Wide bands: it is close to the black hole and fast. The black disc is drawn much larger than the real one.
+
 ## 3. Results
 
 The rule turned the orbit by 12.149 arcminutes a lap, 0.06% below the textbook value of 12.156.

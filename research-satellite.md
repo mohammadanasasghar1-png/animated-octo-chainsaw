@@ -35,6 +35,16 @@ In [the learned rule paper](https://covalentnpu.com/research-learned-rule) , the
 
 **Baselines.**  "Nothing moves", and a simpler learned rule.
 
+Blue and gold stripes leaning over and curling, further along at the top than at the bottom
+
+Finding
+
+The learned direction was within 10° of NOAA's winds on 10 of 10 days.
+
+The speed missed: 24% too slow against weather balloons, over 169 comparisons.
+
+**The shearing of cloud by wind that changes with height.**  These stripes began as straight, upright lines. The wind carried their tops further than their bottoms. If a satellite sees one height and the air moves at another, the speed comes out wrong. Drawn from a made-up wind, to show the idea.
+
 ## 3. Results
 
 ### 3.1 Direction

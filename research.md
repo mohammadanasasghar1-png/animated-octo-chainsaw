@@ -61,6 +61,18 @@ Ran on the NPU. Known physics. Not a speed win. **Read paper 5**
 
 ](https://covalentnpu.com/research-npu)
 
+A spiral of blue and gold cut down the middle, with arms that do not line up across the cut
+
+The spooky list
+
+Galaxies spin about twice as fast as their gas and stars can explain.
+
+Science has known this gap for decades and cannot explain it. We keep a list of gaps like this one, and of the ones we have explained.
+
+[Open the spooky list](https://covalentnpu.com/spooky-list)
+
+**The rotation of a galaxy, as its visible matter predicts and as it is measured.**  One real galaxy, UGC 3205, cut in two. Both halves have turned for the same time. On the left it turns at the speed its gas and stars can explain, on the right at the speed astronomers measured. If the two agreed, the arms would meet along the cut. The speeds are real; the arms are drawn.
+
 How the research is done
 
 ## The rules for every paper

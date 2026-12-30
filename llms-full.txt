@@ -2316,6 +2316,118 @@ December 6, 2026
 
 ---
 
+# Gaps that ordinary causes don't explain.
+
+> Covalent's list of gaps between calculation and measurement. One is still open to all of science: how fast galaxies spin. The Sun's tones and falling raindrops are mostly explained. Misses included.
+
+Source: https://covalentnpu.com/spooky-list  
+Publisher: Covalent (covalentnpu.com)
+
+Spooky list
+
+Sometimes a calculation and a measurement disagree. Most of the time the reason is ordinary. When it is not, the gap goes on this list. One is on it today.
+
+A spiral of blue and gold cut down the middle, with arms that do not line up across the cut
+
+Still unexplained
+
+Galaxies spin about twice as fast as their gas and stars can explain.
+
+147 measured galaxies. From gas and stars alone, the outer speed comes out 51.7% too slow (median), and none is within 10%.
+
+**The rotation of a galaxy, as its visible matter predicts and as it is measured.**  One real galaxy, UGC 3205, cut in two. Both halves have turned for the same time. On the left it turns at the speed its gas and stars can explain, on the right at the speed astronomers measured. If the two agreed, the arms would meet along the cut. The speeds are real; the arms are drawn.
+
+## What we ruled out, and what is left
+
+**Not our discovery.**  Astronomers have known this gap for decades. We repeated it with public data, and it is still open to all of science.
+
+**It survives the ordinary causes.**  We let the stars be heavier, and pushed each galaxy's distance and tilt two measuring errors in our favor. 99 of 147 galaxies are still too slow, by more than 10% and by more than three measuring errors. With every star at the heaviest weight we allowed, 69 of 147 are.
+
+**One added constant removes most of it.**  We fitted a single acceleration on 73 galaxies and used it unchanged on 74 others. Their median error fell from 53.3% to 11.4%. Our mark was 10%, so this is a narrow miss. The two halves gave constants 12.9% apart, where 10% was allowed: a second miss. Random halves miss that mark about half the time.
+
+**What is left.**  Either matter nobody can see, or gravity that works differently when it is very weak. This test cannot tell which.
+
+Ran in the cloud, not on the NPU. The published answer was known beforehand. Data: [SPARC, Lelli, McGaugh and Schombert 2016](https://zenodo.org/records/16284118) .
+
+### One galaxy, UGC 3205
+
+MeasuredGas and stars aloneWith one added constant
+
+Up: speed in km/s. Across: distance from the center, to 131,000 light years. The constant was fitted on other galaxies.
+
+Half of a glowing sun made of blue and gold rings, cut down the middle, with rings that line up near the center and not near the edge
+
+Explained
+
+Our plain ball of gas gave 21 tones that were 7.9–8.6% lower than the Sun's.
+
+With a standard published model of the Sun in the same program, they are only 0.06–0.41% higher than measured.
+
+**The travel of sound from the center of the Sun to its surface.**  The Sun, cut in two. Each ring is another four minutes of travel for a sound starting at the center. On the left, our plain ball of gas. On the right, the standard Sun. The rings begin together and drift apart on the way out, because sound crosses the plain ball more slowly.
+
+## The gap was in the outer layers
+
+The Sun rings like a bell, and astronomers have measured its tones. This gap was our best candidate for something new. It turned out to be ordinary: a plain ball of gas is the wrong inside for a star.
+
+Sound takes 453 seconds longer to cross our plain ball, and 345 of those seconds are in the outer 29%. It was probably not the helium in the core: in a quick test, taking the helium out moved the tones the wrong way.
+
+The small rest is a known effect of [the boiling surface](https://arxiv.org/abs/1609.06129) .
+
+Ran in the cloud. The measured tones were known beforehand. Measurements: BiSON, 2009. The standard Sun is Model S, by Christensen-Dalsgaard and others, 1996 ([the file we used](https://github.com/warrickball/tomso) ).
+
+Five dark glassy drops, from small and round to large and flat, with blue and gold air bending around them
+
+Nearly explained
+
+Our raindrops fall within 10.2% of the measured speed, at every size from 0.1 to 5.8 mm.
+
+With one fixed drag number, the smallest drop came out 437% too fast. Adding how thick air feels to a small drop, and how big drops flatten, nearly closed the gap.
+
+**The flow of air around raindrops of growing size.**  Drops of 1, 2, 3, 4.4 and 5.8 mm, larger than life, with the air streaming past. Small drops stay round. Big ones are pressed flat, and a flat drop falls more slowly. The shapes follow a published formula. The flow is the smooth textbook one; behind a real big drop the air tumbles.
+
+## Two known effects, and a narrow miss
+
+Drops up to 1.8 mm are within 8.7% once the thickness of air is counted. From 2 mm up, with flattening, the worst is 10.2%. Our mark was 10%, so that part misses by 0.2 points.
+
+Both effects are known physics that our first rule left out. Ran in the cloud. Measurements: Gunn and Kinzer, 1949.
+
+A likely cause, not yet shown
+
+## Waiting for a test
+
+These move up to the spooky list if a test rules the likely cause out.
+
+| Gap | Measured against | Likely cause | What would settle it |
+|---|---|---|---|
+| Wind from satellite picturesLearned speed 24% too slow. | Weather balloons, 169 comparisons | The air that moves sits lower than the picture suggests. Taking it about 2 km lower gave 3% too slow on nine new days | The same height in another season |
+| Fastest vibration of nickel, palladium and thoriumOur grid is 6% to 12% off. | Published measurements | Pull from atoms further away | Fit that pull on some directions, then predict the rest |
+| Nine galaxies that don't fit the one constant11% to 27% off at the outer edge, out of 74. | SPARC | Gas that does not circle smoothly, warped disks, or error bars that are too small | Each galaxy's published gas map |
+| The ring in the black hole photo4% to 12% smaller than we predict. | One photo, six comparisons | Chance: that is 0.4 to 1.3 error bars, too small to call | A sharper photo |
+
+The rules
+
+## How a gap gets on this list
+
+Measured data
+
+The result is compared with something measured, and the gap is bigger than the measuring error.
+
+Not our software
+
+It stays when computed another way, so it is not a bug, rounding or a bad input.
+
+Not one number
+
+Changing one constant that is already in the equation does not remove it.
+
+Not known physics
+
+Adding the physics we left out does not remove it. What survives all four is a question to work on, not yet a discovery.
+
+[Read the research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results) [See the idea behind the models](https://covalentnpu.com/)
+
+---
+
 # The right model depends on the task.
 
 > Every Covalent model's score by task, for accuracy and for speed, next to a transformer of similar size and a simple yardstick. Losses included.
@@ -2504,6 +2616,18 @@ Ran on the NPU. Known physics. Not a speed win. **Read paper 5**
 
 ](https://covalentnpu.com/research-npu)
 
+A spiral of blue and gold cut down the middle, with arms that do not line up across the cut
+
+The spooky list
+
+Galaxies spin about twice as fast as their gas and stars can explain.
+
+Science has known this gap for decades and cannot explain it. We keep a list of gaps like this one, and of the ones we have explained.
+
+[Open the spooky list](https://covalentnpu.com/spooky-list)
+
+**The rotation of a galaxy, as its visible matter predicts and as it is measured.**  One real galaxy, UGC 3205, cut in two. Both halves have turned for the same time. On the left it turns at the speed its gas and stars can explain, on the right at the speed astronomers measured. If the two agreed, the arms would meet along the cut. The speeds are real; the arms are drawn.
+
 How the research is done
 
 ## The rules for every paper
@@ -2568,6 +2692,16 @@ Our grid: frequency = v ÷ (π × d) × sin(π × d ÷ λ)
 The second line is the textbook formula for such a grid. The software's own values follow it to within 1%.
 
 **Pass mark, set beforehand.**  The grid's typical error (root mean square) had to be less than half that of the smooth equation. The predictions were saved before scoring. Two of the 48 alloy values had already been seen while looking for data.
+
+Rows of blue and gold rings, squeezed in some places and stretched in others
+
+Finding
+
+For sideways waves, our grid's error is 1.86 meV, against 4.76 for the smooth wave equation.
+
+19 measured points in a uranium-molybdenum alloy. Lengthwise waves missed the mark: 8.24 meV against 14.09.
+
+**The displacement of atoms by a lengthwise wave.**  Each ring is one atom in a square crystal. A wave is passing through, so some rows are squeezed and others stretched. An illustration: the push is drawn far too large, and the alloy's own crystal has a different shape.
 
 ## 3. Results
 
@@ -2764,6 +2898,16 @@ This paper takes the first step. It asks two questions. Can the settings be lear
 
 **Baselines.**  The learned rule was compared with a rule set by hand from the true laws, as a yardstick, and with one average wave speed everywhere.
 
+Two sets of blue and gold rings spreading toward each other and meeting along a line
+
+Finding
+
+On 20 waters it had never seen, the learned rule's largest gap was 0.0061% of the wave's peak.
+
+The test allowed 1%. One average wave speed everywhere missed by as much as 118%. The waters were simulated.
+
+**The meeting of two wavefronts over uneven depth.**  Rings from two drips, drawn up to the line where they meet. They bunch up where the water is shallow and slow. An illustration, not one of the test waters.
+
 ## 3. Results
 
 ### 3.1 Accuracy
@@ -2865,6 +3009,16 @@ In [the learned rule paper](https://covalentnpu.com/research-learned-rule) , the
 **Pass mark, set before the ten days were downloaded.**  Two conditions, each on at least 9 of 10 days: a smaller error than both simple forecasts, 5 and 30 minutes ahead; and a typical direction within 10° of NOAA's winds.
 
 **Baselines.**  "Nothing moves", and a simpler learned rule.
+
+Blue and gold stripes leaning over and curling, further along at the top than at the bottom
+
+Finding
+
+The learned direction was within 10° of NOAA's winds on 10 of 10 days.
+
+The speed missed: 24% too slow against weather balloons, over 169 comparisons.
+
+**The shearing of cloud by wind that changes with height.**  These stripes began as straight, upright lines. The wind carried their tops further than their bottoms. If a satellite sees one height and the air moves at another, the speed comes out wrong. Drawn from a made-up wind, to show the idea.
 
 ## 3. Results
 
@@ -2992,6 +3146,16 @@ The last term is Einstein's. Without it, the rule is Newton's. The picture of li
 
 **Expectation.**  The rule and the expected answer were written down before the run.
 
+Bands of blue and gold fanning out from a small black disc, with a thin pale oval across them
+
+Finding
+
+Our rule turns the star's orbit by 12.149 arcminutes a lap. Einstein's equation says 12.156.
+
+Measured: 13.4 ± 2.3. Newton's gravity alone gives 0. The answer was known before the test.
+
+**Equal intervals of time along the orbit of S2.**  The pale line is the oval of S2, in its measured shape. Every band of color is the same length of time. Thin bands: the star is far away and slow. Wide bands: it is close to the black hole and fast. The black disc is drawn much larger than the real one.
+
 ## 3. Results
 
 The rule turned the orbit by 12.149 arcminutes a lap, 0.06% below the textbook value of 12.156.
@@ -3093,6 +3257,16 @@ u″ = 1.5u² − u
 **What wrong means.**  Wrong means different. Every value was compared with the same whole-number calculation on a processor. For mazes, it was compared with the exact shortest distance. A second comparison, with a finer calculation in ordinary decimal numbers, shows how close the answers come to the equation itself.
 
 **Times.**  All runs were on December 29, 2026, on the NPU of one AI PC. Times are medians for one call, without loading the input or reading the answer back. The processor's times are from the same PC, and its wave and light-ray times use ordinary decimal numbers.
+
+Straight blue and gold stripes arriving from the left, wrapping around a black disc and meeting behind it
+
+Finding
+
+0 wrong of 1,600,000 light rays bent around a black hole on the NPU.
+
+Checked against the same whole-number calculation on a processor. The NPU was not faster than the best processor time.
+
+**The deflection of parallel light by a black hole.**  Light arrives from the left in straight, even stripes. The black hole bends it, and stripes from above and below meet behind the hole. Drawn on another computer from the equation in this paper.
 
 ## 3. Results
 

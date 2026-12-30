@@ -41,6 +41,16 @@ u″ = 1.5u² − u
 
 **Times.**  All runs were on December 29, 2026, on the NPU of one AI PC. Times are medians for one call, without loading the input or reading the answer back. The processor's times are from the same PC, and its wave and light-ray times use ordinary decimal numbers.
 
+Straight blue and gold stripes arriving from the left, wrapping around a black disc and meeting behind it
+
+Finding
+
+0 wrong of 1,600,000 light rays bent around a black hole on the NPU.
+
+Checked against the same whole-number calculation on a processor. The NPU was not faster than the best processor time.
+
+**The deflection of parallel light by a black hole.**  Light arrives from the left in straight, even stripes. The black hole bends it, and stripes from above and below meet behind the hole. Drawn on another computer from the equation in this paper.
+
 ## 3. Results
 
 ### 3.1 Wrong values
