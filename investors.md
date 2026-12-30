@@ -27,13 +27,13 @@ The full case in one file: the problem, the engine, measured results with every 
 
 [View presentation](https://covalentnpu.com/deck.pdf) [Download PDF](https://covalentnpu.com/deck.pdf)
 
-[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/headlines)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
+[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/headlines)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** mohammad@covalentnpu.com masghar@alumni.colgate.edu](mailto:mohammad@covalentnpu.com,masghar@alumni.colgate.edu)
 
 ## The Round
 
 Use of funds is a proposal, built from line items (quantity × unit cost). People take 36%, technology 32% and pilots 13%.
 
-Owned entirely by the founder today; not yet incorporated. Contact: masghar@alumni.colgate.edu.
+Owned entirely by the founder today; not yet incorporated. Contact: mohammad@covalentnpu.com or masghar@alumni.colgate.edu.
 
 Pre-seed **$3.5M**
 
@@ -170,7 +170,7 @@ Plus every dead end
 
 Data room on request
 
-masghar@alumni.colgate.edu
+mohammad@covalentnpu.com masghar@alumni.colgate.edu
 
 Recipe and replays after NDA and patent filing
 

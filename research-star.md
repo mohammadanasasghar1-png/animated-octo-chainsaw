@@ -85,7 +85,7 @@ One extra term turns the rule for light into a rule for a star, and it gives the
 | Einstein's equation | 12.156 | 0.5 |
 | Newton's gravity alone | 0 | 5.8 |
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 

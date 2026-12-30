@@ -878,7 +878,7 @@ The mix that grid and market optimization needs
 
 Investors, grid operators and NPU vendors welcome
 
-[Email Mo](mailto:masghar@alumni.colgate.edu) [Investors](https://covalentnpu.com/investors) [Investor presentation (PDF)](https://covalentnpu.com/deck.pdf)
+[Email Mo](mailto:mohammad@covalentnpu.com,masghar@alumni.colgate.edu) [Investors](https://covalentnpu.com/investors) [Investor presentation (PDF)](https://covalentnpu.com/deck.pdf)
 
 ---
 
@@ -2716,7 +2716,7 @@ Table A1. All 48 measured alloy points and both predictions, in meV
 
 Position runs from the longest waves at 0 to the shortest wave the crystal can carry at 1. Measured values: Brubaker and others, table IV.
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 
@@ -2819,7 +2819,7 @@ A rule learned from examples can run on the NPU as accurately as one set by hand
 | 4 | 0 | 3.43 |
 | 5 | 0 | 3.25 |
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 
@@ -2942,7 +2942,7 @@ Table A1. All ten days
 
 K is kelvin, the unit of the temperature in the pictures. Each row is a median or a root mean square for that day.
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 
@@ -3040,7 +3040,7 @@ One extra term turns the rule for light into a rule for a star, and it gives the
 | Einstein's equation | 12.156 | 0.5 |
 | Newton's gravity alone | 0 | 5.8 |
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 
@@ -3206,7 +3206,7 @@ At this size, the NPU computes waves, mazes and bent light without a wrong value
 
 ## Appendix: questions
 
-Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 
@@ -3581,7 +3581,7 @@ The weaknesses as well as the strengths
 
 ## What Is Inside
 
-Shared on request (masghar@alumni.colgate.edu), as one folder or one zip file
+Shared on request (mohammad@covalentnpu.com or masghar@alumni.colgate.edu), as one folder or one zip file
 
 ### 00 Start here
 
@@ -5615,13 +5615,13 @@ The full case in one file: the problem, the engine, measured results with every 
 
 [View presentation](https://covalentnpu.com/deck.pdf) [Download PDF](https://covalentnpu.com/deck.pdf)
 
-[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/headlines)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu)
+[**Latest headlines** Each day's results, newest first](https://covalentnpu.com/headlines)  [**Results** Every measured test, with its baseline](https://covalentnpu.com/results)  [**Data room** Shared on request, as one folder](https://covalentnpu.com/data-room)  [**Investor contact** mohammad@covalentnpu.com masghar@alumni.colgate.edu](mailto:mohammad@covalentnpu.com,masghar@alumni.colgate.edu)
 
 ## The Round
 
 Use of funds is a proposal, built from line items (quantity × unit cost). People take 36%, technology 32% and pilots 13%.
 
-Owned entirely by the founder today; not yet incorporated. Contact: masghar@alumni.colgate.edu.
+Owned entirely by the founder today; not yet incorporated. Contact: mohammad@covalentnpu.com or masghar@alumni.colgate.edu.
 
 Pre-seed **$3.5M**
 
@@ -5758,7 +5758,7 @@ Plus every dead end
 
 Data room on request
 
-masghar@alumni.colgate.edu
+mohammad@covalentnpu.com masghar@alumni.colgate.edu
 
 Recipe and replays after NDA and patent filing
 

@@ -37,7 +37,7 @@ The weaknesses as well as the strengths
 
 ## What Is Inside
 
-Shared on request (masghar@alumni.colgate.edu), as one folder or one zip file
+Shared on request (mohammad@covalentnpu.com or masghar@alumni.colgate.edu), as one folder or one zip file
 
 ### 00 Start here
 

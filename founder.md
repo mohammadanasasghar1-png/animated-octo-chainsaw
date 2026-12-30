@@ -144,4 +144,4 @@ The mix that grid and market optimization needs
 
 Investors, grid operators and NPU vendors welcome
 
-[Email Mo](mailto:masghar@alumni.colgate.edu) [Investors](https://covalentnpu.com/investors) [Investor presentation (PDF)](https://covalentnpu.com/deck.pdf)
+[Email Mo](mailto:mohammad@covalentnpu.com,masghar@alumni.colgate.edu) [Investors](https://covalentnpu.com/investors) [Investor presentation (PDF)](https://covalentnpu.com/deck.pdf)

@@ -90,7 +90,7 @@ A rule learned from examples can run on the NPU as accurately as one set by hand
 | 4 | 0 | 3.43 |
 | 5 | 0 | 3.25 |
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 

@@ -111,7 +111,7 @@ Table A1. All ten days
 
 K is kelvin, the unit of the temperature in the pictures. Each row is a median or a root mean square for that day.
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 

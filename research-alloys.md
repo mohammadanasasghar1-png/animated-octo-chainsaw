@@ -186,7 +186,7 @@ Table A1. All 48 measured alloy points and both predictions, in meV
 
 Position runs from the longest waves at 0 to the shortest wave the crystal can carry at 1. Measured values: Brubaker and others, table IV.
 
-Questions and corrections: [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 

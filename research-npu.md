@@ -153,7 +153,7 @@ At this size, the NPU computes waves, mazes and bent light without a wrong value
 
 ## Appendix: questions
 
-Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com) .
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
 
 ## References
 
