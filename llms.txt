@@ -46,6 +46,8 @@ Every number on the site names its baseline (what it was compared with) and is l
 
 ## Articles
 
+- [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light.md): A number learned from spinning galaxies was carried over, unchanged, to light bent by other galaxies. It landed within about 8%. The visible matter alone misses by 72%.
+- [Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor.md): Mazes, water waves, a black hole, a star's orbit, falling raindrops. Fourteen tests, two fresh starts each, and not one value out of place.
 - [Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt.md): Five days in August, removed one at a time and rebuilt. The error fell by 65 to 71% on every one, and three different chips agreed.
 - [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu.md): Twenty-five games, no instructions, and a score where a person is 100. Covalent's models scored under 1. The test still showed something useful: which model suits which chip, and which one plays best.
 - [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong.md): The equations behind four of Covalent's pictures ran on the NPU without a wrong value. A processor was faster.

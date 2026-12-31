@@ -436,61 +436,69 @@ The extra demand. The layout comes with the data.
 Source: https://covalentnpu.com/headlines  
 Publisher: Covalent (covalentnpu.com)
 
-**Wednesday, December 30, 2026** Today's front page · times are New York time
+**Thursday, December 31, 2026** Today's front page · times are New York time
 
 Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/applications) [For investors →](https://covalentnpu.com/investors)
 
-#### Time to read one game screen (milliseconds, lower is better)
+#### Typical miss in predicting bent light, 32 measurements (percent, lower is better)
 
-Lattice, processor at its bestall processor threads
+Gas and stars onlywhat can be seen
 
-6.6 ms
+71.9%
 
-Lattice, NPU (Covalent)2.4 times faster
+Unseen matter, standard reciperecipe fixed before scoring
 
-2.8 ms
+31.3%
 
-Ripple, processor at its bestall processor threads
+Unseen matter, second recipechosen after the scores were known
 
-2.9 ms
+12.8%
 
-Ripple, NPU (Covalent)slower on this chip
+One number from galaxy spin (Covalent)nothing refitted
 
-4.6 ms
+8.2%
 
-6:36 AM ETReal test · NPU
+2:50 PM ETReal test · NPU and processor
 
-## [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+## [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
 
-Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's.
+One number was set on the spin of 147 galaxies, then used unchanged on something it had never seen: how other galaxies bend the light passing them. Counting only their gas and stars misses by 71.9%. The law is known science; the new part for Covalent is running it on the NPU, with no wrong values.
 
-In games where nobody explains the rules, one Covalent model runs faster on the NPU, and another plays better. Neither plays like a person yet: together the games hold 183 levels, and the best model finished about four.
+Galaxies pull harder than their visible matter should allow. A rule tuned on one sign of that extra pull, fast spin, also gets the other sign, bent light, about right.
 
-Baselines: for speed, the processor of the same AI PC at its fastest setting; for play, an image network and a small transformer trained for the same time, and a rule that looks only at color and size.
+Baseline: the pull of the visible gas and stars alone, on the same 32 measurements, which misses by 71.9%.
 
-Every score is under 1, where a person is 100. A simple color-and-size rule finished 3.7 levels, too close to Ripple to call. Energy was not measured.
+An open-book test: other scientists had already reported this match. Some of the checks missed their marks, and the test does not say what causes the extra pull.
 
-[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
 
-**Fastest on the NPU: Lattice** 2.8 ms a screen, against 6.6 on the processor.
+**What held** 8.2% typical miss, against 71.9% for gas and stars alone.
 
-**Best player: Ripple** 4.2 of 183 levels on average, against 3.2 for an image network.
+**Farther out** 8.7% at up to 3 million light-years, against 88.9%.
 
-**What missed** No model clearly beat a simple color-and-size rule, at 3.7 levels.
+**What missed** The lightest galaxies want a number 32% higher; 25% was allowed.
 
-4:13 AM ETReal test · Three chips
+2:43 PM ETReal test · NPU
 
-### [Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
+### [Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
 
-One day of satellite pictures was taken out and rebuilt from the days on both sides, for five different days in August. The rebuilt day was much closer to the real one every time, and an NPU, a graphics chip and a processor gave the same Sun.
+Ten earlier physics and planning tests were run again, and four ran on the NPU for the first time. Nothing differed. The language models showed one fault: now and then the NPU hands back a score from the question before.
 
-Lose one page of a flip book and the pages before and after tell you most of what was on it. The Sun works the same way: it turns, and its bright patches turn with it.
+The NPU does Covalent's arithmetic exactly, and in these fourteen tests it did so the same way both times. In the language models a rare glitch remains. It changed no answers in this test.
 
-The NPU was slower than the processor here: 9.6 to 10.0 seconds against 6.1. A separate check of the Sun's size from its ultraviolet edge missed its mark.
+This shows exact arithmetic, not a better match with nature. No speed gain is claimed. The leftover-score fault is not fixed.
 
-[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
 
 ## Earlier front pages
+
+Wednesday, December 30, 2026
+
+Real test · NPU
+
+### [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+
+Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's. [Read the story →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
 Tuesday, December 29, 2026
 
@@ -3850,6 +3858,244 @@ Every multiple names its baseline. When a stronger baseline arrives, the older r
 Each application keeps its own numbers: power grids, outage screening, battery scheduling and markets are never mixed.
 
 [See the Results](https://covalentnpu.com/results)
+
+---
+
+# Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%
+
+> A number learned from spinning galaxies was carried over, unchanged, to light bent by other galaxies. It landed within about 8%. The visible matter alone misses by 72%.
+
+Source: https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Thursday, December 31, 2026 › Real test · NPU and processor
+
+Real test · NPU and processor
+
+**Covalent**  · 2:50 PM ET, Thursday, December 31, 2026 (New York) · 4 min read
+
+## Abstract
+
+Galaxies spin faster, and bend passing light more, than the pull of their visible gas and stars can explain, and whether one law covers both effects is a long-standing question in astronomy. Covalent presents a test of a known one-number law on the NPU of an AI PC. The number was set only on the spin of 147 galaxies and then used, with nothing refitted, to predict the bending of light around separate, isolated galaxies measured by a public sky survey. Over 32 measurements between about 100,000 and 1 million light-years from the galaxies, the typical miss was 8.2%, compared with 71.9% for gas and stars alone and 31.3% for a standard recipe for unseen matter fixed before scoring. A second recipe, chosen after the scores were known, missed by 12.8%. Over 16 measurements farther out the miss was 8.7%, against 88.9%. In two separate runs the NPU gave 0 wrong of 363,264 values against a processor. Some checks missed: the lightest of four galaxy groups wants a number 32% higher, where 25% was allowed, the points scatter more than their error bars once the farthest are included, and a second team's analysis scatters more than allowed too. The match had been reported by other scientists before, and the test does not settle what causes the extra pull.
+
+**A number set on how galaxies spin predicts how other galaxies bend light, with a typical miss of 8.2%.**  Counting only the gas and stars that can be seen, the miss is 71.9%. Nothing was adjusted between the two tests.
+
+## The problem
+
+The outer parts of galaxies turn too fast. The visible gas and stars do not pull hard enough to hold them. Astronomers have known this for decades, and explain it either with matter nobody has seen or with gravity that behaves differently when it is very weak.
+
+Light offers a second look. A galaxy's pull bends the light of objects far behind it, and more pull means more bending. So a law that works for spin can be checked on light, where it has not been tuned.
+
+## The test
+
+The law has one free number, a very small pull at which the extra effect takes over. Covalent set it from the spin of [147 galaxies](https://arxiv.org/abs/1606.09251) . It was then frozen, and the main pass marks were written down before scoring.
+
+The measured bending comes from isolated galaxies in the KiDS sky survey, [published in 2024](https://arxiv.org/abs/2406.09685) . The points were read off the authors' own chart, which matched the 20 values they also print. Their result is given as a speed: how fast something would circle the galaxy if it felt that pull.
+
+| Typical miss in that speed | About 100,000 to 1 million light-years | 1 to 3 million light-years |
+|---|---|---|
+| One number from galaxy spin | 8.2% | 8.7% |
+| Unseen matter, recipe fixed beforehand | 31.3% | 37.0% |
+| Unseen matter, second recipe, chosen after scoring | 12.8% | 38.0% |
+| Every speed doubled, near enough (times 2.05) | 42.5% | not quoted |
+| Gas and stars only | 71.9% | 88.9% |
+
+Four charts, one for each weight group of galaxies. Measured points sit near the predicted line, far above the line for gas and stars only.
+
+Measured points against the prediction, for four groups of galaxies from lightest to heaviest. A thousand parsecs is about 3,260 light-years. In the gray part, neighboring galaxies may add to the pull.
+
+The typical spin measurement ends about 39,000 light-years from a galaxy's center. The main light measurements reach 24 times farther, and the number still held. It depends a little on which galaxies set it: with the number from only 73 of the 147, the miss is 9.7% near and 10.3% far, and the far one is just over the 10% mark.
+
+## On the NPU
+
+The law ran on the NPU of an AI PC, in two separate runs. Each gave 0 wrong of 363,264 values against a processor. The processor added up the results and did the scoring. No speed gain is claimed.
+
+## What missed
+
+The galaxies were split into four groups by weight, and each was asked which number it would have chosen. All four should fall within 25% of the whole. The lightest group wanted 32% more.
+
+The points also scatter more than their error bars allow once the farthest ones are included. The average squared miss is 2.23 errors, where the mark was 2. Without the far points it is 1.98, a pass by a hair.
+
+Set on light alone, the number comes out 21% higher than from spin. That is inside the mark of 25%, but it rises to 36% if the two nearest distances are left out. A second recipe for unseen matter, added after the scores were known, missed by 12.8% near the galaxies, much closer than the first.
+
+The same day Covalent tried to improve the law itself, on 74 galaxies kept aside. With the law as it is, 39 of the 74 miss by more than 10%. The best change brought the typical miss in spin from 11.4% to 10.7%. The mark was 10%, so none passed.
+
+## What it does not show
+
+This is not a discovery. Others have found that spin and bent light follow the same law, and that was known before the test. It also cannot tell unseen matter from a different kind of gravity.
+
+## In plain words
+
+Visible matter gives far too little pull. One extra number fixes that for spinning galaxies. The same number, untouched, nearly fixes it for bent light too. A rule that works on the question it was built for is useful. A rule that also works on a different question is worth more trust.
+
+## An everyday picture
+
+Put a bowling ball on a mattress. Roll marbles around it, and how fast they circle tells you how heavy the ball is. Then measure how far the mattress sags. If the weight worked out from the marbles also gives the right sag, you have probably understood the ball. Here the circling marbles are the stars, and the sag is what bends the light.
+
+The typical miss is the median: half of the measurements are closer than this, half are farther. A second team's analysis of the same sky survey was also checked: its raw bending is 10.8% stronger than predicted, inside the mark of 21%, but its points scatter more than allowed: an average squared miss of 2.57 errors, where the mark was 2.
+
+### Key numbers
+
+Typical miss, number from spin
+
+8.2%
+
+Typical miss, gas and stars only
+
+71.9%
+
+Measurements
+
+32 near, 16 far
+
+Galaxies that set the number
+
+147
+
+Wrong values on the NPU
+
+0 of 363,264, in each of two runs
+
+Type of test
+
+Open book, known science
+
+Where it ran
+
+The law on the NPU of one AI PC; sums and scoring on a processor
+
+### Words used here
+
+NPU
+
+A chip built for AI, found in AI PCs beside the processor and the graphics chip.
+
+Light-year
+
+The distance light travels in a year, about 9.5 trillion kilometers.
+
+Unseen matter
+
+Matter that would explain the extra pull but has never been observed directly. Often called dark matter.
+
+Open-book test
+
+A test whose answer was already known to science.
+
+### How to read this
+
+The scores are real tests against published measurements. The picture at the top is an illustration drawn from one galaxy's data: the left half turns as its gas and stars alone would make it, the right half as measured.
+
+## More from this front page
+
+- [Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor) 2:43 PM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Thursday, December 31, 2026
+
+---
+
+# Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice
+
+> Mazes, water waves, a black hole, a star's orbit, falling raindrops. Fourteen tests, two fresh starts each, and not one value out of place.
+
+Source: https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Thursday, December 31, 2026 › Real test · NPU
+
+Real test · NPU
+
+**Covalent**  · 2:43 PM ET, Thursday, December 31, 2026 (New York) · 2 min read
+
+## Abstract
+
+An NPU works with short whole numbers, so any calculation moved onto it must be checked for errors and for answers that change from one run to the next. Covalent presents a repeat of its physics and planning tests on the NPU of an AI PC, each from two fresh starts. Ten tests that had run before gave 0 wrong of 117,485,056 values per start against a processor, and none had changed since December 29 and 30. Four tests that had only run on a server ran on the NPU for the first time, with 0 wrong of 15,455,232 values per start and the same scores as before. A separate check of the language models found a fault: in 3,600 question runs each, the NPU returned one or more scores left over from the previous question in 17 runs with Ripple, 17 with the first version of Spanner, 4 with the corrected Spanner and 9 with Lattice. No answer changed. Whether the cause lies in the chip or in its maker's software is open.
+
+**Fourteen tests ran twice on the NPU of an AI PC, and all 132,940,288 values in each run matched the processor.**  One large test supplied about 97 million of them. As a control, a single wrong bit was planted, and the check found it.
+
+## Four firsts
+
+Ten of the tests had run on the NPU before, among them mazes, water waves, a black hole and battery charging. Four had only run on a server. On the NPU they gave the same scores.
+
+| First time on the NPU | Score | Baseline |
+|---|---|---|
+| Turn of the star S2's orbit | 99.9% of Einstein's value | 0, Newton's gravity alone |
+| Outer speed of 74 galaxies, typical miss | 11.7% | 53.3%, gas and stars only |
+| Top speed of a 1 mm raindrop | 4.4% too slow | 13.9% too fast, one fixed drag |
+| Wind speed from satellite pictures, as a share of what balloons measured (170 comparisons) | 0.967, taken a level lower | 0.726, at the picture's height |
+
+The NPU follows the same rule with the same numbers, so matching scores are what should happen. The gaps with nature stay as they were.
+
+## The fault
+
+The language models were asked 120 questions, 30 times over. Once in a while the NPU returned a few scores that belonged to the question before.
+
+| Model | Runs with an old score, of 3,600 | Answers changed |
+|---|---|---|
+| Ripple | 17 | 0 |
+| Spanner, first version | 17 | 0 |
+| Spanner, corrected | 4 | 0 |
+| Lattice | 9 | 0 |
+
+An earlier check on December 29 found 12 such runs with the first Spanner, and one answer did change then. Reading the result again later did not clear the old score. The physics and planning tests showed no such fault.
+
+A different and steadier Spanner fault was fixed on December 30. The NPU used to disagree with the processor on 10 of 120 questions. It now agrees on all 120, and on 498 of 500 in a wider set.
+
+## In plain words
+
+A calculator that is right a hundred million times is only useful if it is right the next time too. These tests say the NPU is, for this arithmetic. The language models have a rare slip, about 1 run in 210 for Ripple, too small to change an answer here.
+
+## An everyday picture
+
+Think of a cashier who adds every bill perfectly all day. Once in a few hundred customers, one line from the previous receipt prints on yours. The total nearly always comes out right, but you would want the printer fixed.
+
+### Key numbers
+
+Values checked per run
+
+132,940,288
+
+Wrong values
+
+0
+
+Fresh starts
+
+2
+
+Tests new to the NPU
+
+4 of 14
+
+Old scores, Ripple
+
+17 of 3,600 question runs
+
+Where it ran
+
+The NPU of one AI PC
+
+### Words used here
+
+NPU
+
+A chip built for AI, found in AI PCs beside the processor and the graphics chip.
+
+Fresh start
+
+The program is closed and loaded again, so nothing carries over from the last run.
+
+Score
+
+The number a language model gives each possible answer. The highest one wins.
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light) 2:50 PM ET · 4 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Thursday, December 31, 2026
 
 ---
 

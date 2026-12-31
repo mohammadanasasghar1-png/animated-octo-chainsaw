@@ -5,61 +5,69 @@
 Source: https://covalentnpu.com/headlines  
 Publisher: Covalent (covalentnpu.com)
 
-**Wednesday, December 30, 2026** Today's front page · times are New York time
+**Thursday, December 31, 2026** Today's front page · times are New York time
 
 Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/applications) [For investors →](https://covalentnpu.com/investors)
 
-#### Time to read one game screen (milliseconds, lower is better)
+#### Typical miss in predicting bent light, 32 measurements (percent, lower is better)
 
-Lattice, processor at its bestall processor threads
+Gas and stars onlywhat can be seen
 
-6.6 ms
+71.9%
 
-Lattice, NPU (Covalent)2.4 times faster
+Unseen matter, standard reciperecipe fixed before scoring
 
-2.8 ms
+31.3%
 
-Ripple, processor at its bestall processor threads
+Unseen matter, second recipechosen after the scores were known
 
-2.9 ms
+12.8%
 
-Ripple, NPU (Covalent)slower on this chip
+One number from galaxy spin (Covalent)nothing refitted
 
-4.6 ms
+8.2%
 
-6:36 AM ETReal test · NPU
+2:50 PM ETReal test · NPU and processor
 
-## [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+## [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
 
-Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's.
+One number was set on the spin of 147 galaxies, then used unchanged on something it had never seen: how other galaxies bend the light passing them. Counting only their gas and stars misses by 71.9%. The law is known science; the new part for Covalent is running it on the NPU, with no wrong values.
 
-In games where nobody explains the rules, one Covalent model runs faster on the NPU, and another plays better. Neither plays like a person yet: together the games hold 183 levels, and the best model finished about four.
+Galaxies pull harder than their visible matter should allow. A rule tuned on one sign of that extra pull, fast spin, also gets the other sign, bent light, about right.
 
-Baselines: for speed, the processor of the same AI PC at its fastest setting; for play, an image network and a small transformer trained for the same time, and a rule that looks only at color and size.
+Baseline: the pull of the visible gas and stars alone, on the same 32 measurements, which misses by 71.9%.
 
-Every score is under 1, where a person is 100. A simple color-and-size rule finished 3.7 levels, too close to Ripple to call. Energy was not measured.
+An open-book test: other scientists had already reported this match. Some of the checks missed their marks, and the test does not say what causes the extra pull.
 
-[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
 
-**Fastest on the NPU: Lattice** 2.8 ms a screen, against 6.6 on the processor.
+**What held** 8.2% typical miss, against 71.9% for gas and stars alone.
 
-**Best player: Ripple** 4.2 of 183 levels on average, against 3.2 for an image network.
+**Farther out** 8.7% at up to 3 million light-years, against 88.9%.
 
-**What missed** No model clearly beat a simple color-and-size rule, at 3.7 levels.
+**What missed** The lightest galaxies want a number 32% higher; 25% was allowed.
 
-4:13 AM ETReal test · Three chips
+2:43 PM ETReal test · NPU
 
-### [Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
+### [Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
 
-One day of satellite pictures was taken out and rebuilt from the days on both sides, for five different days in August. The rebuilt day was much closer to the real one every time, and an NPU, a graphics chip and a processor gave the same Sun.
+Ten earlier physics and planning tests were run again, and four ran on the NPU for the first time. Nothing differed. The language models showed one fault: now and then the NPU hands back a score from the question before.
 
-Lose one page of a flip book and the pages before and after tell you most of what was on it. The Sun works the same way: it turns, and its bright patches turn with it.
+The NPU does Covalent's arithmetic exactly, and in these fourteen tests it did so the same way both times. In the language models a rare glitch remains. It changed no answers in this test.
 
-The NPU was slower than the processor here: 9.6 to 10.0 seconds against 6.1. A separate check of the Sun's size from its ultraviolet edge missed its mark.
+This shows exact arithmetic, not a better match with nature. No speed gain is claimed. The leftover-score fault is not fixed.
 
-[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
 
 ## Earlier front pages
+
+Wednesday, December 30, 2026
+
+Real test · NPU
+
+### [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+
+Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's. [Read the story →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
 Tuesday, December 29, 2026
 
