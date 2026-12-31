@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://covalentnpu.com/about</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://covalentnpu.com/applications</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://covalentnpu.com/applications</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://covalentnpu.com/battery</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/benchmarks</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/company</loc><lastmod>2026-12-29</lastmod></url>
@@ -9,7 +9,7 @@
   <url><loc>https://covalentnpu.com/founder</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/grid-desk</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/grids</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://covalentnpu.com/headlines</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://covalentnpu.com/headlines</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://covalentnpu.com/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://covalentnpu.com/investors</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/labels</loc><lastmod>2026-12-29</lastmod></url>
@@ -45,6 +45,14 @@
   <url><loc>https://covalentnpu.com/story-2026-12-26-mailbox-into-a-graph</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://covalentnpu.com/technology</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/thesis</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://covalentnpu.com/worklog</loc><lastmod>2026-12-29</lastmod></url>

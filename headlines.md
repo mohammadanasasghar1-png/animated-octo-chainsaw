@@ -5,49 +5,77 @@
 Source: https://covalentnpu.com/headlines  
 Publisher: Covalent (covalentnpu.com)
 
-**Monday, December 28, 2026** Today's front page · times are New York time
+**Wednesday, December 30, 2026** Today's front page · times are New York time
 
 Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/applications) [For investors →](https://covalentnpu.com/investors)
 
-#### Time to read one text on the NPU (milliseconds, lower is better)
+#### Time to read one game screen (milliseconds, lower is better)
 
-Transformer, 2,048 charactersthe standard design
+Lattice, processor at its bestall processor threads
 
-26.27 ms
+6.6 ms
 
-Ripple, 2,048 characters (Covalent)4.0 times faster
+Lattice, NPU (Covalent)2.4 times faster
 
-6.51 ms
+2.8 ms
 
-Transformer, 1,024 characters
+Ripple, processor at its bestall processor threads
 
-5.89 ms
+2.9 ms
 
-Ripple, 1,024 characters (Covalent)1.3 times faster
+Ripple, NPU (Covalent)slower on this chip
 
-4.39 ms
+4.6 ms
 
-6:00 PM ETReal test · NPU
+6:36 AM ETReal test · NPU
 
-## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+## [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
-On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
+Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's.
 
-An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
+In games where nobody explains the rules, one Covalent model runs faster on the NPU, and another plays better. Neither plays like a person yet: together the games hold 183 levels, and the best model finished about four.
 
-Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
+Baselines: for speed, the processor of the same AI PC at its fastest setting; for play, an image network and a small transformer trained for the same time, and a rule that looks only at color and size.
 
-An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
+Every score is under 1, where a person is 100. A simple color-and-size rule finished 3.7 levels, too close to Ripple to call. Energy was not measured.
 
-[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
-**Same chip, same text** Both designs ran on the NPU of one AI PC, taking turns, against each other.
+**Fastest on the NPU: Lattice** 2.8 ms a screen, against 6.6 on the processor.
 
-**The lead grows with length** 1.3 times at 1,024 characters, 4.0 times at 2,048.
+**Best player: Ripple** 4.2 of 183 levels on average, against 3.2 for an image network.
 
-**Same answers on the NPU** Ripple's top guess matched the processor's on 98.1% of 4,800 characters.
+**What missed** No model clearly beat a simple color-and-size rule, at 3.7 levels.
+
+4:13 AM ETReal test · Three chips
+
+### [Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
+
+One day of satellite pictures was taken out and rebuilt from the days on both sides, for five different days in August. The rebuilt day was much closer to the real one every time, and an NPU, a graphics chip and a processor gave the same Sun.
+
+Lose one page of a flip book and the pages before and after tell you most of what was on it. The Sun works the same way: it turns, and its bright patches turn with it.
+
+The NPU was slower than the processor here: 9.6 to 10.0 seconds against 6.1. A separate check of the Sun's size from its ultraviolet edge missed its mark.
+
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
 
 ## Earlier front pages
+
+Tuesday, December 29, 2026
+
+Research papers · On the NPU
+
+### [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)
+
+Covalent ran the equations behind four of its pictures on the NPU and checked every value. All of them matched: 3.3 million wave heights, 3.3 million maze distances and 1.6 million light rays. [Read the story →](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)  [Also that day: Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV →](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev)
+
+Monday, December 28, 2026
+
+Real test · NPU
+
+### [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+
+On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead. [Read the story →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
 
 Sunday, December 27, 2026
 

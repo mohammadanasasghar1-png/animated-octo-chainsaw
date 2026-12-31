@@ -436,49 +436,77 @@ The extra demand. The layout comes with the data.
 Source: https://covalentnpu.com/headlines  
 Publisher: Covalent (covalentnpu.com)
 
-**Monday, December 28, 2026** Today's front page · times are New York time
+**Wednesday, December 30, 2026** Today's front page · times are New York time
 
 Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/applications) [For investors →](https://covalentnpu.com/investors)
 
-#### Time to read one text on the NPU (milliseconds, lower is better)
+#### Time to read one game screen (milliseconds, lower is better)
 
-Transformer, 2,048 charactersthe standard design
+Lattice, processor at its bestall processor threads
 
-26.27 ms
+6.6 ms
 
-Ripple, 2,048 characters (Covalent)4.0 times faster
+Lattice, NPU (Covalent)2.4 times faster
 
-6.51 ms
+2.8 ms
 
-Transformer, 1,024 characters
+Ripple, processor at its bestall processor threads
 
-5.89 ms
+2.9 ms
 
-Ripple, 1,024 characters (Covalent)1.3 times faster
+Ripple, NPU (Covalent)slower on this chip
 
-4.39 ms
+4.6 ms
 
-6:00 PM ETReal test · NPU
+6:36 AM ETReal test · NPU
 
-## [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+## [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
-On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead.
+Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's.
 
-An AI PC has a chip built for AI, the NPU. Given a text of about 350 words, Covalent's design got through four in the time the standard design needed for one, on that same chip.
+In games where nobody explains the rules, one Covalent model runs faster on the NPU, and another plays better. Neither plays like a person yet: together the games hold 183 levels, and the best model finished about four.
 
-Baseline: a transformer of the same width, on the same NPU, reading the same 2,048-character text, one text at a time, the two designs taking turns.
+Baselines: for speed, the processor of the same AI PC at its fastest setting; for play, an image network and a small transformer trained for the same time, and a rule that looks only at color and size.
 
-An NPU result from one run on one AI PC. Times by length were measured with untrained models, so they show the cost of reading, not the quality of answers. Energy was not measured in this run.
+Every score is under 1, where a person is 100. A simple color-and-size rule finished 3.7 levels, too close to Ripple to call. Energy was not measured.
 
-[Read the full story · 5 min read →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
-**Same chip, same text** Both designs ran on the NPU of one AI PC, taking turns, against each other.
+**Fastest on the NPU: Lattice** 2.8 ms a screen, against 6.6 on the processor.
 
-**The lead grows with length** 1.3 times at 1,024 characters, 4.0 times at 2,048.
+**Best player: Ripple** 4.2 of 183 levels on average, against 3.2 for an image network.
 
-**Same answers on the NPU** Ripple's top guess matched the processor's on 98.1% of 4,800 characters.
+**What missed** No model clearly beat a simple color-and-size rule, at 3.7 levels.
+
+4:13 AM ETReal test · Three chips
+
+### [Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
+
+One day of satellite pictures was taken out and rebuilt from the days on both sides, for five different days in August. The rebuilt day was much closer to the real one every time, and an NPU, a graphics chip and a processor gave the same Sun.
+
+Lose one page of a flip book and the pages before and after tell you most of what was on it. The Sun works the same way: it turns, and its bright patches turn with it.
+
+The NPU was slower than the processor here: 9.6 to 10.0 seconds against 6.1. A separate check of the Sun's size from its ultraviolet edge missed its mark.
+
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
 
 ## Earlier front pages
+
+Tuesday, December 29, 2026
+
+Research papers · On the NPU
+
+### [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)
+
+Covalent ran the equations behind four of its pictures on the NPU and checked every value. All of them matched: 3.3 million wave heights, 3.3 million maze distances and 1.6 million light rays. [Read the story →](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)  [Also that day: Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV →](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev)
+
+Monday, December 28, 2026
+
+Real test · NPU
+
+### [On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+
+On the NPU of one AI PC, Ripple read a 2,048-character text in 6.51 milliseconds; a transformer of the same width took 26.27 on the same chip. Of the three chips in the PC, the NPU was Ripple's fastest at that length. On short texts the two designs were close, with the transformer slightly ahead. [Read the story →](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
 
 Sunday, December 27, 2026
 
@@ -3822,6 +3850,791 @@ Every multiple names its baseline. When a stronger baseline arrives, the older r
 Each application keeps its own numbers: power grids, outage screening, battery scheduling and markets are never mixed.
 
 [See the Results](https://covalentnpu.com/results)
+
+---
+
+# Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day
+
+> Five days in August, removed one at a time and rebuilt. The error fell by 65 to 71% on every one, and three different chips agreed.
+
+Source: https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 30, 2026 › Real test · Three chips
+
+Real test · Three chips
+
+**Covalent**  · 4:13 AM ET, Wednesday, December 30, 2026 (New York) · 2 min read
+
+## Abstract
+
+Satellites photograph the Sun around the clock, but pictures go missing, and the easiest repair is to copy the nearest day, which is wrong because the Sun turns. Covalent presents a test of rebuilding a missing day from the days on both sides, using public ultraviolet pictures from the GOES-19 satellite taken August 9 to 15, 2026. Each of the five middle days was taken out in turn, rebuilt, and compared with the real picture. The error was 65 to 71% lower than that of copying the nearest day, on 5 of 5 days; a second satellite and a second color gave 57 to 71%. Run on one AI PC, the NPU, the graphics chip and the processor each cut the error by 64 to 70%, and they differed from one another only by rounding. The NPU was not faster. What remains of the error looks like real change on the Sun from one day to the next.
+
+A missing day of the Sun can be rebuilt with about a third of the error of copying the day beside it. Covalent took out one day of satellite pictures at a time, rebuilt it from the days before and after, and compared the result with the picture that had been hidden. Allowing for the Sun's known turning is standard practice; the test measures how well it does.
+
+| Error in brightness, natural logarithm | Rebuilt day | Nearest day copied |
+|---|---|---|
+| Five days, server processor | 0.213 to 0.259 | 0.708 to 0.741 |
+| Same days on the PC: an NPU, a graphics chip and a processor | 0.218 to 0.267 | 0.709 to 0.746 |
+
+The pictures are public. They come from [NOAA's GOES satellites](https://registry.opendata.aws/noaa-goes/) , which watch the Sun in ultraviolet light. The dates run from three days before the August 12 eclipse to three days after.
+
+## Three chips, one Sun
+
+A slightly different version of the calculation ran twice on each chip of one AI PC. The NPU's typical gap from a 15-digit answer was 0.00021 in the same unit, against 0.00001 for the other two. That is rounding, and about 1,000 times smaller than the error that remains in the rebuilt day. The NPU took 9.6 to 10.0 seconds and the processor 6.1, so there was no speed win. The graphics chip paused for heat and has no clean time.
+
+## What missed
+
+Alongside the rebuilt days, the Sun's size was measured. From the edge of its ultraviolet glow the radius came out at about 705,000 kilometers, 1.3% above the textbook's 696,000, where 1% was allowed. In ordinary visible light it came out at 695,980. The ultraviolet edge is hot gas that sits above the surface.
+
+The error left in the rebuilt days was then checked over 21 days for spots that go wrong again and again. There were none. It behaves like fresh change each day, which no rule that only turns the Sun could foresee.
+
+## In plain words
+
+Think of a spinning globe with stickers on it. If one photo is lost, the photos before and after show where each sticker must have been. What they cannot show is a sticker that someone added overnight. On the Sun, that is new activity.
+
+### Key numbers
+
+Error cut, against copying the nearest day
+
+65 to 71%
+
+Days tested
+
+5 of 5 improved
+
+NPU time
+
+9.6 to 10.0 seconds
+
+Processor time
+
+6.1 seconds, one clean run
+
+Where it ran
+
+Server processor, then one AI PC
+
+### Words used here
+
+Ultraviolet
+
+Light with more energy than the eye can see, which shows the Sun's hot outer gas.
+
+GOES
+
+A family of United States weather satellites that also watch the Sun.
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu) 6:36 AM ET · 3 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 30, 2026
+
+---
+
+# On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor
+
+> Twenty-five games, no instructions, and a score where a person is 100. Covalent's models scored under 1. The test still showed something useful: which model suits which chip, and which one plays best.
+
+Source: https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Wednesday, December 30, 2026 › Real test · NPU
+
+Real test · NPU
+
+**Covalent**  · 6:36 AM ET, Wednesday, December 30, 2026 (New York) · 3 min read
+
+## Abstract
+
+ARC-AGI-3 is a public benchmark of puzzle games that arrive without instructions, so a player must work out the rules by trying things. It is hard for AI because practice on other tasks says little about a game nobody has explained. Covalent presents a first test of its small models on the 25 public games, which hold 183 levels. The same simple player was used throughout, and only the model that rates the next move was swapped; none of the 25 games was used in training before play. Over three trainings, Ripple finished 4.2 levels on average, against 3.2 for a plain image network and 1.7 for the same player with no model. A small transformer, trained once, finished 3.5. On the NPU of one AI PC, Ripple played as it did on the processor, 4.8 levels against 4.9 for one training. Lattice read a screen in 2.8 milliseconds on the NPU, against 6.6 on the processor at its fastest setting, 2.4 times faster; Ripple was 1.6 times slower on the NPU. All scores were under 1, where a person is 100, and no model clearly beat a rule that looks only at color and size, which finished 3.7 levels.
+
+**Earlier in the Model architecture design series**
+- [Dec 28: On the NPU, Covalent's Ripple reads 2,048 characters 4.0x faster than a transformer](https://covalentnpu.com/story-2026-12-28-ripple-4x-faster-on-the-npu)
+- [Dec 27: Covalent's Ripple scales with n, not n², reading 2,048 characters 9.4x faster than a transformer](https://covalentnpu.com/story-2026-12-27-ripple-drafts-64-characters-in-one-step)
+
+Covalent's Lattice read a puzzle-game screen in 2.8 milliseconds on the NPU of an AI PC. The processor in the same PC, at its fastest setting, took 6.6. That is 2.4 times faster. Ripple went the other way: the processor read a screen in 2.9 milliseconds and the NPU in 4.6. Two models, one job, and a different best chip for each.
+
+## The speed test
+
+| Time to read one screen, middle of 200 | NPU | Processor at its best | Faster chip |
+|---|---|---|---|
+| Lattice | 2.7 to 2.8 ms | 6.6 to 7.0 ms | NPU, 2.4 times |
+| Ripple | 4.5 to 4.6 ms | 2.8 to 2.9 ms | Processor, 1.6 times |
+
+Each pair was timed twice in one session. The processor was tried with 1, 2, 4, 8 and all of its threads, and its best setting is the one shown. With a single thread it needed 16.5 milliseconds for Lattice, so a comparison against one thread alone would have made the NPU look six times faster. The fair figure is 2.4. Times cover the model, not the whole player.
+
+## The games
+
+The games come from [ARC-AGI-3](https://arcprize.org/arc-agi/3) , a public benchmark by the ARC Prize Foundation. Each one starts without a word of explanation. A player clicks, moves and watches what changes. A level counts only if it is finished within five times the moves a person needs.
+
+| Player | Levels finished, of 183 | Score, a person is 100 | Trainings |
+|---|---|---|---|
+| Ripple (Covalent) | 4.2 | 0.32 | 3 |
+| Color-and-size rule, no model | 3.7 | 0.24 | none |
+| Small transformer | 3.5 | 0.21 | 1 |
+| Plain image network | 3.2 | 0.21 | 3 |
+| Lattice (Covalent) | 2.2 | 0.17 | 1 |
+| Same player, no model | 1.7 | 0.15 | none |
+| Random moves | 1.0 | 0.07 | none |
+
+Each line is an average of ten runs per training, on a server processor. All the models had the same training time. Every one of Ripple's three trainings, at 4.9, 4.2 and 3.6 levels, finished more than the image network's average of 3.2. The transformer was trained once, so its gap to Ripple is less certain. Three other Covalent models were also tested; none finished more levels than Ripple.
+
+## Does the NPU play the same game?
+
+Nearly. One trained Ripple finished 4.8 levels on the NPU and 4.9 on the processor. Lattice finished 2.3 and 2.2. Looking at single moves, the two chips agreed on the best one for 97% of screens with Ripple and 96% with Lattice. The mark set beforehand was 98%, so that part missed.
+
+## What missed
+
+The scores are low. A person sets the 100, and Ripple's average is 0.32.
+
+The simple rule held its ground. A rule that knows nothing but color and size finished 3.7 levels, too close to Ripple's 4.2 to call a win. With 4,000 moves allowed in every game it moved ahead: 21 levels, against 20 for Lattice and 18 to 19 for Ripple. When there is time to try almost everything, trying more matters more than choosing well.
+
+The likely reason is that the models rate which move will change something on the screen. They have no idea what the goal is.
+
+## In plain words
+
+Give someone a video game with no manual. First they poke at things to see what moves. Then they form a theory about how to win. Covalent's models can now do some of the first part. The second part is what separates them from a person.
+
+## An everyday picture
+
+Think of a timed test such as the GMAT, in a language nobody in the room speaks. One candidate reads more than twice as fast at one desk as at another. Another gets slightly more answers right. A third simply fills in the brightest-looking box and does nearly as well as the second. Finding the right desk and answering well are separate things, and this test measured both.
+
+These are the benchmark's 25 public games, scored with its own code. The ARC Prize leaderboard uses hidden games, so these scores cannot be placed on it.
+
+### Key numbers
+
+Lattice, one screen on the NPU
+
+2.8 ms
+
+Lattice, one screen on the processor
+
+6.6 ms
+
+Ripple, levels finished
+
+4.2 of 183
+
+Image network, levels finished
+
+3.2 of 183
+
+Color-and-size rule
+
+3.7 of 183
+
+Score where a person is 100
+
+0.32 (Ripple)
+
+Where it ran
+
+Speed: one AI PC. Level averages: a server processor
+
+### Words used here
+
+NPU
+
+A chip built for AI, found in AI PCs beside the processor and the graphics chip.
+
+Processor thread
+
+One of the lines of work a processor runs at the same time.
+
+Benchmark
+
+A public test that anyone can run, so results can be compared.
+
+Image network
+
+A standard design for reading pictures.
+
+### How to read this
+
+Real test: measured, not simulated. Every number names what it is compared against.
+
+## More from this front page
+
+- [Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt) 4:13 AM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Wednesday, December 30, 2026
+
+---
+
+# Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor
+
+> The equations behind four of Covalent's pictures ran on the NPU without a wrong value. A processor was faster.
+
+Source: https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 29, 2026 › Research papers · On the NPU
+
+Research papers · On the NPU
+
+**Covalent**  · 5:24 PM ET, Tuesday, December 29, 2026 (New York) · 2 min read
+
+## Abstract
+
+A chip that works in whole numbers, over hundreds of small steps, can let small errors grow, so whether an NPU computes a physics equation correctly has to be checked. Covalent presents runs of the equations behind four of its pictures on the NPU of an AI PC: one wave, 32 waves at once, 100 mazes, and light bending around a black hole. Compared with the same whole-number calculation on a processor, 0 of 1,638,400 heights were wrong in each of the two wave tests and 0 of 4,800,000 checks on 1,600,000 light rays. Compared with the exact shortest distances, 0 of 3,276,800 maze distances were wrong. The NPU was not faster than the best processor time in any test that was timed, and the first wave program was wrong at every point until a storage bug was fixed.
+
+Pictures can be drawn on any computer. The question in this paper is whether the NPU gets the equations behind them right. Each prediction was written down before the first run, and each test was run at least twice.
+
+| Test | Values checked | Wrong |
+|---|---|---|
+| One wave | 1,638,400 | 0 |
+| 32 waves at once | 1,638,400 | 0 |
+| 100 mazes | 3,276,800 | 0 |
+| Light near a black hole, 1,600,000 rays | 4,800,000 | 0 |
+
+Wrong means different from the same whole-number calculation on a processor, or, for mazes, from the exact shortest distance. The waves stay within 0.045% of the peak of a double precision calculation. Against the textbook formula, one drip is 5.5% off, because the sheet of points is coarse. A processor shows the same differences.
+
+## What missed
+
+Speed. The best processor time was shorter in every test that was timed, and for mazes the best ordinary method was about 40 times faster.
+
+| Time for one call, ms | NPU | Processor, best |
+|---|---|---|
+| One wave, 400 steps | 3.35 | 1.72 |
+| One maze | 14.8 | 0.37 |
+| 32,768 light rays | 1.21 | 0.21 |
+
+The first wave program was also wrong at every point, in five runs of five. The cause was a storage bug in the program, not the chip or the physics, and it was fixed the same day.
+
+The runs say nothing about how well Covalent's language models read. In a separate test of 120 questions, Ripple, Ocean and Lattice gave the same answers on the NPU as on a processor, and Spanner gave a different answer on 10, a fault still being fixed.
+
+## In plain words
+
+Give the same long page of sums to two clerks and compare every line. The new clerk, the NPU, made no mistakes. The experienced one, the processor, made none either and finished first. Getting the sums right comes before getting them done quickly, and this was the test of getting them right.
+
+The full paper, with its limits and data, is [Waves, mazes and bent light run on the NPU with no wrong values](https://covalentnpu.com/research-npu) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Wave heights wrong, each of two tests
+
+0 of 1,638,400
+
+Maze distances wrong
+
+0 of 3,276,800
+
+Light checks wrong
+
+0 of 4,800,000
+
+One wave, NPU against the best processor time
+
+3.35 ms, 1.72 ms
+
+One maze, NPU against one processor core
+
+14.8 ms, 0.37 ms
+
+### Words used here
+
+NPU
+
+A low-power chip built for AI work.
+
+Processor
+
+The main chip of a computer, also called the CPU.
+
+Peak
+
+The wave's greatest height.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. All of it is a real test on the NPU of one AI PC, on December 29, 2026. The full paper has the limits and the data.
+
+## More from this front page
+
+- [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
+- [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
+- [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
+- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
+
+---
+
+# A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong
+
+> A wave rule learned from 12 simulated waters passed its test on 20 new waters and ran on the NPU without an error. It was not faster.
+
+Source: https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 29, 2026 › Research papers · Learned rule
+
+Research papers · Learned rule
+
+**Covalent**  · 2:15 PM ET, Tuesday, December 29, 2026 (New York) · 2 min read
+
+## Abstract
+
+Simulating a wave normally requires someone to supply the settings, such as how fast water moves at each depth, and for many real problems nobody knows them. Covalent presents a test of whether those settings can be learned from examples and then run on an NPU without losing accuracy. The rule learned from 12 simulated waters and was frozen before testing. On 20 new waters its largest gap after 400 steps was 0.0061% of the wave's peak, compared with 0.0074% for a rule set by hand from the true laws and 118% for one average wave speed everywhere. In each of five NPU runs, 0 of 655,360 values were wrong. The NPU was not faster than the processor, and the data were simulated.
+
+A wave slows down where the water is shallow. Until now, Covalent's wave tests needed a person to type in by how much. In a new working paper, the software learned it from examples.
+
+| 20 new waters, after 400 steps | Largest gap, % of the wave's peak |
+|---|---|
+| Learned rule | 0.0061% |
+| Set by hand from the true laws | 0.0074% |
+| One average wave speed everywhere | 118% |
+| Most the test allowed | 1% |
+
+The pass mark was written down before training, and the 20 test waters played no part in the learning. The third row shows why the learning mattered: with a single average speed, the error was larger than the wave itself.
+
+## What missed
+
+Speed. The NPU took 3.04 to 3.43 ms for 400 steps. Four processor threads took 4.00 ms in the same session, but 1.72 ms on a similar wave earlier that day. The NPU sits between the two, so this is not a speed win.
+
+The test was also an easy one in two ways. The form of the wave equation was given, and simulated water has no noise. The rule recovered a law that was already known; it did not discover one.
+
+## In plain words
+
+Picture a cook who tastes 12 soups and works out the recipe, then makes 20 new ones that match. On a wave one meter high, the largest error would be about 0.06 mm, roughly the width of a hair. Handing the recipe to a second cook, the NPU, changed nothing.
+
+The full paper, with its limits and data, is [A wave rule learned from examples runs on the NPU with no wrong values](https://covalentnpu.com/research-learned-rule) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Largest gap, learned rule
+
+0.0061%
+
+Largest gap, set by hand
+
+0.0074%
+
+Most the test allowed
+
+1%
+
+Wrong values on the NPU, each of five runs
+
+0 of 655,360
+
+NPU time, 400 steps
+
+3.04 to 3.43 ms
+
+Processor time, same day
+
+1.72 to 4.00 ms
+
+### Words used here
+
+NPU
+
+A low-power chip built for AI work.
+
+Peak
+
+The wave's greatest height.
+
+Pass mark
+
+The score a test must reach, written down before it is run.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The scores are real tests; the picture is an illustration. The full paper has the limits and the data.
+
+## More from this front page
+
+- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
+- [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
+- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
+
+---
+
+# Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones
+
+> Covalent's wave rule passed a test against measured sideways vibrations in a uranium-molybdenum alloy, and failed it for lengthwise ones.
+
+Source: https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 29, 2026 › Research papers · A real metal
+
+Research papers · A real metal
+
+**Covalent**  · 2:15 PM ET, Tuesday, December 29, 2026 (New York) · 2 min read
+
+## Abstract
+
+The textbook wave equation treats a solid as smooth, but a crystal is made of layers of atoms, and waves almost as short as the gap between layers travel more slowly than the equation says. Covalent presents a test of its own wave rule against 48 measured vibrations in a uranium-molybdenum alloy, with nothing fitted. For sideways waves the rule's typical error was 1.86 meV, compared with 4.76 meV for the smooth equation, which passed the mark set beforehand. For lengthwise waves it was 8.24 meV compared with 14.09 meV, which did not. On the NPU, 0 of 96,993,280 values were wrong in each of two runs. The physics has been known for about a century; the test is of the rule.
+
+The measurements come from [an X-ray study](https://arxiv.org/abs/1909.02672)  of uranium with 20% molybdenum. Covalent's rule was given the speed of sound and the spacing of the layers, and no fitted number.
+
+| Typical error, meV | Covalent's rule | Smooth equation | Verdict |
+|---|---|---|---|
+| Sideways, 19 points | 1.86 | 4.76 | Passed |
+| Lengthwise, 29 points | 8.24 | 14.09 | Missed |
+
+To pass, the rule's error had to be less than half that of the smooth equation. Sideways waves cleared that bar. Lengthwise waves came closer than the smooth equation, but not close enough.
+
+## What missed, and why it may have
+
+At short lengths, the measured lengthwise vibrations stop rising and fall back, from about 14 meV to 8. The rule keeps rising to 25. A likely part of the reason is the pull of atoms further away, which this simple rule leaves out. The rest is unexplained.
+
+The result says nothing about strength, heat or making a new alloy.
+
+Later the same day, the rule was corrected and tested again on lengthwise measurements it had never been shown. The error fell to 0.69 meV, though the sideways waves, predicted the same way, were off by 3.42 meV. [Read the retest](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) .
+
+## In plain words
+
+Roll a large wheel down a staircase of tiny steps and it feels like a ramp. Roll a marble down and it feels every step. Long waves are the wheel, short waves the marble. The smooth equation only knows about ramps.
+
+The full paper, with its limits and data, is [Vibrations in a uranium-molybdenum alloy follow a grid more closely than the smooth wave equation](https://covalentnpu.com/research-alloys) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Sideways waves, Covalent's rule
+
+1.86 meV
+
+Sideways waves, smooth equation
+
+4.76 meV
+
+Lengthwise waves, Covalent's rule
+
+8.24 meV, missed
+
+Lengthwise waves, smooth equation
+
+14.09 meV
+
+Wrong values on the NPU, each of two runs
+
+0 of 96,993,280
+
+### Words used here
+
+meV
+
+A thousandth of an electronvolt, a unit of energy used for vibrations in solids.
+
+Sideways and lengthwise waves
+
+Atoms can shake across the wave's direction of travel or along it.
+
+Typical error
+
+The root mean square of the gaps between prediction and measurement.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The scores are real tests; the picture is an illustration. The full paper has the limits and the data.
+
+## More from this front page
+
+- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
+- [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
+- [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
+- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
+
+---
+
+# Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV
+
+> Three results from the research papers went back to real measurements. The alloy miss shrank, the wind miss stayed, and the star held.
+
+Source: https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 29, 2026 › Research papers · The misses, retested
+
+Research papers · The misses, retested
+
+**Covalent**  · 3:15 PM ET, Tuesday, December 29, 2026 (New York) · 2 min read
+
+## Abstract
+
+A test that misses is only useful if someone finds out why. Covalent presents retests of three results from its December 29 research papers, using real measurements as the answer key. In a uranium-molybdenum alloy, adding the pull of atoms further away, with its strength fitted on five other directions, cut the typical error on 29 lengthwise measurements the rule was never shown to 0.69 meV, compared with 8.24 meV before and 2.95 meV for always guessing the average. One other direction is still off by 3.42 meV. For wind learned from satellite pictures, 169 comparisons with weather balloons show the speed is 24% too slow, still a miss; taking the air about 2 km lower brought it within 4% at the middle of 170 comparisons on nine new days. For the star S2, the rule stays within 1.3 error bars of three results from a 2024 study. All of it ran in the cloud, not on the NPU.
+
+## The alloy: a miss mostly repaired
+
+The first rule left out the pull of atoms further away, and it missed on lengthwise waves. The retest added that pull, which is standard crystal physics, and set its strength on the alloy's five other directions. Then it was scored on 29 lengthwise [measurements](https://arxiv.org/abs/1909.02672)  it had never been shown.
+
+| Lengthwise waves, 29 measurements | Typical error, meV |
+|---|---|
+| Smooth wave equation | 14.09 |
+| First rule, nothing fitted | 8.24 |
+| Always guessing the average | 2.95 |
+| Retested rule, fitted on other directions | 0.69 |
+
+It is not a clean sweep. Each direction was then left out in turn, with a new fit each time. Four of the other five came out between 0.75 and 1.49 meV. The sideways waves did not: predicted from the other directions, they are off by 3.42 meV, worse than always guessing the average (2.25), and worse than the first rule (1.86).
+
+## The wind: still a miss, with a likely cause
+
+The first test compared the learned wind with winds NOAA works out from the same pictures. The retest used weather balloons, which measure the wind directly. Over 169 comparisons on nine days, the learned speed is 24% too slow, still a miss.
+
+The likely reason is height. Taking the air about 2 km lower than the picture's height label, a number fitted on those nine days, was then tested on nine new days. The speed is within 4% at the middle of 170 comparisons, and within 20% on 7 of 9 days.
+
+## The star: closer measurements, same answer
+
+A [2024 study](https://arxiv.org/abs/2409.12261)  measured the turn of star orbits around the Milky Way's central black hole again. As a multiple of relativity's value, it found the following.
+
+| Turn, as a multiple of relativity's value | Measured | Covalent's rule |
+|---|---|---|
+| S2, all its data | 0.92 ± 0.13 | 0.9994 |
+| S2, newest instrument only | 1.02 ± 0.23 | 0.9994 |
+| Four stars together | 1.14 ± 0.11 | 0.9994 |
+
+The rule is within 1.3 error bars of each. These results were read before the test, so this one is still open book.
+
+## In plain words
+
+A student gets a question wrong, works out which idea was missing, and is then given a new question to see if the lesson stuck. On the alloy it did for five questions out of six. On the wind, the student had been reading the right page at the wrong height. The first marks stay in the book.
+
+The papers are on the [Research page](https://covalentnpu.com/research) . They are working papers and have not been peer reviewed.
+
+Sources: alloy measurements, Brubaker and others, 2019; weather balloons, NOAA and NASA archives; star orbits, the 2024 study linked above. NOAA and NASA do not endorse this work.
+
+### Key numbers
+
+Alloy, lengthwise, retested
+
+0.69 meV
+
+Alloy, lengthwise, before
+
+8.24 meV
+
+Alloy, sideways, predicted from the other directions
+
+3.42 meV; first rule 1.86
+
+Wind speed against balloons
+
+24% too slow
+
+With the height corrected, new days
+
+Within 4%
+
+Where it ran
+
+Cloud, not the NPU
+
+### Words used here
+
+meV
+
+A thousandth of an electronvolt, a unit of energy used for vibrations in solids.
+
+Error bar
+
+How uncertain a measurement is.
+
+Weather balloon
+
+A balloon that carries instruments up through the air and measures the wind directly.
+
+### How to read this
+
+Real tests, scored against published measurements and run in the cloud. Every number names what it is compared against. The first results stay on the site.
+
+## More from this front page
+
+- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
+- [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
+- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
+
+---
+
+# A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow
+
+> A rule that learned from satellite pictures alone found the wind's direction on every day tested. It missed its forecast mark and got the speed wrong.
+
+Source: https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 29, 2026 › Research papers · Real weather
+
+Research papers · Real weather
+
+**Covalent**  · 2:15 PM ET, Tuesday, December 29, 2026 (New York) · 2 min read
+
+## Abstract
+
+Clouds and water vapor move with the wind, but they also grow, fade and cross at different heights, which makes real pictures harder than simulated water. Covalent presents a test of whether a simple rule, learned only from NOAA's GOES-19 satellite pictures and given no equation, picks up the wind. Its typical direction was within 10° of NOAA's own winds on 10 of 10 days. Compared with two simple forecasts, it was the best on all ten days 5 minutes ahead, but on only 8 days 30 minutes ahead, where 9 were needed, so the test missed its mark. The learned speed was 27% too low at the median, and the cause is open. The work ran in the cloud, not on the NPU.
+
+NOAA's satellite photographs water vapor over the United States every five minutes. On each day from December 19 to 28, the rule learned from three hours of pictures, was frozen, and then had to forecast what came next.
+
+| Test over ten days | Result | Needed |
+|---|---|---|
+| Typical direction within 10° of NOAA's winds | 10 of 10 days | 9 |
+| Best forecast, 5 minutes ahead | 10 of 10 days | 9 |
+| Best forecast, 30 minutes ahead | 8 of 10 days | 9 |
+
+## What missed
+
+Thirty minutes ahead, the rule lost to the simpler one on December 19 and 20, the days with the fastest winds. It was also too slow on every one of the ten days, by 27% at the median. The height of the wind was expected to explain that, and it does not.
+
+NOAA works out its winds from the same pictures, so the direction check is not fully independent. Ten winter days over one region are a small sample, and the rule is not a weather forecast to rely on.
+
+Later the same day, the speed was checked against weather balloons. It is still a miss, 24% too slow, and height is the likely reason. [Read the retest](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) .
+
+## In plain words
+
+Watch a crowd from a high balcony and you can soon say which way it is heading. Saying how fast is harder, because people join, leave and pass each other. The software is at the first stage.
+
+The full paper, with its limits and data, is [A rule learned from satellite pictures finds the wind's direction, but not its speed](https://covalentnpu.com/research-satellite) . It is a working paper and has not been peer reviewed.
+
+Water vapor data: NOAA GOES-19. NOAA does not endorse this work.
+
+### Key numbers
+
+Typical direction within 10° of NOAA's winds
+
+10 of 10 days
+
+Best forecast, 30 minutes ahead
+
+8 of 10 days, 9 needed
+
+Speed, against NOAA's winds
+
+27% too low
+
+Where it ran
+
+Cloud, not the NPU
+
+### Words used here
+
+GOES-19
+
+A NOAA weather satellite.
+
+Water vapor picture
+
+A satellite image that shows moisture in the air.
+
+Median
+
+The middle value: half the days were above it and half below.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The scores are real tests; the picture is an illustration. The full paper has the limits and the data.
+
+## More from this front page
+
+- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
+- [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
+- [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
+- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
+
+---
+
+# Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation
+
+> The rule behind Covalent's black hole picture gives the turn that astronomers measured in the orbit of the star S2. The answer was known in advance.
+
+Source: https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Tuesday, December 29, 2026 › Research papers · A real star
+
+Research papers · A real star
+
+**Covalent**  · 2:15 PM ET, Tuesday, December 29, 2026 (New York) · 1 min read
+
+## Abstract
+
+The star S2 circles the black hole at the center of the Milky Way, and in 2020 astronomers measured that its orbit turns a little on every lap, as Einstein's gravity predicts and Newton's does not. Covalent presents a test of whether the rule behind its own black hole picture, with the ordinary pull on a star added, gives the same turn. The rule turned the orbit by 12.149 arcminutes a lap, compared with 12.156 from Einstein's equation, 0 from Newton's gravity alone and a measured 13.4 ± 2.3. This was an open-book test, because the answer was known beforehand, and it ran in the cloud, not on the NPU.
+
+In Newton's gravity a star repeats the same oval forever. In Einstein's, the oval itself turns slightly on each lap. S2 takes about 16 years to go around, so the turn is slow and small, but it has been [measured](https://arxiv.org/abs/2004.07187) .
+
+| Turn of S2's orbit | Arcminutes a lap |
+|---|---|
+| Covalent's rule | 12.149 |
+| Einstein's equation | 12.156 |
+| Newton's gravity alone | 0 |
+| Measured in 2020 | 13.4 ± 2.3 |
+
+The rule falls 0.007 arcminutes short of Einstein's value. That is about 330 times smaller than the measurement's own uncertainty, so the data cannot tell the two apart.
+
+## What it does not show
+
+This was an open-book test. The measured answer had been read before the run, and the size of the orbit comes from the same measurements. The result confirms the calculation, not Einstein. The star was not followed on the NPU.
+
+## In plain words
+
+Twelve arcminutes is about a fifth of a degree, as far as a clock's minute hand moves in two seconds. The star needs 16 years to turn its orbit by that much. The rule gets the amount right; Newton's gravity says it should not turn at all.
+
+The full paper, with its limits and data, is [The black hole rule, with the pull of gravity added, turns the orbit of the star S2](https://covalentnpu.com/research-star) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Covalent's rule
+
+12.149 arcminutes a lap
+
+Einstein's equation
+
+12.156
+
+Newton's gravity alone
+
+0
+
+Measured
+
+13.4 ± 2.3
+
+Type of test
+
+Open book
+
+### Words used here
+
+Arcminute
+
+A sixtieth of a degree.
+
+S2
+
+A star that circles the black hole at the center of the Milky Way about every 16 years.
+
+Open-book test
+
+A test where the answer was known before the run.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The scores are real tests; the picture is an illustration. The full paper has the limits and the data.
+
+## More from this front page
+
+- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
+- [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
+- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
 
 ---
 
