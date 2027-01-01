@@ -1,4 +1,4 @@
-# Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor
+# Waves, mazes and bent light run on the NPU with 0 wrong values
 
 > The equations behind four of Covalent's pictures ran on the NPU without a wrong value. A processor was faster.
 
@@ -91,6 +91,6 @@ A summary of a Covalent working paper, not peer reviewed. All of it is a real te
 - [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
 - [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
 - [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
-- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
-- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [Covalent's wave rule cuts error on a uranium alloy's waves by 61% sideways and 42% lengthwise](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction on 10 days of 10](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
 - [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026

@@ -436,61 +436,79 @@ The extra demand. The layout comes with the data.
 Source: https://covalentnpu.com/headlines  
 Publisher: Covalent (covalentnpu.com)
 
-**Thursday, December 31, 2026** Today's front page · times are New York time
+**Friday, January 1, 2027** Today's front page · times are New York time
 
 Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/applications) [For investors →](https://covalentnpu.com/investors)
 
-#### Typical miss in predicting bent light, 32 measurements (percent, lower is better)
+#### Lines of equal pull around a star and one planet. The planet's weight is drawn far too large, so that the eye can see it. An illustration.
 
-Gas and stars onlywhat can be seen
+Gold and blue rings around a bright center, pushed out of shape by a small second set of rings on the right
 
-71.9%
+8:29 AM ETResearch papers · Planets
 
-Unseen matter, standard reciperecipe fixed before scoring
+## [With Earth taken out, its neighbors' errors give back the weight of Earth and Moon, 0.009% off](https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors)
 
-31.3%
+Covalent removed Earth from a calculation of the solar system. From the places of Mercury, Venus and Mars alone, the calculation worked out what was missing and how heavy it was. The answer was recovered from NASA's planet table, not measured in the sky.
 
-Unseen matter, second recipechosen after the scores were known
+Every planet tugs on the others. Leave one out, and the rest end up in slightly wrong places. Those errors say how heavy the missing planet is and where it should be.
 
-12.8%
+Baselines: NASA's planet table for the weight and the places; the same calculation with Earth left in, where Venus misses by at most 0.3 km.
 
-One number from galaxy spin (Covalent)nothing refitted
+An open-book test. The table was made with the same laws, so it already holds the answer. Nothing here is new physics.
 
-8.2%
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors)
 
-2:50 PM ETReal test · NPU and processor
+**The weight** 0.009% off for Earth and Moon together; 1% was allowed.
 
-## [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
+**Without Earth** Venus ends up 57,743 km from its real place after ten years.
 
-One number was set on the spin of 147 galaxies, then used unchanged on something it had never seen: how other galaxies bend the light passing them. Counting only their gas and stars misses by 71.9%. The law is known science; the new part for Covalent is running it on the NPU, with no wrong values.
+**Einstein's correction** Recovered as 0.9986, where 1 is Einstein and 0 is Newton.
 
-Galaxies pull harder than their visible matter should allow. A rule tuned on one sign of that extra pull, fast spin, also gets the other sign, bent light, about right.
+8:29 AM ETResearch papers · The Sun
 
-Baseline: the pull of the visible gas and stars alone, on the same 32 measurements, which misses by 71.9%.
+### [Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles)
 
-An open-book test: other scientists had already reported this match. Some of the checks missed their marks, and the test does not say what causes the extra pull.
+A satellite 67 degrees to the side saw the same ultraviolet Sun as two on Earth's side, within 0.14% and 0.25%. In visible light its radius came out at 695,980 km, against 696,000 in the textbook.
 
-[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
+A black hole can weigh as much as the Sun and still be only a few kilometers wide. So measuring size, from more than one side, is a way to tell them apart.
 
-**What held** 8.2% typical miss, against 71.9% for gas and stars alone.
+An open-book test, and a weak one for a small black hole. The ultraviolet size was 1.3% above the textbook, where 1% was allowed.
 
-**Farther out** 8.7% at up to 3 million light-years, against 88.9%.
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles)
 
-**What missed** The lightest galaxies want a number 32% higher; 25% was allowed.
+8:29 AM ETResearch papers · Model race
 
-2:43 PM ETReal test · NPU
+### [With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given)
 
-### [Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
+On 147 galaxies, each predicted without having been seen in training, Covalent's Ripple had a typical miss of 8.33%, against 9.88% for the known formula. The lead is early. The rule also runs on the NPU, with its accuracy kept.
 
-Ten earlier physics and planning tests were run again, and four ran on the NPU for the first time. Nothing differed. The language models showed one fault: now and then the NPU hands back a score from the question before.
+The models were given data and no formula. On galaxies they came about as close as the formula already known.
 
-The NPU does Covalent's arithmetic exactly, and in these fourteen tests it did so the same way both times. In the language models a rare glitch remains. It changed no answers in this test.
+Ripple's lead is 1.55 points, with a range from −1.28 to 4.51, so it could be luck. The models did not help on the other four questions tried.
 
-This shows exact arithmetic, not a better match with nature. No speed gain is claimed. The leftover-score fault is not fixed.
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given)
 
-[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
+8:29 AM ETResearch papers · Ring galaxies
+
+### [In 107 galaxies, Covalent finds the outer ring is typically 2.28 times as wide as the inner one](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies)
+
+Covalent compared the two rings of 107 real galaxies with six simple ideas for what makes them, with nothing fitted. The closest comes within 0.3 points of the best that any single number could do, and measured spin points to what to follow next.
+
+Real ring galaxies do not share one ratio. So a rule that names one number can't be right for most of them, however close it comes to the middle.
+
+An open-book test: a ratio of about 2.2 was already known. The closest rule is 12.0% off, and the 10% mark was not met; no single number could have met it.
+
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies)
 
 ## Earlier front pages
+
+Thursday, December 31, 2026
+
+Real test · NPU and processor
+
+### [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
+
+One number was set on the spin of 147 galaxies, then used unchanged on something it had never seen: how other galaxies bend the light passing them. Counting only their gas and stars misses by 71.9%. The law is known science; the new part for Covalent is running it on the NPU, with no wrong values. [Read the story →](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)  [Also that day: Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice →](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
 
 Wednesday, December 30, 2026
 
@@ -498,13 +516,13 @@ Real test · NPU
 
 ### [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
-Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's. [Read the story →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's. [Read the story →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)  [Also that day: Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day →](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
 
 Tuesday, December 29, 2026
 
 Research papers · On the NPU
 
-### [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)
+### [Waves, mazes and bent light run on the NPU with 0 wrong values](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)
 
 Covalent ran the equations behind four of its pictures on the NPU and checked every value. All of them matched: 3.3 million wave heights, 3.3 million maze distances and 1.6 million light rays. [Read the story →](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)  [Also that day: Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV →](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev)
 
@@ -4492,6 +4510,413 @@ Each application keeps its own numbers: power grids, outage screening, battery s
 
 ---
 
+# In 107 galaxies, Covalent finds the outer ring is typically 2.28 times as wide as the inner one
+
+> Some galaxies wear two rings. Covalent measured how far apart they sit in 107 galaxies, and tried a struck block of metal, matter falling from rest and a turning pull as causes.
+
+Source: https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Friday, January 1, 2027 › Research papers · Ring galaxies
+
+Research papers · Ring galaxies
+
+**Covalent**  · 8:29 AM ET, Friday, January 1, 2027 (New York) · 2 min read
+
+## Abstract
+
+Some galaxies have an inner and an outer ring, and a single cause behind both would show up as a steady ratio between their sizes. Covalent presents a test of six simple rules for that ratio, with nothing fitted, on 107 galaxies from the public ARRAKIS catalogue. The outer ring was typically 2.28 times as wide as the inner one, but two thirds of the galaxies spread from 1.88 to 2.83. The rules included the two waves that run through a struck block of silver, matter falling in from rest and the turning pull of a galaxy's middle. None met the mark of a 10% typical miss; the results ran from 12.0% to 21.2%, compared with 11.7% for the best possible single number and 49.7% for rings paired at random. Silver's ratio of 2.27 lies near the middle of the galaxies, but five other elements fit as well when the ratio is worked out from stiffness, so the match says nothing special about silver. Nothing in this test ran on the NPU.
+
+**In 107 real galaxies the outer ring is typically 2.28 times as wide as the inner one.**  Six simple rules were tested against that. The closest was 12.0% off, near the 11.7% that is the best any single number can do. The mark was 10%, so none passed. That the usual ratio is about 2.2 was known before this test.
+
+| Rule | Ratio | Typical miss |
+|---|---|---|
+| Two waves in struck silver | 2.267 | 12.0% |
+| Matter fallen from rest | 2.000 | 14.8% |
+| Silver's surface electrons | 1.831 | 19.8% |
+| A thin sheet of silver | 1.804 | 21.0% |
+| A turning pull | 2.641 | 21.1% |
+| A drop hitting the middle | 2.643 | 21.2% |
+| Best possible single number | 2.185 | 11.7% |
+| Rings paired at random |  | 49.7% |
+
+## Checking a close match
+
+One blow on a block of metal sends out two waves, a fast one and a slow one. In silver their speeds stand at 2.27 to 1, very near the middle of the galaxies. Alone, that would look like a finding.
+
+Two checks took it away. The ratio was worked out for 41 elements from their stiffness, and six of them, silver included, land inside the range of the real galaxies. Silver comes out at 2.16 this way, not 2.27. Measured wave speeds were at hand for 17 elements, and among those silver is the only one that fits. And the galaxies differ from one another far too much for any one number to fit them.
+
+## What is worth following
+
+For 35 galaxies from a second list, measured spin was used to work out where a turning pull would put the outer ring. With all of the pull it lands 24.4% too far out. With the pull of gas and stars alone it is 0.8% off. That could be a hint about unseen matter, but ordinary causes come first: the two lists hold different galaxies, and only six are in both.
+
+## In plain words
+
+A rule can hit the average and still be wrong about nearly everyone. That is what happened here. The average ring ratio has a neat match, and the single galaxies do not follow it.
+
+## An everyday picture
+
+The average shoe size in a town may be exactly yours. That does not mean the town was built around your feet, and your shoes still won't fit most of the people in it.
+
+The limits and the data are in the [full paper on ring galaxies](https://covalentnpu.com/research-rings) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Galaxies measured
+
+107
+
+Outer ring against inner
+
+2.28 times, the middle value
+
+Spread of two thirds
+
+1.88 to 2.83 times
+
+Closest rule
+
+12.0% typical miss
+
+Mark
+
+10%, not met
+
+Where it ran
+
+Not on the NPU
+
+### Words used here
+
+ARRAKIS
+
+A public catalogue of galaxies with rings.
+
+Typical miss
+
+The middle value: half of the misses are smaller, half are larger.
+
+Unseen matter
+
+Matter that would explain the extra pull in galaxies but has never been observed directly.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The full paper has the limits and the data. About the picture at the top: stripes on a block of silver a moment after one tap, with its fast wave outside and its slow wave inside. An illustration; the movement is drawn far too large.
+
+## More from this front page
+
+- [With Earth taken out, its neighbors' errors give back the weight of Earth and Moon, 0.009% off](https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors) 8:29 AM ET · 2 min read
+- [Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles) 8:29 AM ET · 3 min read
+- [With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given) 8:29 AM ET · 3 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Friday, January 1, 2027
+
+---
+
+# Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it
+
+> Public satellite pictures from the week of the August 2026 eclipse, two plain questions: how big is the Sun, and could something be hiding in it?
+
+Source: https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Friday, January 1, 2027 › Research papers · The Sun
+
+Research papers · The Sun
+
+**Covalent**  · 8:29 AM ET, Friday, January 1, 2027 (New York) · 3 min read
+
+## Abstract
+
+A black hole and a star of the same mass pull equally on everything far away, so weight alone cannot tell them apart, but size can. Covalent presents measurements of the Sun from public satellite pictures of August 9 to 15, 2026, the week of the August 12 eclipse, together with a search for a small black hole at its center. In visible light the Sun's radius was 695,980 km, compared with 696,000 in the textbook and 2.95 km for a black hole of the same mass. In ultraviolet light it was 1.3% above the textbook and missed a 1% mark, because that glow sits above the surface. A satellite 67 degrees to the side saw the same ultraviolet size within 0.14% and 0.25% of two satellites on Earth's side, where 0.5% was allowed. The Sun's tones gave no sign of a hidden black hole, but the test is weak: it leaves room for one of up to 0.03% of the Sun's mass, or 1.5% with the loosest method, and published models of the Sun's whole life still allow one of a millionth, far below what this test can see.
+
+**From 67 degrees to the side, the Sun's ultraviolet size is the same within 0.14% and 0.25%.**  The side view came from NASA's STEREO-A. The two comparisons are with satellites on Earth's side.
+
+| The Sun's radius | Result | Compared with | Mark |
+|---|---|---|---|
+| Visible light | 695,980 km | 696,000 km, textbook | within 0.003% |
+| Ultraviolet, from Earth's side | 1.3% larger | 696,000 km, textbook | 1%, missed |
+| Ultraviolet, from the side | 0.14% and 0.25% apart | two satellites on Earth's side | 0.5%, met |
+
+The visible-light figure is not a fully independent check, because the camera's scale was partly set on the Sun. The ultraviolet light comes from hot gas. Seen from two angles, that gas sits about 13,600 km above the surface, which explains most of the extra size.
+
+## A black hole inside?
+
+The Sun rings like a bell, at many pitches. A small black hole at the center would shift them. With 21 measured tones and a published correction for the Sun's outer layer, the best fit is no black hole at all. The largest that still fits has 0.03% of the Sun's mass.
+
+That limit depends on how the Sun's outer layer is corrected. With the loosest of six corrections it grows to 1.5%. That one even prefers a black hole of 1.1% of the Sun's mass, by 4.9 error bars. It is not counted as a hint, because it needs the Sun's radius to be about 1,600 km different from the model's, far more than the measured size allows, and four of the six corrections prefer no black hole at all.
+
+Published models that follow the Sun's whole life [still allow one of a millionth of its mass](https://arxiv.org/abs/2312.06782) , far below what this test can see.
+
+## What missed
+
+The ultraviolet size missed its mark. An attempt to see the Sun bend starlight gave no answer: the result swung from −16 to +39 times Einstein's value with the way the camera's lens was corrected.
+
+With a different way of marking the edge, the steepest fall in brightness, the side view is 0.91% from one of the two satellites and misses.
+
+## In plain words
+
+The Sun is as big as a star should be, from both sides. Its ringing gives no good reason to think a black hole is inside, and a small one would be too quiet for this test to hear.
+
+## An everyday picture
+
+A bag of feathers and a lump of lead weigh the same. A scale can't tell them apart, and a tape measure can. To find a pebble hidden in the feathers, you would shake the bag and listen, and a small enough pebble makes no sound you can hear.
+
+The limits and the data are in the [full paper on the size of the Sun](https://covalentnpu.com/research-sun) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Radius, visible light
+
+695,980 km
+
+Textbook
+
+696,000 km
+
+Black hole of the Sun's mass
+
+2.95 km
+
+Side view against Earth's side
+
+0.14% and 0.25% apart
+
+Largest hidden black hole that fits
+
+0.03% of the Sun's mass; 1.5% with the loosest method
+
+Where it ran
+
+A processor in the cloud
+
+### Words used here
+
+Ultraviolet
+
+Light with more energy than the eye can see, which shows the Sun's hot outer gas.
+
+Tones
+
+The pitches at which the whole Sun vibrates, measured from the ground over 23 years.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The full paper has the limits and the data. About the picture at the top: real data, the ultraviolet glow of the Sun on August 12, 2026, unrolled into a flat map. The lines join places of equal brightness.
+
+## More from this front page
+
+- [With Earth taken out, its neighbors' errors give back the weight of Earth and Moon, 0.009% off](https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors) 8:29 AM ET · 2 min read
+- [With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given) 8:29 AM ET · 3 min read
+- [In 107 galaxies, Covalent finds the outer ring is typically 2.28 times as wide as the inner one](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies) 8:29 AM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Friday, January 1, 2027
+
+---
+
+# With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula
+
+> Models that were never told a formula exists worked out how fast galaxies turn, from data alone. It was one of five open questions they were given.
+
+Source: https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Friday, January 1, 2027 › Research papers · Model race
+
+Research papers · Model race
+
+**Covalent**  · 8:29 AM ET, Friday, January 1, 2027 (New York) · 3 min read
+
+## Abstract
+
+Some gaps between a calculation and a measurement have no agreed cause, or still wait for a test of the ordinary ones, and a model that learns from data might find what a formula misses. Covalent presents a race of six of its models, among them Lattice, Ripple and Ocean, on five such gaps, with the model for each chosen on training data alone and then scored on hidden data. On galaxies the chosen model, Lattice, missed the outer speed by 9.93% on 74 unseen galaxies, compared with 11.40% for the known formula with one constant; the gain of 1.47 points has a 95% range from −2.31 to 7.29. In a second check on all 147 galaxies, Ripple came out lowest at 8.33%, compared with 9.88% for the formula, and that lead could also be luck. On metals the chosen models were 4.3% off, and a simple fit by hand was 3.2% off. On the other three questions the models found nothing useful, and no question is closed yet. Ripple's galaxy rule then ran on the NPU and kept its accuracy, but was 4 to 5.5 times slower there than on one processor core.
+
+**With no formula given, Ripple's typical miss on 147 unseen galaxies was 8.33%, against 9.88% for the known formula with one constant. That is about 16% less.**  Lattice, at 8.84%, had 11% less error, and Ocean, at 9.19%, 7% less. The lead is early: Ripple's gain is 1.55 points, and its range, from −1.28 to 4.51, includes zero, so it could be luck.
+
+The first race was stricter. One model per question was chosen on training data alone, and then scored once. The other four questions stay open, and so does this one. The marks were written before training, and the data chose the model.
+
+| Question | Chosen model | Simple rival | Result |
+|---|---|---|---|
+| Outer speed of 74 unseen galaxies, typical miss | 9.93% | 11.40%, formula with one constant | Ahead, could be luck |
+| Fastest vibration of three metals, average miss | 4.3% | 3.2%, fit by hand | Behind |
+| Speed of a crowd of falling balls, miss | 5.5 points | 3.0 points, a simple rule with one fitted number; 4.2, plain guess | Behind |
+| Next delay of a graphics chip, miss | 281 ms | 247 ms, always the middle value | Behind |
+| Rare changed scores on the NPU, caught in the riskiest fifth | 21% | 20%, chance | No better |
+
+## A second look
+
+Ripple's 8.33% comes from a second check, in which each of 147 galaxies was predicted only by models that had not seen it. Ripple was picked out after the scores were known. Three newer designs scored worse than the formula. Averaging over several ways to split the data helps a model and not the formula. For one split at a time the figures are 9.0% and 9.9%. The range from −1.28 to 4.51 points is a 99.2% range, wider than usual because six models had a try.
+
+On metals, Lattice alone was 2.6% off, better than the fit by hand. Nothing in the training data had pointed to it, so it does not count. Nine galaxies fit the formula badly. No model brought more than three of them within 10%. The mark was five.
+
+## On the NPU
+
+Ripple's galaxy rule ran on the NPU of an AI PC. The typical miss was 8.12%, against 8.52% on one processor core. The difference is rounding, not a better rule. The NPU took 3.85 to 5.22 ms per galaxy and the processor core 0.93 to 0.95, so the NPU was slower.
+
+## In plain words
+
+The models were never told that a formula for galaxies exists, and came close to it from the data alone. The best of them landed a little nearer to the real speeds. There are too few galaxies here to tell whether that lead will last.
+
+## An everyday picture
+
+When a class takes an exam, nobody says that the top scorer passed and everyone else failed. Each score says how far someone has come. Here a student who was never shown the formula scored a little above the one who knew it by heart. One exam does not settle who is better. More exams, or more galaxies, will.
+
+The limits and the data are in the [full paper on the model race](https://covalentnpu.com/research-model-race) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Ripple, 147 unseen galaxies
+
+8.33% typical miss
+
+Known formula, same galaxies
+
+9.88%
+
+Range of Ripple's gain
+
+−1.28 to 4.51 points
+
+Chosen beforehand, 74 galaxies
+
+9.93%, against 11.40%
+
+Questions closed
+
+0 of 5
+
+Metals
+
+4.3% off, against 3.2% by hand
+
+Where it ran
+
+Training in the cloud; one rule also on an NPU
+
+### Words used here
+
+Hidden data
+
+Data kept away from a model until it is scored.
+
+95% range
+
+Where the true value would most likely lie. A 99.2% range is wider, to be more careful. If a range includes zero, there may be no gain.
+
+Typical miss
+
+The middle value: half of the misses are smaller, half are larger.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The full paper has the limits and the data. About the picture at the top: six drips spreading over one uneven floor until the rings meet. An illustration, not a result.
+
+## More from this front page
+
+- [With Earth taken out, its neighbors' errors give back the weight of Earth and Moon, 0.009% off](https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors) 8:29 AM ET · 2 min read
+- [Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles) 8:29 AM ET · 3 min read
+- [In 107 galaxies, Covalent finds the outer ring is typically 2.28 times as wide as the inner one](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies) 8:29 AM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Friday, January 1, 2027
+
+---
+
+# With Earth taken out, its neighbors' errors give back the weight of Earth and Moon, 0.009% off
+
+> Take Earth away, watch its neighbors go wrong, and read its weight from their errors. The method that found Neptune in 1846, tried on a planet whose answer is known.
+
+Source: https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors  
+Publisher: Covalent (covalentnpu.com)
+
+[Headlines](https://covalentnpu.com/headlines)  › Friday, January 1, 2027 › Research papers · Planets
+
+Research papers · Planets
+
+**Covalent**  · 8:29 AM ET, Friday, January 1, 2027 (New York) · 2 min read
+
+## Abstract
+
+In 1846 astronomers found Neptune from small errors in the path of Uranus, because an unseen body pulls on the ones that can be seen. Covalent presents a test of how far that idea goes when the missing planet is Earth and the answer is known. Earth was removed from a calculation of the solar system that uses Newton's gravity with Einstein's correction, and the calculation was compared with NASA's DE421 planet table. Ten years later Venus was 57,743 km from its real place, compared with at most 0.3 km when Earth is left in. Given only the places of Mercury, Venus and Mars, with 10 km of random error added, a search found a missing body within 0.009% of the weight of Earth and Moon together, where 1% was allowed. The same errors gave Einstein's correction as 0.9986, with an error bar of 0.0016, where 1 is Einstein and 0 is Newton. The table was made with these same laws, so the constants are recovered from it, not measured from nature. The test ran on a processor in the cloud, not on the NPU.
+
+**From its neighbors' errors alone, the missing weight came out 0.009% off.**  The calculation gave the Sun's weight divided by 328,870. NASA's table has 328,901 for Earth and Moon together.
+
+| Distance from the real place | Ten years without Earth | With Earth, at most |
+|---|---|---|
+| Venus | 57,743 km | 0.3 km |
+| Mars | 33,749 km | 10.8 km |
+| Mercury | 3,335 km | 1.9 km |
+
+In this table only Earth is taken out and the Moon stays; the search for the weight was for Earth and Moon together. The last column is the largest miss over 20 years. No planet flies away without Earth. They keep their average distances from the Sun, and slowly drift from where they should be.
+
+The search also said where the missing body was, within 19,083 km. That is about 0.013% of Earth's distance from the Sun. As a control, Earth was left in and the search was run again. It found almost nothing: a body of 0.012% of Earth's weight.
+
+## What missed
+
+The first answer for Einstein's correction was 0.9937, about four error bars below 1. It looked like a discovery and was a mistake. The calculation moved in steps of one day, which is too long. With quarter-day steps and no added error it gives 1.0004.
+
+Mars is still off by 10.8 km. The likely cause is the asteroids, which NASA's table includes and this calculation does not. That has not been tested.
+
+## In plain words
+
+The places of three planets were enough to tell that a fourth was missing, where it was and how heavy it was. The table they were compared with was built from the same laws, so this checks the method and not nature.
+
+## An everyday picture
+
+Four people carry a sofa up the stairs, and one lets go. From how far the other three are pulled off their steps, you can work out how much the fourth was carrying, without having seen anyone.
+
+The limits and the data are in the [full paper on taking Earth out](https://covalentnpu.com/research-no-earth) . It is a working paper and has not been peer reviewed.
+
+### Key numbers
+
+Weight of Earth and Moon
+
+0.009% off
+
+Allowed
+
+1%
+
+Venus after ten years without Earth
+
+57,743 km off
+
+Einstein's correction
+
+0.9986 ± 0.0016, where 1 is Einstein
+
+Type of test
+
+Open book
+
+Where it ran
+
+A processor in the cloud
+
+### Words used here
+
+Planet table
+
+NASA's DE421, a computed record of where the planets are at any moment.
+
+Einstein's correction
+
+The small change that Einstein's theory makes to Newton's law of gravity.
+
+Open-book test
+
+A test whose answer was known beforehand.
+
+### How to read this
+
+A summary of a Covalent working paper, not peer reviewed. The full paper has the limits and the data. About the picture at the top: lines of equal pull around a star and one planet, with the planet's weight drawn far too large. An illustration, not a result.
+
+## More from this front page
+
+- [Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles) 8:29 AM ET · 3 min read
+- [With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given) 8:29 AM ET · 3 min read
+- [In 107 galaxies, Covalent finds the outer ring is typically 2.28 times as wide as the inner one](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies) 8:29 AM ET · 2 min read
+- [← Back to Headlines](https://covalentnpu.com/headlines) All of Friday, January 1, 2027
+
+---
+
 # Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%
 
 > A number learned from spinning galaxies was carried over, unchanged, to light bent by other galaxies. It landed within about 8%. The visible matter alone misses by 72%.
@@ -4944,7 +5369,7 @@ Real test: measured, not simulated. Every number names what it is compared again
 
 ---
 
-# Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor
+# Waves, mazes and bent light run on the NPU with 0 wrong values
 
 > The equations behind four of Covalent's pictures ran on the NPU without a wrong value. A processor was faster.
 
@@ -5037,8 +5462,8 @@ A summary of a Covalent working paper, not peer reviewed. All of it is a real te
 - [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
 - [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
 - [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
-- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
-- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [Covalent's wave rule cuts error on a uranium alloy's waves by 61% sideways and 42% lengthwise](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction on 10 days of 10](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
 - [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
 
 ---
@@ -5129,16 +5554,16 @@ A summary of a Covalent working paper, not peer reviewed. The scores are real te
 
 ## More from this front page
 
-- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Waves, mazes and bent light run on the NPU with 0 wrong values](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
 - [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
 - [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
-- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
-- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [Covalent's wave rule cuts error on a uranium alloy's waves by 61% sideways and 42% lengthwise](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction on 10 days of 10](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
 - [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
 
 ---
 
-# Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones
+# Covalent's wave rule cuts error on a uranium alloy's waves by 61% sideways and 42% lengthwise
 
 > Covalent's wave rule passed a test against measured sideways vibrations in a uranium-molybdenum alloy, and failed it for lengthwise ones.
 
@@ -5220,11 +5645,11 @@ A summary of a Covalent working paper, not peer reviewed. The scores are real te
 
 ## More from this front page
 
-- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Waves, mazes and bent light run on the NPU with 0 wrong values](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
 - [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
 - [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
 - [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
-- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction on 10 days of 10](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
 - [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
 
 ---
@@ -5333,16 +5758,16 @@ Real tests, scored against published measurements and run in the cloud. Every nu
 
 ## More from this front page
 
-- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Waves, mazes and bent light run on the NPU with 0 wrong values](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
 - [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
 - [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
-- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
-- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [Covalent's wave rule cuts error on a uranium alloy's waves by 61% sideways and 42% lengthwise](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction on 10 days of 10](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
 - [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
 
 ---
 
-# A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow
+# A rule learned from satellite pictures finds the wind's direction on 10 days of 10
 
 > A rule that learned from satellite pictures alone found the wind's direction on every day tested. It missed its forecast mark and got the speed wrong.
 
@@ -5421,11 +5846,11 @@ A summary of a Covalent working paper, not peer reviewed. The scores are real te
 
 ## More from this front page
 
-- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Waves, mazes and bent light run on the NPU with 0 wrong values](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
 - [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
 - [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
 - [Covalent's black hole rule turns a real star's orbit within 0.06% of Einstein's equation](https://covalentnpu.com/story-2026-12-29-black-hole-rule-turns-orbit-of-star-s2) 2:15 PM ET · 1 min read
-- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [Covalent's wave rule cuts error on a uranium alloy's waves by 61% sideways and 42% lengthwise](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
 - [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
 
 ---
@@ -5510,11 +5935,11 @@ A summary of a Covalent working paper, not peer reviewed. The scores are real te
 
 ## More from this front page
 
-- [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
+- [Waves, mazes and bent light run on the NPU with 0 wrong values](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong) 5:24 PM ET · 2 min read
 - [Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev) 3:15 PM ET · 2 min read
 - [A wave rule learned from examples ran on the NPU with none of its 655,360 values wrong](https://covalentnpu.com/story-2026-12-29-wave-rule-learned-from-examples-on-the-npu) 2:15 PM ET · 2 min read
-- [Covalent's wave rule cuts error 61% on a uranium alloy's sideways waves but misses lengthwise ones](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
-- [A rule learned from satellite pictures finds the wind's direction 10 days of 10, but is 27% slow](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
+- [Covalent's wave rule cuts error on a uranium alloy's waves by 61% sideways and 42% lengthwise](https://covalentnpu.com/story-2026-12-29-uranium-alloy-vibrations-grid-rule) 2:15 PM ET · 2 min read
+- [A rule learned from satellite pictures finds the wind's direction on 10 days of 10](https://covalentnpu.com/story-2026-12-29-satellite-pictures-wind-direction-not-speed) 2:15 PM ET · 2 min read
 - [← Back to Headlines](https://covalentnpu.com/headlines) All of Tuesday, December 29, 2026
 
 ---

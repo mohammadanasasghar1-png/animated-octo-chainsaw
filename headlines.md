@@ -5,61 +5,79 @@
 Source: https://covalentnpu.com/headlines  
 Publisher: Covalent (covalentnpu.com)
 
-**Thursday, December 31, 2026** Today's front page · times are New York time
+**Friday, January 1, 2027** Today's front page · times are New York time
 
 Covalent solves grid problems on the NPU, the AI chip in new PCs. [What Covalent does →](https://covalentnpu.com/applications) [For investors →](https://covalentnpu.com/investors)
 
-#### Typical miss in predicting bent light, 32 measurements (percent, lower is better)
+#### Lines of equal pull around a star and one planet. The planet's weight is drawn far too large, so that the eye can see it. An illustration.
 
-Gas and stars onlywhat can be seen
+Gold and blue rings around a bright center, pushed out of shape by a small second set of rings on the right
 
-71.9%
+8:29 AM ETResearch papers · Planets
 
-Unseen matter, standard reciperecipe fixed before scoring
+## [With Earth taken out, its neighbors' errors give back the weight of Earth and Moon, 0.009% off](https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors)
 
-31.3%
+Covalent removed Earth from a calculation of the solar system. From the places of Mercury, Venus and Mars alone, the calculation worked out what was missing and how heavy it was. The answer was recovered from NASA's planet table, not measured in the sky.
 
-Unseen matter, second recipechosen after the scores were known
+Every planet tugs on the others. Leave one out, and the rest end up in slightly wrong places. Those errors say how heavy the missing planet is and where it should be.
 
-12.8%
+Baselines: NASA's planet table for the weight and the places; the same calculation with Earth left in, where Venus misses by at most 0.3 km.
 
-One number from galaxy spin (Covalent)nothing refitted
+An open-book test. The table was made with the same laws, so it already holds the answer. Nothing here is new physics.
 
-8.2%
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2027-01-01-earth-removed-and-weighed-by-its-neighbors)
 
-2:50 PM ETReal test · NPU and processor
+**The weight** 0.009% off for Earth and Moon together; 1% was allowed.
 
-## [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
+**Without Earth** Venus ends up 57,743 km from its real place after ten years.
 
-One number was set on the spin of 147 galaxies, then used unchanged on something it had never seen: how other galaxies bend the light passing them. Counting only their gas and stars misses by 71.9%. The law is known science; the new part for Covalent is running it on the NPU, with no wrong values.
+**Einstein's correction** Recovered as 0.9986, where 1 is Einstein and 0 is Newton.
 
-Galaxies pull harder than their visible matter should allow. A rule tuned on one sign of that extra pull, fast spin, also gets the other sign, bent light, about right.
+8:29 AM ETResearch papers · The Sun
 
-Baseline: the pull of the visible gas and stars alone, on the same 32 measurements, which misses by 71.9%.
+### [Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles)
 
-An open-book test: other scientists had already reported this match. Some of the checks missed their marks, and the test does not say what causes the extra pull.
+A satellite 67 degrees to the side saw the same ultraviolet Sun as two on Earth's side, within 0.14% and 0.25%. In visible light its radius came out at 695,980 km, against 696,000 in the textbook.
 
-[Read the full story · 4 min read →](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
+A black hole can weigh as much as the Sun and still be only a few kilometers wide. So measuring size, from more than one side, is a way to tell them apart.
 
-**What held** 8.2% typical miss, against 71.9% for gas and stars alone.
+An open-book test, and a weak one for a small black hole. The ultraviolet size was 1.3% above the textbook, where 1% was allowed.
 
-**Farther out** 8.7% at up to 3 million light-years, against 88.9%.
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles)
 
-**What missed** The lightest galaxies want a number 32% higher; 25% was allowed.
+8:29 AM ETResearch papers · Model race
 
-2:43 PM ETReal test · NPU
+### [With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given)
 
-### [Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
+On 147 galaxies, each predicted without having been seen in training, Covalent's Ripple had a typical miss of 8.33%, against 9.88% for the known formula. The lead is early. The rule also runs on the NPU, with its accuracy kept.
 
-Ten earlier physics and planning tests were run again, and four ran on the NPU for the first time. Nothing differed. The language models showed one fault: now and then the NPU hands back a score from the question before.
+The models were given data and no formula. On galaxies they came about as close as the formula already known.
 
-The NPU does Covalent's arithmetic exactly, and in these fourteen tests it did so the same way both times. In the language models a rare glitch remains. It changed no answers in this test.
+Ripple's lead is 1.55 points, with a range from −1.28 to 4.51, so it could be luck. The models did not help on the other four questions tried.
 
-This shows exact arithmetic, not a better match with nature. No speed gain is claimed. The leftover-score fault is not fixed.
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given)
 
-[Read the full story · 2 min read →](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
+8:29 AM ETResearch papers · Ring galaxies
+
+### [In 107 galaxies, Covalent finds the outer ring is typically 2.28 times as wide as the inner one](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies)
+
+Covalent compared the two rings of 107 real galaxies with six simple ideas for what makes them, with nothing fitted. The closest comes within 0.3 points of the best that any single number could do, and measured spin points to what to follow next.
+
+Real ring galaxies do not share one ratio. So a rule that names one number can't be right for most of them, however close it comes to the middle.
+
+An open-book test: a ratio of about 2.2 was already known. The closest rule is 12.0% off, and the 10% mark was not met; no single number could have met it.
+
+[Read the full story · 2 min read →](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies)
 
 ## Earlier front pages
+
+Thursday, December 31, 2026
+
+Real test · NPU and processor
+
+### [Covalent predicts how galaxies bend light from how they spin, with a typical miss of 8.2%](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)
+
+One number was set on the spin of 147 galaxies, then used unchanged on something it had never seen: how other galaxies bend the light passing them. Counting only their gas and stars misses by 71.9%. The law is known science; the new part for Covalent is running it on the NPU, with no wrong values. [Read the story →](https://covalentnpu.com/story-2026-12-31-galaxy-spin-predicts-bent-light)  [Also that day: Fourteen Covalent tests on the NPU match the processor on all 133 million values, twice →](https://covalentnpu.com/story-2026-12-31-fourteen-tests-on-the-npu-match-the-processor)
 
 Wednesday, December 30, 2026
 
@@ -67,13 +85,13 @@ Real test · NPU
 
 ### [On the NPU, Covalent's Lattice reads a puzzle-game screen 2.4x faster than on the processor](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
 
-Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's. [Read the story →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)
+Covalent's models played 25 public puzzle games that come with no instructions. Lattice read each screen in 2.8 milliseconds on the NPU, against 6.6 on the same PC's processor at its best. Ripple was the better player: 4.2 levels finished on average, against 3.2 for a plain image network. All scores are far below a person's. [Read the story →](https://covalentnpu.com/story-2026-12-30-lattice-reads-puzzle-games-2-4x-faster-on-the-npu)  [Also that day: Covalent rebuilds a missing day of the Sun with 65 to 71% less error than copying the nearest day →](https://covalentnpu.com/story-2026-12-30-missing-day-of-the-sun-rebuilt)
 
 Tuesday, December 29, 2026
 
 Research papers · On the NPU
 
-### [Waves, mazes and bent light run on the NPU with 0 wrong values, but no faster than a processor](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)
+### [Waves, mazes and bent light run on the NPU with 0 wrong values](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)
 
 Covalent ran the equations behind four of its pictures on the NPU and checked every value. All of them matched: 3.3 million wave heights, 3.3 million maze distances and 1.6 million light rays. [Read the story →](https://covalentnpu.com/story-2026-12-29-waves-mazes-bent-light-npu-0-wrong)  [Also that day: Retested on real data, a wave rule's miss on a uranium alloy falls from 8.24 to 0.69 meV →](https://covalentnpu.com/story-2026-12-29-uranium-alloy-retest-8-to-0-7-mev)
 
