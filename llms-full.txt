@@ -3480,7 +3480,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Engineering record
 
-72 dated technical results on models, power grids, batteries and the scheduler. Updated December 29, 2026, 5:22 PM ET
+87 dated technical results on models, power grids, batteries and the scheduler. Updated January 1, 2027, 12:32 AM ET
 
 32 mazes at once
 
@@ -3490,6 +3490,51 @@ Engineering record
 
 The newest tests, newest first, wins and losses
 
+- Dec 31
+
+Physics on the NPUCould unseen matter falling through a galaxy, like a drop hitting the ocean, explain the galaxies that do not fit? No: with a hit, **0 of 8**  land within 10% of their measured speed at a point kept hidden, against 1 of 8 without one; the mark was 5 of 8. Over 116 galaxies the middle miss is 9.4% with a hit and 9.7% without. The ripples ran twice on the NPU, 0 wrong of 1,048,576 values, and a processor did the fitting and scoring. Hidden lumps making ripples in galaxies is known science. Real testMissed
+- Dec 31
+
+Physics on the NPUWas our short galaxy formula cutting a corner? We let the pull spread through space step by step instead, for all 147 galaxies: the speeds come out **1.1% from the formula** , the middle value. So the galaxies that do not fit still do not: 1 of 9 lands within 10% of its measured speed, the same one as before, where the mark was 5 of 9. Two starts on the NPU, 0 wrong of 24,576,000 values checked. An open-book test of known science. Real testMissed
+- Dec 31
+
+Physics on the NPUCan another rule bring galaxy speeds closer than one fixed constant? A miss: the best of them lets the constant change with how tightly the stars are packed, and is **10.7% off**  on 74 galaxies it had not seen, against 11.4% for the fixed constant; the mark was 10%. The leftover has a pattern: among 60 galaxies with more gas than stars, the 20 thinnest are predicted 16.7% too fast. Others have reported it, and the cause is open. The rules ran twice on the NPU, 0 wrong of 66,180,096 values, with no speed gain: 2.35 ms a call, against 1.98 ms on the processor. Real testMissed
+- Dec 31
+
+Physics on the NPUFourteen physics and planning tests on the NPU of an AI PC, two starts each. Ten had run before, among them mazes, water waves and a black hole: **0 wrong of 117,485,056 values**  per start against a processor, and nothing changed since December 29 and 30. Four ran on the NPU for the first time, the star S2, galaxy speeds, raindrops and satellite winds: 0 wrong of 15,455,232. This checks the chip, not nature: gaps between a rule and measurement stay as they were. Real testDone
+- Dec 31
+
+Models on the NPUA fault: now and then the NPU returns a score left over from the question before. In 3,600 question runs per model it happened in **17 with Ripple** , 17 with the first Spanner, 4 with the fixed Spanner and 9 with Lattice. No answer changed. The old value is held below our own program; the cause is still open. Real testDone
+- Dec 31
+
+Physics on the NPUHow strongly isolated galaxies bend light, predicted with the one constant set on galaxy speeds, unchanged. The rule ran on the NPU twice, 0 wrong of 363,264 values, and a processor did the sums and the scoring. Median miss **8.2%**  on 32 public measurements, in the speed the bending implies; the mark was 10%, and gas and stars alone miss by 71.9%. Two marks were missed: the lightest of four galaxy groups wants a constant 32% higher, where 25% was allowed, and the farther points scatter more than their error bars. The constant came from all 147 galaxies; with the one set on 73, the far points are 10.3% off, just past the mark. An open-book test of known science. Real testDone
+- Dec 30
+
+Models on the NPUSpanner answered 10 of 120 test questions differently on the NPU than on the processor of the same PC. After a fix the two agree on **120 of 120** , in three passes, and on 498 of 500 in a wider set; the two left are near ties. No speed win: 2.5 to 2.6 ms a question on the NPU, against 1.18 ms on the processor. Real testDone
+- Dec 30
+
+Models on the NPUARC-AGI-3, 25 public puzzle games that come with no instructions, 183 levels. Every score is low: under 1, where a human player is 100. Ripple finishes **4.2 levels**  on average over three trainings, against 3.2 for a plain image model, 3.5 for a small transformer and 1.7 with no model. It played the same on an NPU as on a processor, 4.8 and 4.9 levels for one training. The mark was to beat a simple color-and-size rule, and it was missed: the rule gets 3.7, too close to call, and leads when each game allows 4,000 moves, 21 against 18 to 20. Real testMissed
+- Dec 30
+
+Models on the NPUReading one game screen, NPU against processor in the same PC, middle of 200 screens. Lattice takes **2.8 ms**  on the NPU, against 6.6 to 7.0 ms at the processor's best setting. Ripple is slower on the NPU, 4.5 ms against 2.8 to 2.9. The two chips pick the same top move on 94 to 97% of screens, and the mark was 98%, so that part missed. Energy was not measured. Real testDone
+- Dec 30
+
+Physics on the NPUThe same pictures of the Sun, rebuilt on an NPU, a graphics chip and a processor in one PC, two runs each. The three agree apart from rounding: the NPU is typically **0.00021**  from a 15-digit answer, in log brightness, against 0.00001 for the other two, and it matches an exact copy of its own arithmetic on all 2,895,872 numbers. The NPU was not faster: 9.6 to 10.0 seconds against 6.1 on the processor. The graphics chip has no clean time, because it paused for heat. Real testDone
+- Dec 30
+
+Physics in the cloudThe size of the Sun, measured on public satellite pictures from seven days in August, server processor. In visible light its radius is **695,980 km** , against 696,000 km in the textbook. From the brightest ring of its ultraviolet glow it came out 1.3% too large, and the mark was 1%, so that part missed: the glow sits above the surface. The camera scale was partly set on the Sun, so this is not a fully independent check. Real testDone
+- Dec 30
+
+Physics in the cloudA missing day of the Sun. One day of ultraviolet pictures is taken out and rebuilt from the days on both sides, server processor. The rebuilt day is **65 to 71% closer**  to the real one than a copy of the nearest day, on 5 of 5 days. Real testDone
+- Dec 29
+
+Physics in the cloudThe outer spin speed of 147 galaxies, public measurements, server processor. Predicted from their gas and stars alone, speeds come out **51.7% too slow** , the middle value, a mystery long known to science. With one constant set on half the galaxies, 74 it had not seen are 11.4% off, against 53.3% without it. The mark was 10%, so this is a narrow miss. An open-book test. Real testMissed
+- Dec 29
+
+Physics in the cloudBalls falling in a crowded water tank, nine lab runs, server processor. The rule makes the crowd **0.9% faster**  than one ball alone; 17.9% was measured. That is 17.0 points off on average, and the mark was 8.9, so it missed. Corrected on December 30: a first version gave 10.6%, but its balls could sit inside each other. In rain at 10 mm an hour that first version changed the speed by only 0.01%; the rain runs have not been repeated. An open-book test. Real testMissed
+- Dec 29
+
+Physics in the cloudThe raindrop miss, tested again with the thickness of air added, server processor. Drops of 0.1 to 1.8 mm are now within **8.7%**  of the measured speeds, and a 1 mm drop is 4.4% too slow, where it was 13.9% too fast. Large drops still miss narrowly: 10.2% off at worst, and the mark was 10%. Real testDone
 - Dec 29
 
 Physics in the cloudThe Sun as a plain ball of gas with its mass and size, against 21 of its measured tones, server processor. Average spacing between tones: **124.8 microhertz** , against 135.3 measured, 7.7% low; the mark was 10%. Every single tone is about 8% low. An open-book test, and the physics is known. Real testDone
