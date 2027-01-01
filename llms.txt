@@ -32,6 +32,7 @@ Every number on the site names its baseline (what it was compared with) and is l
 ## Results and evidence
 
 - [Results](https://covalentnpu.com/results.md): Covalent test results in date order, each against its own baseline.
+- [Our own AI designs beat a transformer on some jobs, by a lot.](https://covalentnpu.com/models.md): Covalent writes its own AI model designs. On four jobs they score far higher than a transformer of similar size, and on long text Ripple reads 4.0x faster on the same NPU. Every score, with its baseline, and the models at work.
 - [Gaps that ordinary causes don't explain.](https://covalentnpu.com/spooky-list.md): Covalent's list of gaps between calculation and measurement. One is still open to all of science: how fast galaxies spin. The Sun's tones and falling raindrops are mostly explained. Each one with its numbers.
 - [The right model depends on the task.](https://covalentnpu.com/benchmarks.md): Every Covalent model's score by task, for accuracy and for speed, next to a transformer of similar size and a simple yardstick. Each score stands next to its yardstick.
 - [Exploring.](https://covalentnpu.com/research.md): Nine short papers testing simple rules against measured data: an alloy, satellite wind, the star S2, galaxies, the Sun, ring galaxies and a solar system without Earth. Every score included.
