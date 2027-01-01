@@ -1,13 +1,13 @@
 # Exploring.
 
-> Five short papers testing simple neighbor rules against measured data and known answers: a uranium alloy, waves, mazes and light on the NPU, a learned wave rule, satellite wind and the star S2. Includes what missed.
+> Nine short papers testing simple rules against measured data: an alloy, satellite wind, the star S2, galaxies, the Sun, ring galaxies and a solar system without Earth. Includes what missed.
 
 Source: https://covalentnpu.com/research  
 Publisher: Covalent (covalentnpu.com)
 
 Research
 
-Five short papers from December 29, 2026. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
+Nine short papers, from December 29, 2026 to January 1, 2027. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
 
 [
 
@@ -35,7 +35,7 @@ Paper 3
 
 ## A rule learned from satellite pictures finds the wind's direction, but not its speed
 
-Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark. Retested against weather balloons: speed is still a miss, 24% too slow.
+Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark. Retested against weather balloons: speed was 24% too slow; the cause was our tracking rule (corrected January 1, 2027).
 
 Ran in the cloud. Data: NOAA GOES-19. **Read paper 3**
 
@@ -59,7 +59,47 @@ Paper 5
 
 Ran on the NPU. Known physics. Not a speed win. **Read paper 5**
 
-](https://covalentnpu.com/research-npu)
+](https://covalentnpu.com/research-npu) [
+
+Paper 6
+
+## Six of our models tried five open questions, and closed none
+
+On galaxy speeds, the chosen model was 9.93% off on 74 unseen galaxies, against 11.40% for the known one-constant formula. That lead could be luck. Missed.
+
+Trained in the cloud. Best galaxy rule also ran on the NPU. Open-book test. **Read paper 6**
+
+](https://covalentnpu.com/research-model-race) [
+
+Paper 7
+
+## Seen from two angles, the Sun has one size, and we find no sign of a black hole inside it
+
+695,980 km in visible light, against 696,000 in the textbook: passed. The ultraviolet edge was 1.3% high, where 1% was allowed: missed.
+
+Ran in the cloud. The rebuilt maps also ran on the NPU. Data: GOES, SDO, STEREO-A. **Read paper 7**
+
+](https://covalentnpu.com/research-sun) [
+
+Paper 8
+
+## With Earth taken out, the other planets' mistakes give its weight back
+
+The weight of Earth and Moon together, found from three neighbors only: 0.009% off the published value, where 1% was allowed. Passed.
+
+Ran in the cloud. Known physics. Open-book test. **Read paper 8**
+
+](https://covalentnpu.com/research-no-earth) [
+
+Paper 9
+
+## No simple rule we tried gives the second ring of a ring galaxy
+
+In 107 real galaxies the outer ring is 2.28 times as wide as the inner one. Every rule we tried is 12 to 21% off for a typical galaxy, where 10% was allowed. Missed.
+
+Ran in the cloud. Open-book test. **Read paper 9**
+
+](https://covalentnpu.com/research-rings)
 
 A spiral of blue and gold cut down the middle, with arms that do not line up across the cut
 

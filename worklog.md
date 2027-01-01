@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Engineering record
 
-87 dated technical results on models, power grids, batteries and the scheduler. Updated January 1, 2027, 12:32 AM ET
+97 dated technical results on models, power grids, batteries and the scheduler. Updated January 1, 2027, 7:13 AM ET
 
 32 mazes at once
 
@@ -17,6 +17,36 @@ Engineering record
 
 The newest tests, newest first, wins and losses
 
+- Jan 1
+
+Physics on the NPURipple's learned rule for galaxy edge speeds, run on the NPU, 147 galaxies each predicted only by models that had not seen it. The typical miss is **8.12%** , against 8.52% for the same models on a processor and 9.88% for the one-constant formula. NPU and processor differ by 0.3% in the middle; the lower miss is rounding, not a better rule. 0 of 5,880 repeat calls changed. Speed is a loss: 3.9 to 5.2 ms per galaxy on the NPU, against 0.9 ms on one processor core. Real testDone
+- Jan 1
+
+Physics in the cloudWhy do some galaxies have two rings? In 107 real ones the outer ring is typically 2.28 times as wide as the inner one. Three simple rules tried, server processor, none passed: sound in a struck block of silver gives **2.27** , but five other elements fit as well; unseen matter falling from rest gives 2.00; a turning pull gives 2.64. Each misses a typical galaxy by 12% or more, and the mark was 10%. Real testMissed
+- Jan 1
+
+ModelsCan a learned rule predict how fast the edge of a galaxy turns, with no formula given? 147 galaxies, each predicted only by models that had not seen it, server processor. Ripple has a middle miss of **8.3%**  and Lattice 8.8%, against 9.9% for the one-constant formula. The lead is too small to rule out luck, so the mark was missed. The same models found no useful rule for falling balls, chip timing or changing chip scores, and on three metals a simple fit by hand did better than the models we picked. Real testMissed
+- Jan 1
+
+Physics in the cloudThe Sun from two angles, 67 degrees apart, server processor. The brightest ring of its ultraviolet glow is the same size from the side as from Earth within **0.14%**  for one satellite and 0.25% for another; the mark was 0.5%. Could a small black hole hide inside? The Sun's 21 measured tones show no sign of one, but they are a weak test: they allow up to 0.03% of the Sun's mass, or 1.5% with the loosest handling of its surface, where published full models allow a millionth. Known physics. Real testDone
+- Dec 31
+
+Physics in the cloudThe Moon's path over 20 years, compared with a NASA planet table, server processor. Our plain gravity rule was 249 km off at most. With Earth's flattening, Einstein's correction and the Moon's own shape added, nothing fitted, it is **1.8 km off** ; the mark was 25. All of it is known physics. Real testDone
+- Dec 31
+
+Physics in the cloudTake Earth out of the solar system and see what the other planets get wrong, server processor. Venus ends 57,743 km from its real place after ten years; with Earth in, it misses by at most 0.3 km. From the misses of Mercury, Venus and Mars alone, the weight of Earth and Moon together came back **0.009% off**  the published one, where the mark was 1%. The same three planets, Mercury most of all, gave Einstein's correction as 0.9986, error bar 0.0016, where 1 is Einstein and 0 is Newton; our first answer, 0.9937, came from time steps that were too long. An open-book test: the planet table we compared with already has both built in. Real testDone
+- Dec 31
+
+Physics in the cloudThe satellite wind that came out too slow: the cause was our own rule, which averaged whole patches of cloud. Following clear cloud features instead gives **91% and 108%**  of balloon speed on nine days in December and nine in April, against 71% and 82% with the old rule, 232 comparisons, server processor. The mark was 85 to 115%. A further check on July days, after the fact, gives 91%. Real testDone
+- Dec 31
+
+Physics in the cloudPulls from atoms further away, tried on a second alloy, iron and palladium, server processor. Two wave branches kept hidden come out **2.4% and 8.6%**  of the highest frequency off, against 31.5% and 28.0% for guessing the average; the mark was 10%. Thin data: four other branches had too few points to count, and two of those were far off. The physics is known. Real testDone
+- Dec 31
+
+Physics in the cloudDo pulls from atoms further away also explain the top vibration of nickel, palladium and thorium, which our one-layer rule had 6 to 12% off? Mostly, but a miss: a second layer gives the right direction for all six gaps and the right size for **4 of 6** , where 5 were needed. This was the second try, server processor. Real testMissed
+- Dec 31
+
+Physics in the cloudDo better published tilts and distances fix the nine galaxies that do not fit? A miss: **1 of 9**  now fits, NGC 24, where the mark was 5. Independent values could be found for five of the nine. Eight stay open. Real testMissed
 - Dec 31
 
 Physics on the NPUCould unseen matter falling through a galaxy, like a drop hitting the ocean, explain the galaxies that do not fit? No: with a hit, **0 of 8**  land within 10% of their measured speed at a point kept hidden, against 1 of 8 without one; the mark was 5 of 8. Over 116 galaxies the middle miss is 9.4% with a hit and 9.7% without. The ripples ran twice on the NPU, 0 wrong of 1,048,576 values, and a processor did the fitting and scoring. Hidden lumps making ripples in galaxies is known science. Real testMissed
@@ -73,7 +103,7 @@ Physics in the cloudTop speed of a falling raindrop with one fixed drag number, 
 ModelsNested brackets, three levels deep, run again on a server processor: 2,000 unseen puzzles, 10 minutes of training. Ripple **49.8%**  right, mean of three runs; Lattice 46.8% and transformer 34.7%, one run each. A rule that ignores the brackets gets 31.4%. December 25 gave 49.1, 47.0 and 35.1%. Real testDone
 - Dec 29
 
-Physics in the cloudThe wind speed miss, tested again against weather balloons, server processor. At the picture's own height it is still a miss: 24% too slow, 169 comparisons. With the air taken about 2 km lower, one number fitted on those nine days and then frozen, nine new days give **97% of balloon speed** , 170 comparisons, against 73% at the old height on the same days. Real testDone
+Physics in the cloudThe wind speed miss, tested again against weather balloons, server processor. At the picture's own height it is still a miss: 24% too slow, 169 comparisons. With the air taken about 2 km lower, one number fitted on those nine days and then frozen, nine new days give **97% of balloon speed** , 170 comparisons, against 73% at the old height on the same days. Correction, December 31: lower air is not the cause. It does not hold in July, and a fault in our own tracking rule explains the gap. Real testDone
 - Dec 29
 
 Physics in the cloudThe lengthwise miss in the uranium-molybdenum alloy, tested again, server processor. A corrected rule, set on part of the data, has a typical error of **0.69 meV**  on 29 measurements it was never shown, against 8.24 before. One other direction is still 3.42 meV off. The physics is known. Real testDone

@@ -145,7 +145,7 @@ A tiny p-value only rules out "no relation at all", and neighboring points are n
 
 ### 4.4 Limits
 
-These runs show that the NPU computes these equations correctly at this size, on one PC, on one day. They say nothing about how well the language models read. The models themselves are a separate test: on 120 questions, Ripple, Ocean and Lattice gave the same answers on the NPU as on a processor, and Spanner gave a different answer on 10, a fault still being fixed. The color, smoothing, glow and background sky were added on a processor. A run with [learned settings](https://covalentnpu.com/research-learned-rule)  is a separate paper.
+These runs show that the NPU computes these equations correctly at this size, on one PC, on one day. They say nothing about how well the language models read. The models themselves are a separate test: on 120 questions, Ripple, Ocean and Lattice gave the same answers on the NPU as on a processor, and Spanner gave a different answer on 10. After a fix on December 30, Spanner gives the same answer as the processor on all 120. The color, smoothing, glow and background sky were added on a processor. A run with [learned settings](https://covalentnpu.com/research-learned-rule)  is a separate paper.
 
 ## 5. The pictures and the film on the home page
 

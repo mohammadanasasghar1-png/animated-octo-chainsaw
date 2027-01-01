@@ -37,6 +37,14 @@ MeasuredGas and stars aloneWith one added constant
 
 Up: speed in km/s. Across: distance from the center, to 131,000 light years. The constant was fitted on other galaxies.
 
+## Six of our models tried this gap. None closed it.
+
+Each one learned its own rule from 73 galaxies, with no formula given. The one chosen in training missed by 9.93% on 74 others, against 11.40% for the one constant. The gain is too small to rule out luck.
+
+Tested again with all 147 galaxies, each one unseen, the best of them missed by 8.33%, against 9.88%. That could be luck too. At most three of the nine galaxies that do not fit came within 10%.
+
+The same six models tried four other open questions and closed none of them. [Read the paper](https://covalentnpu.com/research-model-race) .
+
 Half of a glowing sun made of blue and gold rings, cut down the middle, with rings that line up near the center and not near the edge
 
 Explained

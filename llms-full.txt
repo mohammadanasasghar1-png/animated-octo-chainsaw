@@ -2391,6 +2391,14 @@ MeasuredGas and stars aloneWith one added constant
 
 Up: speed in km/s. Across: distance from the center, to 131,000 light years. The constant was fitted on other galaxies.
 
+## Six of our models tried this gap. None closed it.
+
+Each one learned its own rule from 73 galaxies, with no formula given. The one chosen in training missed by 9.93% on 74 others, against 11.40% for the one constant. The gain is too small to rule out luck.
+
+Tested again with all 147 galaxies, each one unseen, the best of them missed by 8.33%, against 9.88%. That could be luck too. At most three of the nine galaxies that do not fit came within 10%.
+
+The same six models tried four other open questions and closed none of them. [Read the paper](https://covalentnpu.com/research-model-race) .
+
 Half of a glowing sun made of blue and gold rings, cut down the middle, with rings that line up near the center and not near the edge
 
 Explained
@@ -2517,6 +2525,7 @@ The same models on tests where a small number wins.
 | Next letter, WikipediaBits per letter after 30 minutes of training each, one run. | 2.12 | 2.54 | – | – | 2.20 | 2.39the xz file compressor |
 | Next letter, ShakespeareBits per letter, one run each, 0.4 to 0.6 million weights. | 2.26 | 2.23 | 2.30 | – | 2.24 | – |
 | Power flow on a 118-point gridError per grid point, per unit, average of two runs. Every model starts from the straight-line answer and improves it. Standard grid software is far more exact. | 0.024 | 0.029 | 0.028 | 0.025 | 0.028 | 0.033the straight-line answer itself |
+| Speed at the edge of a galaxy147 galaxies, each one unseen, typical miss in %. Average of four trainings, which helps a model and not the constant. With a single training: 9.0, 9.0 and 10.7, against 9.9. No lead is certain. Ran on a processor in the cloud. | 8.33 | 8.84 | 9.19 | – | – | 9.88one constant, the known formula |
 
 Milliseconds per text, lower is better
 
@@ -2576,7 +2585,7 @@ Reading the scores
 
 Where they ran
 
-Questions, reviews, summaries, brackets, lists, recall, Wikipedia and power flow were scored on processors in the cloud. WikiSQL and Shakespeare ran on the AI PC. Speed was timed on the AI PC.
+Questions, reviews, summaries, brackets, lists, recall, Wikipedia, power flow and galaxy speeds were scored on processors in the cloud. WikiSQL and Shakespeare ran on the AI PC. Speed was timed on the AI PC.
 
 The transformer
 
@@ -2584,7 +2593,7 @@ A standard design of similar size, trained from scratch for these tests. Large c
 
 Same answers on the NPU
 
-On 120 questions, Ripple, Lattice and Ocean gave the same answers on the NPU as on a processor. Spanner gave a different answer on 10, a fault still being fixed.
+On 120 questions, Ripple, Lattice and Ocean gave the same answers on the NPU as on a processor. Spanner gave a different answer on 10. After a fix on December 30 it gives the same answer as the processor on all 120, and on 498 of 500 in a wider set. Now and then a score is still left over from the question before, in 4 of 3,600 runs with the fixed Spanner. No answer changed, and the cause is open. On 147 galaxies, Ripple's rule misses by 8.12% on the NPU and 8.52% on the processor; the gap is rounding, and the NPU is 4 to 5.5 times slower there.
 
 Energy for reading
 
@@ -2604,14 +2613,14 @@ A dash means the test has not been run on that model. It is not a zero.
 
 # Exploring.
 
-> Five short papers testing simple neighbor rules against measured data and known answers: a uranium alloy, waves, mazes and light on the NPU, a learned wave rule, satellite wind and the star S2. Includes what missed.
+> Nine short papers testing simple rules against measured data: an alloy, satellite wind, the star S2, galaxies, the Sun, ring galaxies and a solar system without Earth. Includes what missed.
 
 Source: https://covalentnpu.com/research  
 Publisher: Covalent (covalentnpu.com)
 
 Research
 
-Five short papers from December 29, 2026. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
+Nine short papers, from December 29, 2026 to January 1, 2027. In each one, a simple rule about neighbors had to match measured data or a known answer. Some passed, some missed, and both are here.
 
 [
 
@@ -2639,7 +2648,7 @@ Paper 3
 
 ## A rule learned from satellite pictures finds the wind's direction, but not its speed
 
-Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark. Retested against weather balloons: speed is still a miss, 24% too slow.
+Best forecast 30 minutes ahead on 8 of 10 days, where 9 were needed. Missed its mark. Retested against weather balloons: speed was 24% too slow; the cause was our tracking rule (corrected January 1, 2027).
 
 Ran in the cloud. Data: NOAA GOES-19. **Read paper 3**
 
@@ -2663,7 +2672,47 @@ Paper 5
 
 Ran on the NPU. Known physics. Not a speed win. **Read paper 5**
 
-](https://covalentnpu.com/research-npu)
+](https://covalentnpu.com/research-npu) [
+
+Paper 6
+
+## Six of our models tried five open questions, and closed none
+
+On galaxy speeds, the chosen model was 9.93% off on 74 unseen galaxies, against 11.40% for the known one-constant formula. That lead could be luck. Missed.
+
+Trained in the cloud. Best galaxy rule also ran on the NPU. Open-book test. **Read paper 6**
+
+](https://covalentnpu.com/research-model-race) [
+
+Paper 7
+
+## Seen from two angles, the Sun has one size, and we find no sign of a black hole inside it
+
+695,980 km in visible light, against 696,000 in the textbook: passed. The ultraviolet edge was 1.3% high, where 1% was allowed: missed.
+
+Ran in the cloud. The rebuilt maps also ran on the NPU. Data: GOES, SDO, STEREO-A. **Read paper 7**
+
+](https://covalentnpu.com/research-sun) [
+
+Paper 8
+
+## With Earth taken out, the other planets' mistakes give its weight back
+
+The weight of Earth and Moon together, found from three neighbors only: 0.009% off the published value, where 1% was allowed. Passed.
+
+Ran in the cloud. Known physics. Open-book test. **Read paper 8**
+
+](https://covalentnpu.com/research-no-earth) [
+
+Paper 9
+
+## No simple rule we tried gives the second ring of a ring galaxy
+
+In 107 real galaxies the outer ring is 2.28 times as wide as the inner one. Every rule we tried is 12 to 21% off for a typical galaxy, where 10% was allowed. Missed.
+
+Ran in the cloud. Open-book test. **Read paper 9**
+
+](https://covalentnpu.com/research-rings)
 
 A spiral of blue and gold cut down the middle, with arms that do not line up across the cut
 
@@ -3413,7 +3462,7 @@ A tiny p-value only rules out "no relation at all", and neighboring points are n
 
 ### 4.4 Limits
 
-These runs show that the NPU computes these equations correctly at this size, on one PC, on one day. They say nothing about how well the language models read. The models themselves are a separate test: on 120 questions, Ripple, Ocean and Lattice gave the same answers on the NPU as on a processor, and Spanner gave a different answer on 10, a fault still being fixed. The color, smoothing, glow and background sky were added on a processor. A run with [learned settings](https://covalentnpu.com/research-learned-rule)  is a separate paper.
+These runs show that the NPU computes these equations correctly at this size, on one PC, on one day. They say nothing about how well the language models read. The models themselves are a separate test: on 120 questions, Ripple, Ocean and Lattice gave the same answers on the NPU as on a processor, and Spanner gave a different answer on 10. After a fix on December 30, Spanner gives the same answer as the processor on all 120. The color, smoothing, glow and background sky were added on a processor. A run with [learned settings](https://covalentnpu.com/research-learned-rule)  is a separate paper.
 
 ## 5. The pictures and the film on the home page
 
@@ -3437,6 +3486,498 @@ Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnp
 
 - O. James, E. von Tunzelmann, P. Franklin and K. S. Thorne. [Gravitational lensing by spinning black holes in astrophysics, and in the movie Interstellar](https://arxiv.org/abs/1502.03808) . Classical and Quantum Gravity (2015).
 - O. Frohn. d3-celestial, star positions. Copyright (c) 2015, Olaf Frohn. [BSD license](https://covalentnpu.com/media/star-list-license.txt) .
+
+[All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
+
+---
+
+# Six of our models tried five open questions, and closed none
+
+> Working paper: six Covalent models tried to learn a better rule for five open gaps. Galaxy speeds: 9.93% off on 74 unseen galaxies, against 11.40% for one constant. The lead is not certain.
+
+Source: https://covalentnpu.com/research-model-race  
+Publisher: Covalent (covalentnpu.com)
+
+Bands of blue and gold rising from the left and drawing together on the right Computed live in your browser. Tap to start a ripple.
+
+**The rotation of 147 galaxies, laid over one another** The measured speeds of 147 real galaxies, laid over one another. Left is the middle of each galaxy, right is its outer edge, and up is faster. Every galaxy is scaled to its own edge. The color makes one full turn for every 21 curves it passes, so crowded bands mean that many galaxies agree.
+
+[Research](https://covalentnpu.com/research)
+
+Mohammad Asghar, Covalent, New York
+
+January 1, 2027. Working paper, not peer reviewed.
+
+## Abstract
+
+When a calculation and a measurement disagree and no ordinary cause explains it, we write the gap down. Here six of our models each tried to learn a better rule from the data for five such questions. None was matched to a question beforehand. No question was closed. On galaxies, the model chosen in training had a typical miss of 9.93% on 74 galaxies it had never seen, against 11.40% for the known formula with one constant. That gain is too small to rule out luck. On metals the chosen models were 4.3% off, and a simple fit by hand did better, at 3.2%. On the other three questions they found nothing useful. Ripple's galaxy rule then ran on the NPU and kept its accuracy, but it was 4 to 5.5 times slower there than on one processor core.
+
+## 1. Introduction
+
+Our [spooky list](https://covalentnpu.com/spooky-list)  holds gaps between a rule and a measurement that ordinary causes do not explain, and gaps still waiting for a test. A natural question is whether a model that learns its rule from data can find what a formula misses.
+
+Different models may suit different questions. So we did not decide beforehand which model belongs where. Every model got the same data and the same training menu, and the data chose.
+
+## 2. Data and method
+
+**Models.**  Lattice, Ripple, Ocean and three newer designs that we have not described yet. A plain small network, not ours, ran beside them, together with today's best formula and a plain guess.
+
+**Galaxies.**  The measured speed at the outer edge of 147 galaxies [1]. The models saw the pull of each galaxy's gas and stars and a few facts about the galaxy. They were given no formula and no constant.
+
+**Metals.**  The fastest vibration of nickel, palladium and thorium, lengthwise and sideways, six numbers in all [2] [3]. The models learned on made-up crystals only.
+
+**Three smaller questions.**  The speed of a crowd of falling balls, the changing wait times of a graphics chip, and the rare scores that change when a question is run again on the NPU.
+
+**Choosing.**  A model is chosen on training data alone, and then scored once on hidden data. For galaxies we also show every model's hidden score, but choosing by those scores would be choosing by the answers.
+
+**Marks.**  All marks were written before training. The galaxy and metal data are public and were known to us, so this is an open-book test. Training ran on a processor in the cloud.
+
+Six sets of blue and gold rings spreading over the same surface until they meet
+
+Finding
+
+No model closed a gap. On galaxies, the chosen one was 9.93% off, against 11.40% for one constant.
+
+74 galaxies it had never seen. The gain is 1.47 points, with a range from −2.31 to 7.29, so it could be luck.
+
+**The spreading of six wavefronts over one uneven floor.**  Six drips start at six places on the same uneven floor. Each ring spreads until it meets a neighbor. Six models trying the same problem are a little like that. An illustration, not a result.
+
+## 3. Results
+
+### 3.1 Galaxies
+
+In the first race the models learned on 73 galaxies and were scored on 74 others. Lattice was chosen. It missed by 9.93%, inside the 10% mark, against 11.40% for the one constant. The gain is 1.47 points, with a 95% range from −2.31 to 7.29. That range includes zero, so the second mark, a certain gain, was missed.
+
+Then every one of the 147 galaxies was predicted only by models that had not seen it (Figure 1, Table 1). Ripple came out lowest at 8.33%, against 9.88% for the one constant. Here too no model's gain is certain: for Ripple it is 1.55 points, with a range from −1.28 to 4.51. That is a 99.2% range, wider than usual because six models had a try.
+
+**Figure 1.**  Typical miss in the speed at a galaxy's edge, in percent. Lower is better.
+
+### 147 galaxies, each one unseen
+
+Percent, the middle galaxy. Average of four ways to split the data. The control shows that the models did learn something about galaxies.
+
+**Table 1.**  All models on the 147 galaxies. Nine galaxies did not fit the one constant at first. The last column counts how many of them each model brings within 10%.
+
+| Model | Typical miss | One split at a time | Misfits within 10% |
+|---|---|---|---|
+| Ripple | 8.33% | 9.0% | 1 of 9 |
+| Lattice | 8.84% | 9.0% | 1 of 9 |
+| Ocean | 9.19% | 10.7% | 3 of 9 |
+| Plain network | 9.83% | 10.9% | 3 of 9 |
+| One constant | 9.88% | 9.9% | 1 of 9 |
+| Newer design A | 10.36% | 10.4% | 1 of 9 |
+| Newer design B | 10.83% | 11.7% | 3 of 9 |
+| Newer design C | 11.97% | 12.9% | 1 of 9 |
+
+No model fixed the galaxies that do not fit. The mark was five of nine, and the best reached three.
+
+### 3.2 Metals
+
+The models chosen for the three metals were 4.3% off on average, and four of six numbers came within 5%, where five were needed. Our December rule, set from the speed of sound, was 9.3% off. But one layer of springs, fitted by hand to the same points, was 3.2% off with five of six. Looking back, one model, Lattice, was 2.6% off on all six, better than the hand fit. Nothing in the training data had pointed to it, so it does not count. What helps most here is the better starting data, not the learning.
+
+### 3.3 The other three
+
+For the falling balls, the chosen models missed by 5.5 points, where a plain guess misses by 4.2 and a simple rule of ours with one fitted number by 3.0. For the graphics chip, the chosen model missed the next wait by 281 ms, where always guessing the middle value misses by 247 ms. For the changing scores, the chosen model caught 21% of the changes in the fifth of the runs it called riskiest. Chance alone gives 20%.
+
+### 3.4 The galaxy rule on the NPU
+
+Ripple's rule for all 147 galaxies then ran on the NPU of an AI PC (Table 2). This is a separate run from the one in Table 1, so its numbers differ a little. All 606 steps ran on the NPU, and 0 of 5,880 repeated calls gave a different answer.
+
+**Table 2.**  Ripple's galaxy rule on two chips of the same PC.
+
+|  | NPU | One processor core |
+|---|---|---|
+| Typical miss, 147 unseen galaxies | 8.12% | 8.52% |
+| Time per galaxy, in ms | 3.85 to 5.22 | 0.93 to 0.95 |
+
+The speeds from the two chips are 0.31% apart in the middle. The lower miss on the NPU comes from rounding. It is not a better rule.
+
+## 4. Discussion
+
+### 4.1 What was different
+
+We fitted one constant to Ripple's and Lattice's own answers. It came out at 1.05e-10 meters per second squared, 2% above the one fitted to the same galaxies directly. So they came close to the known rule without being told that it exists. We saw this afterwards, and it was not one of the marks. In the first race, the constant in Lattice's answers was 13% low, and that mark was missed.
+
+Averaging four splits helps a model and not the formula. For a single trained model, the fair numbers are 9.0% for Ripple and Lattice, against 9.9%.
+
+In the first race one of the newer designs seemed to fix five of the nine misfits. In the second check it fixed three. A single good score on a small set is easy to mistake for a finding.
+
+### 4.2 Limits
+
+74 or even 147 galaxies cannot settle a gain of one or two points. Nine tank runs, 80 timed calls and a few dozen changed scores are too few to learn much from. A learned rule can also lower a miss without saying why the gap is there. The galaxy gap itself has been known to astronomers for decades and is not our discovery.
+
+## 5. Conclusion
+
+No question is closed, and nothing joins or leaves the spooky list. Learned rules came close to the best known formula for galaxies with no formula given, and may be slightly better. More galaxies are needed to tell.
+
+## Appendix: questions
+
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+
+## References
+
+- F. Lelli, S. S. McGaugh and J. M. Schombert. [SPARC: Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves](https://arxiv.org/abs/1606.09251)  (2016). [Data](https://zenodo.org/records/16284118) .
+- Q. Bian, S. K. Bose and R. C. Shukla. [Phonon Spectra and Thermal Properties of Some fcc Metals Using the Embedded-Atom Method](https://arxiv.org/abs/cond-mat/0609352) . Journal of Physics and Chemistry of Solids (2008). Nickel and palladium measurements were read from its figures.
+- A. González-Manzano, R. Heid and O. De la Peña-Seaman. [Th under pressure: effects of electronic correlation on superconductivity](https://arxiv.org/abs/2612.44899)  (2026). Thorium measurements were read from its figure.
+
+[All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
+
+---
+
+# Seen from two angles, the Sun has one size, and we find no sign of a black hole inside it
+
+> Working paper: the Sun's radius is 695,980 km in visible light, against 696,000 in the textbook, and its ultraviolet size agrees from two angles. No sign of a hidden black hole; the limit is weak.
+
+Source: https://covalentnpu.com/research-sun  
+Publisher: Covalent (covalentnpu.com)
+
+A black disc with blue and gold lines curving out of it, closed near the disc and open farther away Computed live in your browser. Tap to start a ripple.
+
+**The magnetic field of the solar corona during a total eclipse** The Sun's outer glow around the Moon during a total eclipse, as lines of magnetism. Near the disc the lines close on themselves. Farther out they are pulled open. Drawn from a simple magnet. It is an illustration, not a photograph.
+
+[Research](https://covalentnpu.com/research)
+
+Mohammad Asghar, Covalent, New York
+
+January 1, 2027. Working paper, not peer reviewed.
+
+## Abstract
+
+We used public satellite pictures from the week of the August 12, 2026 eclipse to ask two plain questions. How big is the Sun, and could a small black hole be hiding in it? In visible light its radius came out at 695,980 km, against 696,000 in the textbook. A black hole of the same mass would have a radius of 2.95 km. The ultraviolet edge was 1.3% larger than the textbook size and missed our 1% mark, because that light comes from hot gas above the surface. A satellite 67 degrees to the side saw the same ultraviolet size within 0.14% and 0.25%. The Sun's measured tones show no sign of a hidden black hole, but they are a weak test: they leave room for one of up to 0.03% of the Sun's mass, or 1.5% with the loosest method. An earlier version of this limit, 0.02%, was wrong. We also took one day of pictures away and rebuilt it from the days on both sides, with 65 to 71% less error than copying the nearest day.
+
+## 1. Introduction
+
+A black hole and a star of the same mass pull on everything far away in the same way. They also bend distant starlight by the same amount. So weight alone cannot tell them apart. Size can.
+
+A harder question is whether a small black hole could sit at the center of an ordinary star. Others have worked this out with full models of the Sun's life [1]. We tried a simpler test with the Sun's own tones.
+
+## 2. Data and method
+
+**Pictures from Earth's side.**  Ultraviolet pictures from NOAA's GOES-18 and GOES-19 and from NASA's SDO, and visible-light pictures from SDO, for August 9 to 15, 2026.
+
+**Pictures from the side.**  NASA's STEREO-A stood 67 degrees around the Sun from Earth. From there the Moon was 58.8 degrees away from the Sun, so it saw no eclipse at all.
+
+**Size.**  In ultraviolet, the radius of the brightest ring, measured in the same way on every satellite. In visible light, the edge of the disc.
+
+**The missing day.**  One day of ultraviolet pictures is removed and rebuilt from the days before and after. The error is compared with that of copying the nearest day.
+
+**The tones.**  The Sun rings at many pitches. We used 21 of them, measured from the ground over 23 years [2]. We placed a small black hole in a model of the Sun, solved again until pressure and gravity balanced, and asked how large it could be before the tones no longer fit. The outer layer of the model is never exact, so its error was corrected with a published method [3].
+
+**Marks.**  All marks were written before the runs. The textbook size was known, so this is an open-book test.
+
+A flat map of blue and gold contours, with tight rings where the Sun was brightest and darkest
+
+Finding
+
+From 67 degrees to the side, the Sun's ultraviolet size is the same within 0.14% and 0.25%.
+
+Against two satellites on Earth's side, where 0.5% was allowed. All three see it 1.2 to 1.5% above the textbook size, because the glow is higher than the surface.
+
+**The ultraviolet glow of the Sun on August 12, 2026.**  Real data. This is the side of the Sun that faced Earth on the day of the eclipse, unrolled into a flat map from our GOES-19 measurements. North is up. The lines join places of equal brightness, like the lines of height on a map, and the tight rings are its brightest and darkest spots.
+
+## 3. Results
+
+### 3.1 Size
+
+In visible light the Sun has the textbook size within 0.003% (Figure 1). This is not a fully independent check, because the camera's scale was partly set on the Sun. In ultraviolet it looks 1.3% larger, and the mark was 1%, so that part is a miss.
+
+**Figure 1.**  The Sun's radius, in thousands of km.
+
+### One size from every side
+
+Thousands of km, the middle picture. From the side and from Earth the ultraviolet size agrees within 0.14% and 0.25%, where 0.5% was allowed.
+
+With two viewpoints, the height of the glow can be measured directly. It sits 13,600 km above the surface in the middle of 11 picture pairs, which run from 12,800 to 17,600 km. That explains most of the larger ultraviolet size.
+
+### 3.2 A missing day and a missing view
+
+The rebuilt day was closer to the real one than a copy of the nearest day on five of five days (Table 1). With the other satellite and another color the error was 57 to 71% lower. In a second test, Earth's picture was rebuilt from the side view of the same minute. There were 12 pairs of pictures, and we left one out, because part of it was lost in transmission.
+
+**Table 1.**  How much smaller the error is, against a simple copy.
+
+| What was rebuilt | Error against a copy | Tests |
+|---|---|---|
+| One day, from the days on both sides | 65 to 71% lower | better on 5 of 5 days |
+| Earth's view, from the side view | 35 to 52% lower | better on all 11 pairs, 4 dates |
+
+### 3.3 A hidden black hole
+
+With the published correction for the outer layer, the best fit is no black hole at all. The largest one that still fits has 0.03% of the Sun's mass, with a radius of about 0.9 meters. With the loosest correction we tried, the limit grows to 1.5%. That one correction even prefers a black hole of 1.1% of the Sun's mass, by 4.9 error bars. We do not count it as a hint. It needs the Sun's radius to be about 1,600 km different from the model's, far more than the measured size allows, and four of the six corrections we tried prefer no black hole at all. Published models that follow the Sun's whole life still allow one of a millionth of the Sun's mass [1], far below what our test can see.
+
+### 3.4 The same Sun on three chips
+
+The rebuilt maps were computed again on the processor, the graphics chip and the NPU of one AI PC. The NPU matched an exact copy of its own arithmetic on all 2,895,872 numbers, and was typically 0.00021 from a 15-digit answer, in log brightness. It was not faster: 9.6 to 10.0 seconds, against 6.1 on the processor.
+
+## 4. Discussion
+
+### 4.1 What was different
+
+**Two edges.**  Our first comparison between the satellites used the brightest ring on one and the steepest fall in brightness on the others. Those are two different places. This paper uses the brightest ring on all of them. With the steepest fall, STEREO-A agrees with SDO within 0.45%, but is 0.91% from GOES-19 and misses the mark.
+
+**A wrong limit.**  The first version of section 3.3 gave a limit of 0.02% of the Sun's mass. It used a shortcut that made a small black hole look about 30 times stronger in the tones than it is. The limit here comes from solving each case until the forces balance.
+
+**The leftover.**  What the rebuilt day gets wrong does not come back at the same spots on the Sun three days later. It behaves like fresh change each day.
+
+### 4.2 Limits
+
+We also tried to see the Sun bend starlight, and could not. The answer moved from −16 to +39 times Einstein's value with the way the camera's lens was corrected, so it says nothing. The tone test looks at gravity only, in one model of the Sun that is not aged again with the black hole inside. The side view has only four dates.
+
+## 5. Conclusion
+
+The Sun has the size of a star, from both angles. Its tones give no sign of a black hole inside, and cannot rule out a small one. The next step would be a model that follows the Sun's whole life with the black hole in it, as others have done.
+
+## Appendix: data and questions
+
+GOES pictures: [NOAA's open archive](https://noaa-goes19.s3.amazonaws.com/index.html) . STEREO-A and SDO pictures: [Helioviewer](https://helioviewer.org) . Positions: [JPL Horizons](https://ssd.jpl.nasa.gov/horizons) .
+
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+
+## References
+
+- E. P. Bellinger and others. [Solar evolution models with a central black hole](https://arxiv.org/abs/2312.06782)  (2023).
+- A.-M. Broomhall and others. [Definitive Sun-as-a-star p-mode frequencies: 23 years of BiSON observations](https://arxiv.org/abs/0903.5219)  (2009).
+- W. H. Ball and L. Gizon. [A new correction of stellar oscillation frequencies for near-surface effects](https://arxiv.org/abs/1408.0986)  (2014).
+
+[All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
+
+---
+
+# With Earth taken out, the other planets' mistakes give its weight back
+
+> Working paper: remove Earth from the solar system, and the mistakes of Mercury, Venus and Mars give back the weight of Earth and Moon, 0.009% off, and Einstein's correction. Open-book test.
+
+Source: https://covalentnpu.com/research-no-earth  
+Publisher: Covalent (covalentnpu.com)
+
+Blue and gold bands wound into a spiral around a bright center, cut by one thin dark ring Computed live in your browser. Tap to start a ripple.
+
+**The winding of straight lines by the motion of the planets, with Earth's path left empty** Straight lines painted across the solar system, then left to turn at the speed of the planets. The inside runs ahead and the outside falls behind, so the lines wind up. The thin dark ring is Earth's path, left empty. Drawn from the law that sets the length of each planet's year.
+
+[Research](https://covalentnpu.com/research)
+
+Mohammad Asghar, Covalent, New York
+
+January 1, 2027. Working paper, not peer reviewed.
+
+## Abstract
+
+We removed Earth from a calculation of the solar system and watched what the other planets got wrong. Ten years later, Venus was 57,743 km from its real place. With Earth in, it misses by at most 0.3 km. Then we turned the question around. Given only the places of Mercury, Venus and Mars, with 10 km of random error added, the calculation found an unseen body whose weight is within 0.009% of Earth and Moon together. The same mistakes gave back Einstein's correction to gravity as 0.9986, with an error bar of 0.0016, where 1 is Einstein and 0 is Newton. Our first answer, 0.9937, was wrong because our time steps were too long. The planet table we compared with was itself made with these laws, so the constants are recovered from it. They are not measured afresh from nature.
+
+## 1. Introduction
+
+In 1846 Neptune was found from the mistakes in the path of Uranus. Something unseen was pulling on it, and the pull told astronomers where to look.
+
+We wanted to see how far that idea goes with a planet whose answer we know. Take Earth away on purpose, collect the mistakes, and see which constants can be read from them.
+
+## 2. Data and method
+
+**The rule.**  Every body is pulled by every other one, with Newton's gravity and Einstein's correction. The bodies are the Sun, the eight planets, the Moon and Pluto. The rule is written by hand. It is not a trained model.
+
+**The real places.**  NASA's DE421 planet table [1].
+
+**The start.**  August 12, 2026, the moment of the eclipse, then 10 years forward and 10 years back.
+
+**The search.**  Only Mercury, Venus and Mars are given, every 10 days for six years, with 10 km of random error added. The search tries one extra body of any weight, at any place.
+
+**Marks.**  All marks were written before the runs.
+
+Gold and blue rings around a bright center, pushed out of shape by a small second set of rings on the right
+
+Finding
+
+From its neighbors' mistakes alone, the missing weight came out 0.009% off.
+
+Earth and Moon together, against NASA's planet table, where 1% was allowed. An open-book test: the table already holds the answer.
+
+**The hollow that a planet leaves in the pull of its star.**  Lines of equal pull around a star and one planet, turning together. Alone, the star would have perfect rings. The planet opens a small set of its own and bends all the others. The planet's weight is drawn far too large, so that the eye can see it.
+
+## 3. Results
+
+### 3.1 Everything in
+
+With all bodies in, the largest miss over 20 years was 1.9 km for Mercury, 0.3 for Venus, 1.2 for Earth and Moon together, and 10.8 for Mars. The mark was 100 km. Without Einstein's correction, Mercury misses by 6,223 km.
+
+### 3.2 Earth out
+
+Nobody leaves. Followed for 100,000 years each way, the Sun and the other planets keep their average distances to about four digits, with or without Earth (the Moon was left out of this long run). But they drift from their real places (Table 1), and the Moon becomes a planet of its own, with a year of 328 days. Jupiter also ends 76,165 km away, but that mostly shows the Sun itself wobbling differently.
+
+**Table 1.**  Distance from the real place, ten years after Earth is removed. The Moon stays.
+
+| Planet | Without Earth | With Earth, at most |
+|---|---|---|
+| Venus | 57,743 km | 0.3 km |
+| Mars | 33,749 km | 10.8 km |
+| Mercury | 3,335 km | 1.9 km |
+
+The last column is the largest miss over the whole 20 years.
+
+### 3.3 Earth found again
+
+From the three neighbors alone, the missing weight came out as the Sun's divided by 328,870. The table has 328,901 for Earth and Moon together. That is 0.009% off, with an error bar of 0.012%, and the mark was 1%. The place was right within 19,083 km over the six years, about 0.013% of Earth's distance from the Sun.
+
+We then used only the three past years and predicted the next three. The miss was 13.9 km, against 2,559 km for a calculation that does not know about Earth. As a control, we left Earth in and searched again. The best extra body then weighed 0.012% of Earth, close to nothing. At a few badly placed spots the search would have allowed up to 1.5%.
+
+### 3.4 Einstein's correction
+
+The same three planets also carry the correction that Einstein added to Newton's gravity (Figure 1).
+
+**Figure 1.**  How much of Einstein's correction the planets ask for.
+
+### The size of the correction
+
+0 is Newton, 1 is Einstein. From the places of Mercury, Venus and Mars, with 10 km of random error added.
+
+## 4. Discussion
+
+### 4.1 What was different
+
+**The time step.**  Our first answer, 0.9937, lay about four error bars below 1. That looked like a discovery and was not one. With steps of one day, the calculation gives 0.9949 even with no added error. With steps of a quarter day it gives 1.0004.
+
+**The Sun is not a perfect ball.**  With Einstein's correction in, Mercury still missed by 2.0 km. Adding the slight flattening of the Sun cut that to 0.13 km. Fitted from the same mistakes, without added error, the flattening is 1.96e-7, and the table uses 2.0e-7. This was not in our marks. We looked at it afterwards. With 10 km of error added, it cannot be seen.
+
+**The Moon.**  Our plain rule loses the Moon by up to 249 km in 20 years. With Earth's flattening, Einstein's correction between all bodies and the Moon's own shape added, and nothing fitted, the miss is 1.8 km.
+
+**Mars.**  10.8 km are left over. The likely cause is the asteroids, which the table includes and we do not. We have not tested that.
+
+### 4.2 Limits
+
+This is an open-book test. The table was computed with the same laws and fitted to observations, so it already holds the constants that we get back. Nothing here is new physics. It ran on a processor in the cloud and not on the NPU, because these distances need about 12 digits.
+
+## 5. Conclusion
+
+A missing body leaves its weight, its place and the law of gravity written in the mistakes of its neighbors. The mistakes of our own program are written there too, and they have to be removed first.
+
+## Appendix: questions
+
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+
+## References
+
+- W. M. Folkner, J. G. Williams and D. H. Boggs. [The Planetary and Lunar Ephemeris DE 421](https://ipnpr.jpl.nasa.gov/progress_report/42-178/178C.html) . IPN Progress Report (2009).
+
+[All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
+
+---
+
+# No simple rule we tried gives the second ring of a ring galaxy
+
+> Working paper: in 107 real galaxies the outer ring is 2.28 times as wide as the inner one. Silver's two waves, matter fallen from rest and a turning pull were tried. None passed.
+
+Source: https://covalentnpu.com/research-rings  
+Publisher: Covalent (covalentnpu.com)
+
+Many thin blue and gold ovals inside one another, with a glowing center, like an eye Computed live in your browser. Tap to start a ripple.
+
+**The double rings of 107 galaxies, laid over one another** The rings of 107 real galaxies, laid over one another. Each galaxy is sized and turned so that its outer ring has the same length and direction as the rest. The color makes one turn for a fixed number of rings crossed, so crowded bands mean that many galaxies have a ring there.
+
+[Research](https://covalentnpu.com/research)
+
+Mohammad Asghar, Covalent, New York
+
+January 1, 2027. Working paper, not peer reviewed.
+
+## Abstract
+
+Some galaxies have two rings. In 107 of them that we could measure, the outer ring is typically 2.28 times as wide as the inner one. We tried three ideas with nothing fitted: the two waves that run through a block of silver when it is struck, unseen matter that fell in from rest, and the turning pull of a galaxy's middle. Three variants of them were tried as well. None met the mark, a typical miss of at most 10%. Silver gives 2.27, very close to the middle of the real galaxies, but five other elements fit as well and real galaxies do not share one value. So the match says nothing special about silver. Matter that falls from rest does pile up in rings that stay almost still, a known idea, but its traces do not show in 95 galaxies that an earlier study had not used.
+
+## 1. Introduction
+
+Strike a block of metal once, and two waves run out from the blow. The fast one pushes and the slow one shakes sideways. So a single blow leaves two rings, with a fixed ratio between them. We wondered whether two rings in a galaxy could have a similar cause.
+
+A second picture comes from the unseen matter that is thought to surround galaxies. Suppose it once stood still and then began to fall. It would crowd together at certain distances and form rings there. This idea is not ours [2].
+
+## 2. Data and method
+
+**Rings.**  The ARRAKIS catalogue of ringed galaxies [1]. It lists 164 with both an inner and an outer ring, and 107 of them face us well enough to measure.
+
+**Silver.**  The measured speeds of its two waves are 3,650 and 1,610 meters per second. Their ratio is 2.267.
+
+**Fall from rest.**  Our own calculation of matter that stands still and then falls in, one shell after another.
+
+**A turning pull.**  Gas gathers where its orbit keeps step with the turning middle of the galaxy. The places depend on how fast the galaxy spins, and we used measured spin curves [4].
+
+**Variants.**  A thin sheet of silver, the electrons on silver's surface, and a drop that hits the middle of a turning galaxy.
+
+**Marks.**  Written before the runs. That the ratio is usually about 2.2 was known, so this is an open-book test.
+
+Blue and gold stripes, bent where two pale circles cross them, one circle inside the other
+
+Finding
+
+In 107 real galaxies the outer ring is 2.28 times as wide as the inner one.
+
+Silver's two waves give 2.27, but so do five other elements within the same range. No rule met the mark.
+
+**The two waves of a single tap on silver.**  Stripes painted on a block of silver, a moment after one tap at the bright point. The outer circle is the fast push. The inner circle is the slow sideways shake. Their sizes are in silver's own ratio, 2.27 to 1. An illustration: the movement is drawn far too large.
+
+## 3. Results
+
+### 3.1 The ratio of the two rings
+
+The middle value of the 107 galaxies is 2.278, and 95% of redrawn samples give 2.135 to 2.354. But two thirds of the galaxies spread from 1.88 to 2.83 (Figure 1). Because of that spread, no single number can come closer than 11.7% to a typical galaxy, so the 10% mark was out of reach for any of these rules.
+
+**Figure 1.**  Width of the outer ring, with the inner ring as 1.
+
+### Three rules and 107 galaxies
+
+Times the inner ring. The line on the third row holds two thirds of the 107 galaxies.
+
+**Table 1.**  Typical miss in the size of the outer ring.
+
+| Rule | Ratio | Typical miss |
+|---|---|---|
+| Silver, struck once | 2.267 | 12.0% |
+| Fallen from rest | 2.000 | 14.8% |
+| A turning pull, level spin curve | 2.641 | 21.1% |
+| Silver's surface electrons | 1.831 | 19.8% |
+| A thin sheet of silver | 1.804 | 21.0% |
+| A drop hitting the middle | 2.643 | 21.2% |
+| Best possible single number | 2.185 | 11.7% |
+| Rings paired at random |  | 49.7% |
+
+### 3.2 Is silver special?
+
+Not as far as we can tell. We worked out the same ratio for 41 elements from their stiffness. Six of them land inside the 95% range of the real galaxies: vanadium, palladium, silver, tellurium, hafnium and platinum. Silver comes out at 2.16 this way, and not at 2.27. Measured wave speeds were at hand for 17 elements, and among those silver is the only one that fits.
+
+### 3.3 Measured spin curves
+
+For 35 galaxies from a second list, we worked out where a turning pull would put the outer ring. With the speeds as measured it comes out at 2.83 times the inner ring, 24.4% too far. With speeds from the known one-constant formula it is 2.70, 18.7% too far. With the pull of gas and stars alone it is 2.30, only 0.8% off. That could be a hint about the unseen matter. Ordinary causes come first: the two lists hold different galaxies, and only six are in both.
+
+### 3.4 A shadow that runs in place
+
+In our calculation the matter rushes through its rings at about 480 km a second, while the second ring itself creeps outward at 3.5 km a second. It is like a shadow running in place. In silver it is the other way round: the ring runs, and the atoms stay home.
+
+If galaxies have such rings, their spin curves should show bumps at set distances. An earlier study saw them in 32 galaxies [2]. In 95 others the two bumps come out at 1.22 and −0.51 error bars, which chance alone gives 46% of the time. That is a clear no for the nearer bump. For the farther one the test is too weak to tell. A 2023 study had already found no evidence, in 121 of these galaxies [3]. Ours repeats that result.
+
+### 3.5 Hoag's Object
+
+The best known ring galaxy has its ring at 16.3 thousand parsecs [5]. The nearest ring of the fall from rest is at 15.7. That is 3.3% off, but a ring placed at random would come as close 18% of the time.
+
+## 4. Discussion
+
+### 4.1 What was different
+
+Silver landed 0.5% from the middle of the real galaxies. Taken alone, that would look like a finding. Two checks took it away: the same sum for other elements, and the spread among the galaxies themselves.
+
+### 4.2 Limits
+
+How rings are measured matters. Along the long axis only, the middle value is 2.15 and not 2.28. The ring sizes in the catalogue are good to about 2.3%, so the spread between galaxies is real. Matter that starts from rest would fall straight in and not turn, so the turning of real rings has to come from somewhere else. Nothing here ran on the NPU.
+
+## 5. Conclusion
+
+Nothing joins the [spooky list](https://covalentnpu.com/spooky-list) . What is worth following is the difference in section 3.3, between the rings expected from all the pull and the rings expected from gas and stars. It needs galaxies with both rings and a measured spin curve. We have six.
+
+## Appendix: questions
+
+Questions and corrections: [mohammad@covalentnpu.com](mailto:mohammad@covalentnpu.com)  or [masghar@alumni.colgate.edu](mailto:masghar@alumni.colgate.edu) .
+
+## References
+
+- S. Comerón and others. [ARRAKIS: Atlas of Resonance Rings As Known In the S4G](https://arxiv.org/abs/1312.0866)  (2014).
+- W. H. Kinney and P. Sikivie. [Evidence for universal structure in galactic halos](https://arxiv.org/abs/astro-ph/9906049) . Physical Review D (2000).
+- D. Davydov and S. Troitsky. [Testing universal dark-matter caustic rings with galactic rotation curves](https://arxiv.org/abs/2206.10260) . Physics Letters B (2023).
+- F. Lelli, S. S. McGaugh and J. M. Schombert. [SPARC: Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves](https://arxiv.org/abs/1606.09251)  (2016). [Data](https://zenodo.org/records/16284118) .
+- I. Finkelman, A. Moiseev, N. Brosch and I. Katkov. [Hoag's Object: Evidence for Cold Accretion onto an Elliptical Galaxy](https://arxiv.org/abs/1108.3079)  (2011).
 
 [All research](https://covalentnpu.com/research) [See all results](https://covalentnpu.com/results)
 
@@ -3495,7 +4036,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Engineering record
 
-87 dated technical results on models, power grids, batteries and the scheduler. Updated January 1, 2027, 12:32 AM ET
+97 dated technical results on models, power grids, batteries and the scheduler. Updated January 1, 2027, 7:13 AM ET
 
 32 mazes at once
 
@@ -3505,6 +4046,36 @@ Engineering record
 
 The newest tests, newest first, wins and losses
 
+- Jan 1
+
+Physics on the NPURipple's learned rule for galaxy edge speeds, run on the NPU, 147 galaxies each predicted only by models that had not seen it. The typical miss is **8.12%** , against 8.52% for the same models on a processor and 9.88% for the one-constant formula. NPU and processor differ by 0.3% in the middle; the lower miss is rounding, not a better rule. 0 of 5,880 repeat calls changed. Speed is a loss: 3.9 to 5.2 ms per galaxy on the NPU, against 0.9 ms on one processor core. Real testDone
+- Jan 1
+
+Physics in the cloudWhy do some galaxies have two rings? In 107 real ones the outer ring is typically 2.28 times as wide as the inner one. Three simple rules tried, server processor, none passed: sound in a struck block of silver gives **2.27** , but five other elements fit as well; unseen matter falling from rest gives 2.00; a turning pull gives 2.64. Each misses a typical galaxy by 12% or more, and the mark was 10%. Real testMissed
+- Jan 1
+
+ModelsCan a learned rule predict how fast the edge of a galaxy turns, with no formula given? 147 galaxies, each predicted only by models that had not seen it, server processor. Ripple has a middle miss of **8.3%**  and Lattice 8.8%, against 9.9% for the one-constant formula. The lead is too small to rule out luck, so the mark was missed. The same models found no useful rule for falling balls, chip timing or changing chip scores, and on three metals a simple fit by hand did better than the models we picked. Real testMissed
+- Jan 1
+
+Physics in the cloudThe Sun from two angles, 67 degrees apart, server processor. The brightest ring of its ultraviolet glow is the same size from the side as from Earth within **0.14%**  for one satellite and 0.25% for another; the mark was 0.5%. Could a small black hole hide inside? The Sun's 21 measured tones show no sign of one, but they are a weak test: they allow up to 0.03% of the Sun's mass, or 1.5% with the loosest handling of its surface, where published full models allow a millionth. Known physics. Real testDone
+- Dec 31
+
+Physics in the cloudThe Moon's path over 20 years, compared with a NASA planet table, server processor. Our plain gravity rule was 249 km off at most. With Earth's flattening, Einstein's correction and the Moon's own shape added, nothing fitted, it is **1.8 km off** ; the mark was 25. All of it is known physics. Real testDone
+- Dec 31
+
+Physics in the cloudTake Earth out of the solar system and see what the other planets get wrong, server processor. Venus ends 57,743 km from its real place after ten years; with Earth in, it misses by at most 0.3 km. From the misses of Mercury, Venus and Mars alone, the weight of Earth and Moon together came back **0.009% off**  the published one, where the mark was 1%. The same three planets, Mercury most of all, gave Einstein's correction as 0.9986, error bar 0.0016, where 1 is Einstein and 0 is Newton; our first answer, 0.9937, came from time steps that were too long. An open-book test: the planet table we compared with already has both built in. Real testDone
+- Dec 31
+
+Physics in the cloudThe satellite wind that came out too slow: the cause was our own rule, which averaged whole patches of cloud. Following clear cloud features instead gives **91% and 108%**  of balloon speed on nine days in December and nine in April, against 71% and 82% with the old rule, 232 comparisons, server processor. The mark was 85 to 115%. A further check on July days, after the fact, gives 91%. Real testDone
+- Dec 31
+
+Physics in the cloudPulls from atoms further away, tried on a second alloy, iron and palladium, server processor. Two wave branches kept hidden come out **2.4% and 8.6%**  of the highest frequency off, against 31.5% and 28.0% for guessing the average; the mark was 10%. Thin data: four other branches had too few points to count, and two of those were far off. The physics is known. Real testDone
+- Dec 31
+
+Physics in the cloudDo pulls from atoms further away also explain the top vibration of nickel, palladium and thorium, which our one-layer rule had 6 to 12% off? Mostly, but a miss: a second layer gives the right direction for all six gaps and the right size for **4 of 6** , where 5 were needed. This was the second try, server processor. Real testMissed
+- Dec 31
+
+Physics in the cloudDo better published tilts and distances fix the nine galaxies that do not fit? A miss: **1 of 9**  now fits, NGC 24, where the mark was 5. Independent values could be found for five of the nine. Eight stay open. Real testMissed
 - Dec 31
 
 Physics on the NPUCould unseen matter falling through a galaxy, like a drop hitting the ocean, explain the galaxies that do not fit? No: with a hit, **0 of 8**  land within 10% of their measured speed at a point kept hidden, against 1 of 8 without one; the mark was 5 of 8. Over 116 galaxies the middle miss is 9.4% with a hit and 9.7% without. The ripples ran twice on the NPU, 0 wrong of 1,048,576 values, and a processor did the fitting and scoring. Hidden lumps making ripples in galaxies is known science. Real testMissed
@@ -3561,7 +4132,7 @@ Physics in the cloudTop speed of a falling raindrop with one fixed drag number, 
 ModelsNested brackets, three levels deep, run again on a server processor: 2,000 unseen puzzles, 10 minutes of training. Ripple **49.8%**  right, mean of three runs; Lattice 46.8% and transformer 34.7%, one run each. A rule that ignores the brackets gets 31.4%. December 25 gave 49.1, 47.0 and 35.1%. Real testDone
 - Dec 29
 
-Physics in the cloudThe wind speed miss, tested again against weather balloons, server processor. At the picture's own height it is still a miss: 24% too slow, 169 comparisons. With the air taken about 2 km lower, one number fitted on those nine days and then frozen, nine new days give **97% of balloon speed** , 170 comparisons, against 73% at the old height on the same days. Real testDone
+Physics in the cloudThe wind speed miss, tested again against weather balloons, server processor. At the picture's own height it is still a miss: 24% too slow, 169 comparisons. With the air taken about 2 km lower, one number fitted on those nine days and then frozen, nine new days give **97% of balloon speed** , 170 comparisons, against 73% at the old height on the same days. Correction, December 31: lower air is not the cause. It does not hold in July, and a fault in our own tracking rule explains the gap. Real testDone
 - Dec 29
 
 Physics in the cloudThe lengthwise miss in the uranium-molybdenum alloy, tested again, server processor. A corrected rule, set on part of the data, has a typical error of **0.69 meV**  on 29 measurements it was never shown, against 8.24 before. One other direction is still 3.42 meV off. The physics is known. Real testDone
@@ -4082,6 +4653,8 @@ Ten of the tests had run on the NPU before, among them mazes, water waves, a bla
 | Outer speed of 74 galaxies, typical miss | 11.7% | 53.3%, gas and stars only |
 | Top speed of a 1 mm raindrop | 4.4% too slow | 13.9% too fast, one fixed drag |
 | Wind speed from satellite pictures, as a share of what balloons measured (170 comparisons) | 0.967, taken a level lower | 0.726, at the picture's height |
+
+**Correction, January 1, 2027.**  The 0.967 in the wind row took the air lower than the picture's height, and that shift did not hold on other days. The slow speed came from our own tracking rule. [The corrected paper](https://covalentnpu.com/research-satellite) .
 
 The NPU follows the same rule with the same numbers, so matching scores are what should happen. The gaps with nature stay as they were.
 
@@ -4687,6 +5260,8 @@ The first rule left out the pull of atoms further away, and it missed on lengthw
 It is not a clean sweep. Each direction was then left out in turn, with a new fit each time. Four of the other five came out between 0.75 and 1.49 meV. The sideways waves did not: predicted from the other directions, they are off by 3.42 meV, worse than always guessing the average (2.25), and worse than the first rule (1.86).
 
 ## The wind: still a miss, with a likely cause
+
+**Correction, January 1, 2027.**  The wind explanation in this story is wrong. Lower air is not the cause of the slow speed; our own tracking rule is. [The corrected paper](https://covalentnpu.com/research-satellite) .
 
 The first test compared the learned wind with winds NOAA works out from the same pictures. The retest used weather balloons, which measure the wind directly. Over 169 comparisons on nine days, the learned speed is 24% too slow, still a miss.
 

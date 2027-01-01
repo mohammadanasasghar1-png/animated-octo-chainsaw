@@ -38,6 +38,7 @@ The same models on tests where a small number wins.
 | Next letter, WikipediaBits per letter after 30 minutes of training each, one run. | 2.12 | 2.54 | – | – | 2.20 | 2.39the xz file compressor |
 | Next letter, ShakespeareBits per letter, one run each, 0.4 to 0.6 million weights. | 2.26 | 2.23 | 2.30 | – | 2.24 | – |
 | Power flow on a 118-point gridError per grid point, per unit, average of two runs. Every model starts from the straight-line answer and improves it. Standard grid software is far more exact. | 0.024 | 0.029 | 0.028 | 0.025 | 0.028 | 0.033the straight-line answer itself |
+| Speed at the edge of a galaxy147 galaxies, each one unseen, typical miss in %. Average of four trainings, which helps a model and not the constant. With a single training: 9.0, 9.0 and 10.7, against 9.9. No lead is certain. Ran on a processor in the cloud. | 8.33 | 8.84 | 9.19 | – | – | 9.88one constant, the known formula |
 
 Milliseconds per text, lower is better
 
@@ -97,7 +98,7 @@ Reading the scores
 
 Where they ran
 
-Questions, reviews, summaries, brackets, lists, recall, Wikipedia and power flow were scored on processors in the cloud. WikiSQL and Shakespeare ran on the AI PC. Speed was timed on the AI PC.
+Questions, reviews, summaries, brackets, lists, recall, Wikipedia, power flow and galaxy speeds were scored on processors in the cloud. WikiSQL and Shakespeare ran on the AI PC. Speed was timed on the AI PC.
 
 The transformer
 
@@ -105,7 +106,7 @@ A standard design of similar size, trained from scratch for these tests. Large c
 
 Same answers on the NPU
 
-On 120 questions, Ripple, Lattice and Ocean gave the same answers on the NPU as on a processor. Spanner gave a different answer on 10, a fault still being fixed.
+On 120 questions, Ripple, Lattice and Ocean gave the same answers on the NPU as on a processor. Spanner gave a different answer on 10. After a fix on December 30 it gives the same answer as the processor on all 120, and on 498 of 500 in a wider set. Now and then a score is still left over from the question before, in 4 of 3,600 runs with the fixed Spanner. No answer changed, and the cause is open. On 147 galaxies, Ripple's rule misses by 8.12% on the NPU and 8.52% on the processor; the gap is rounding, and the NPU is 4 to 5.5 times slower there.
 
 Energy for reading
 

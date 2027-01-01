@@ -30,6 +30,8 @@ It is not a clean sweep. Each direction was then left out in turn, with a new fi
 
 ## The wind: still a miss, with a likely cause
 
+**Correction, January 1, 2027.**  The wind explanation in this story is wrong. Lower air is not the cause of the slow speed; our own tracking rule is. [The corrected paper](https://covalentnpu.com/research-satellite) .
+
 The first test compared the learned wind with winds NOAA works out from the same pictures. The retest used weather balloons, which measure the wind directly. Over 169 comparisons on nine days, the learned speed is 24% too slow, still a miss.
 
 The likely reason is height. Taking the air about 2 km lower than the picture's height label, a number fitted on those nine days, was then tested on nine new days. The speed is within 4% at the middle of 170 comparisons, and within 20% on 7 of 9 days.

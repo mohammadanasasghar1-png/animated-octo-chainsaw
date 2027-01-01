@@ -28,6 +28,8 @@ Ten of the tests had run on the NPU before, among them mazes, water waves, a bla
 | Top speed of a 1 mm raindrop | 4.4% too slow | 13.9% too fast, one fixed drag |
 | Wind speed from satellite pictures, as a share of what balloons measured (170 comparisons) | 0.967, taken a level lower | 0.726, at the picture's height |
 
+**Correction, January 1, 2027.**  The 0.967 in the wind row took the air lower than the picture's height, and that shift did not hold on other days. The slow speed came from our own tracking rule. [The corrected paper](https://covalentnpu.com/research-satellite) .
+
 The NPU follows the same rule with the same numbers, so matching scores are what should happen. The gaps with nature stay as they were.
 
 ## The fault
