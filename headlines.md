@@ -33,6 +33,36 @@ An open-book test. The table was made with the same laws, so it already holds th
 
 **Einstein's correction** Recovered as 0.9986, where 1 is Einstein and 0 is Newton.
 
+9:43 AM ETReal test · one AI PC
+
+### [Trained on one AI PC, Covalent's Wire Ripple makes 34% less grid error than a transformer](https://covalentnpu.com/story-2027-01-01-wire-ripple-34-percent-less-grid-error)
+
+After the same 20 minutes of training on the same machine, Wire Ripple left 1.86 megawatts of unexplained power per substation on a 118-bus test grid, against 2.84 for a transformer. On the NPU its lead is 22%.
+
+#### Error per substation, 118-bus grid, nothing out of service (MW-equivalent, lower is better; trained 20 minutes each on one AI PC, 2 runs)
+
+Wire Ripple (Covalent)follows the real power lines
+
+1.86
+
+Ripple (Covalent)grid laid out in one row
+
+2.25
+
+Transformersame 20 minutes
+
+2.84
+
+Straight-line modelthe starting point for all
+
+3.33
+
+Before a grid operator moves power, software must work out the voltage at every substation. Given the same practice time on an ordinary AI PC, Covalent's design made about a third less error than a transformer.
+
+Equal time, not equal steps: the transformer completed 3 to 5 times fewer training steps. This is a win over a transformer, not the best score on the benchmark: a newer published model, GENCO, reports 0.27 on this grid. The NPU was slower than the processor here.
+
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2027-01-01-wire-ripple-34-percent-less-grid-error)
+
 8:29 AM ETResearch papers · The Sun
 
 ### [Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles)

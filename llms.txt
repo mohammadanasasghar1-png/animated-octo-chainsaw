@@ -51,6 +51,7 @@ Every number on the site names its baseline (what it was compared with) and is l
 
 ## Articles
 
+- [Trained on one AI PC, Covalent's Wire Ripple makes 34% less grid error than a transformer](https://covalentnpu.com/story-2027-01-01-wire-ripple-34-percent-less-grid-error.md): Trained and scored on a single AI PC, Covalent's Wire Ripple made 34% less error than a transformer on a public power-flow benchmark, and kept a 22% lead when the models ran on the NPU.
 - [In 107 galaxies, Covalent finds the outer ring is typically 2.28 times as wide as the inner one](https://covalentnpu.com/story-2027-01-01-two-rings-of-107-galaxies.md): Some galaxies wear two rings. Covalent measured how far apart they sit in 107 galaxies, and tried a struck block of metal, matter falling from rest and a turning pull as causes.
 - [Seen from two angles, the Sun keeps one size, with no sign of a black hole inside it](https://covalentnpu.com/story-2027-01-01-sun-one-size-from-two-angles.md): Public satellite pictures from the week of the August 2026 eclipse, two plain questions: how big is the Sun, and could something be hiding in it?
 - [With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula](https://covalentnpu.com/story-2027-01-01-galaxy-speeds-with-no-formula-given.md): Models that were never told a formula exists worked out how fast galaxies turn, from data alone. It was one of five open questions they were given.
