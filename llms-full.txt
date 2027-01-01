@@ -4150,7 +4150,7 @@ Silver landed 0.5% from the middle of the real galaxies. Taken alone, that would
 
 ### 4.2 Limits
 
-How rings are measured matters. Along the long axis only, the middle value is 2.15 and not 2.28. The ring sizes in the catalogue are good to about 2.3%, so the spread between galaxies is real. Matter that starts from rest would fall straight in and not turn, so the turning of real rings has to come from somewhere else. Nothing here ran on the NPU.
+How rings are measured matters. Along the long axis only, the middle value is 2.15 and not 2.28. The ring sizes in the catalogue are good to about 2.3%, so the spread between galaxies is real. Matter that starts from rest would fall straight in and not turn, so the turning of real rings has to come from somewhere else. A small version of the turning pull ran on the NPU on January 1. Clouds of gas formed an outer ring in 9 of 9 cases, against 0 of 3 when the pull stood still, and two fresh starts gave the same 9,216,000 values. Rings made this way are known science. No inner ring formed, so that test missed its mark and says nothing about the 2.28. With no pull at all, the clouds also drifted 1.63% at the strongest drag, over our 1% limit. Everything else in this paper ran in the cloud.
 
 ## 5. Conclusion
 
