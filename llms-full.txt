@@ -2411,6 +2411,20 @@ The small rest is a known effect of [the boiling surface](https://arxiv.org/abs/
 
 Ran in the cloud. The measured tones were known beforehand. Measurements: BiSON, 2009. The standard Sun is Model S, by Christensen-Dalsgaard and others, 1996 ([the file we used](https://github.com/warrickball/tomso) ).
 
+Explained
+
+## The wind we read from satellite pictures was 24% too slow. The cause was our own tracking rule.
+
+Our old rule learned one motion for a whole patch of picture. Following small, clear features instead gives 91% and 108% of the balloon speed on two sets of nine days, where the old rule gave 71% and 82%.
+
+We had written that the moving air probably sits about 2 km lower than the picture suggests. **That was wrong.**  In July, the humidity measured by each balloon put the layer that lights the picture at the picture's own height.
+
+Measured against weather balloons: 128 comparisons on December 9 to 17 and 104 on April 9 to 17, 2026. The marks were written before the test.
+
+Left over: 9% slow in December, 8% fast in April. Only places with a clear feature to follow can be measured.
+
+Ran in the cloud, not on the NPU.
+
 Five dark glassy drops, from small and round to large and flat, with blue and gold air bending around them
 
 Nearly explained
@@ -2435,9 +2449,8 @@ These move up to the spooky list if a test rules the likely cause out.
 
 | Gap | Measured against | Likely cause | What would settle it |
 |---|---|---|---|
-| Wind from satellite picturesLearned speed 24% too slow. | Weather balloons, 169 comparisons | The air that moves sits lower than the picture suggests. Taking it about 2 km lower gave 3% too slow on nine new days | The same height in another season |
-| Fastest vibration of nickel, palladium and thoriumOur grid is 6% to 12% off. | Published measurements | Pull from atoms further away | Fit that pull on some directions, then predict the rest |
-| Nine galaxies that don't fit the one constant11% to 27% off at the outer edge, out of 74. | SPARC | Gas that does not circle smoothly, warped disks, or error bars that are too small | Each galaxy's published gas map |
+| Fastest vibration of nickel, palladium and thoriumOur grid is 6% to 12% off. | Published measurements | Pull from the second layer of atoms. It gives the right direction for all six numbers and the right size for four of six; our mark was five | The sound speed and the vibrations measured on the same sample |
+| Eight galaxies that don't fit the one constant10% to 27% off at the outer edge, out of 74. | SPARC | Of the nine we began with, one fits once its published tilt is used. Disturbed gas is no more common in the others than in galaxies that fit | Independent distances and tilts for the four that have none |
 | The ring in the black hole photo4% to 12% smaller than we predict. | One photo, six comparisons | Chance: that is 0.4 to 1.3 error bars, too small to call | A sharper photo |
 
 The rules
@@ -3093,6 +3106,8 @@ An hour ahead, the forecast went badly wrong on December 19 and 20, with errors 
 NOAA works out its winds from the same pictures, so this is not a fully independent check. Ten winter days and one region are a small sample. The rule is not a weather forecast to rely on, and it has not run on the NPU.
 
 ## 5. Retest of the speed
+
+**Correction, January 1, 2027.**  The reason given below is wrong. We suggested that the moving air sits about 2 km lower than the picture's height label. A new test ruled that out: with the humidity measured by each balloon in July, the layer that lights the picture sits at the picture's own height, and the 2 km shift fails in July (4 of 9 days within 20%) and in April (5 of 9). The cause was our tracking rule, which learns one motion for a whole patch of picture. Following small, clear features at the picture's own height gives 0.91 of the balloon speed on December 9 to 17 (old rule 0.71, 128 comparisons) and 1.08 on April 9 to 17 (old rule 0.82, 104 comparisons). Both marks, written beforehand, were met. This test ran in the cloud, not on the NPU.
 
 This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
 

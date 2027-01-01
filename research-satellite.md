@@ -83,6 +83,8 @@ NOAA works out its winds from the same pictures, so this is not a fully independ
 
 ## 5. Retest of the speed
 
+**Correction, January 1, 2027.**  The reason given below is wrong. We suggested that the moving air sits about 2 km lower than the picture's height label. A new test ruled that out: with the humidity measured by each balloon in July, the layer that lights the picture sits at the picture's own height, and the 2 km shift fails in July (4 of 9 days within 20%) and in April (5 of 9). The cause was our tracking rule, which learns one motion for a whole patch of picture. Following small, clear features at the picture's own height gives 0.91 of the balloon speed on December 9 to 17 (old rule 0.71, 128 comparisons) and 1.08 on April 9 to 17 (old rule 0.82, 104 comparisons). Both marks, written beforehand, were met. This test ran in the cloud, not on the NPU.
+
 This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
 
 The first test compared the learned wind with winds NOAA works out from the same pictures. The retest used weather balloons [2], which measure the wind directly. Over 169 comparisons on nine days, the learned speed is 24% too slow, still a miss.
