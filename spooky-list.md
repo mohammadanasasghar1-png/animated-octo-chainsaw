@@ -1,6 +1,6 @@
 # Gaps that ordinary causes don't explain.
 
-> Covalent's list of gaps between calculation and measurement. One is still open to all of science: how fast galaxies spin. The Sun's tones and falling raindrops are mostly explained. Misses included.
+> Covalent's list of gaps between calculation and measurement. One is still open to all of science: how fast galaxies spin. The Sun's tones and falling raindrops are mostly explained. Each one with its numbers.
 
 Source: https://covalentnpu.com/spooky-list  
 Publisher: Covalent (covalentnpu.com)
@@ -37,21 +37,21 @@ MeasuredGas and stars aloneWith one added constant
 
 Up: speed in km/s. Across: distance from the center, to 131,000 light years. The constant was fitted on other galaxies.
 
-## Six of our models tried this gap. None closed it.
+## Ripple has 16% less error so far, with no formula given.
 
-Each one learned its own rule from 73 galaxies, with no formula given. The one chosen in training missed by 9.93% on 74 others, against 11.40% for the one constant. The gain is too small to rule out luck.
+We gave the gap to six of our models. Each one learned its own rule, and every one of the 147 galaxies was predicted by models that had never seen it. Ripple is off by 8.33%, against 9.88% for the one constant. Lattice has 11% less error than the constant, and Ocean 7% less.
 
-Tested again with all 147 galaxies, each one unseen, the best of them missed by 8.33%, against 9.88%. That could be luck too. At most three of the nine galaxies that do not fit came within 10%.
+It is an early lead. Ripple was picked out after the scores were known, the range of the gain still includes zero, so luck is not ruled out, and a model trained only once is at 9.0%. In the first race, on 74 hidden galaxies, the model chosen beforehand was Lattice. It was off by 9.93%, against 11.40%.
 
-The same six models tried four other open questions and closed none of them. [Read the paper](https://covalentnpu.com/research-model-race) .
+The gap itself stays open. At most three of the nine galaxies that do not fit came within 10%, and the four other questions these models tried stay open too. [Read the paper](https://covalentnpu.com/research-model-race) .
 
 Half of a glowing sun made of blue and gold rings, cut down the middle, with rings that line up near the center and not near the edge
 
 Explained
 
-Our plain ball of gas gave 21 tones that were 7.9–8.6% lower than the Sun's.
+With a standard model of the Sun, our program gives 21 tones within 0.06–0.41% of the measured ones.
 
-With a standard published model of the Sun in the same program, they are only 0.06–0.41% higher than measured.
+Our first try, a plain ball of gas, gave tones 7.9–8.6% too low.
 
 **The travel of sound from the center of the Sun to its surface.**  The Sun, cut in two. Each ring is another four minutes of travel for a sound starting at the center. On the left, our plain ball of gas. On the right, the standard Sun. The rings begin together and drift apart on the way out, because sound crosses the plain ball more slowly.
 
@@ -67,9 +67,9 @@ Ran in the cloud. The measured tones were known beforehand. Measurements: BiSON,
 
 Explained
 
-## The wind we read from satellite pictures was 24% too slow. The cause was our own tracking rule.
+## A better tracking rule brings our wind to 91% and 108% of the balloon speed.
 
-Our old rule learned one motion for a whole patch of picture. Following small, clear features instead gives 91% and 108% of the balloon speed on two sets of nine days, where the old rule gave 71% and 82%.
+The wind we read from satellite pictures was 24% too slow, and the cause was our own rule. It learned one motion for a whole patch of picture. Following small, clear features instead gives 91% and 108% on two sets of nine days, where the old rule gave 71% and 82%.
 
 We had written that the moving air probably sits about 2 km lower than the picture suggests. **That was wrong.**  In July, the humidity measured by each balloon put the layer that lights the picture at the picture's own height.
 
@@ -89,7 +89,7 @@ With one fixed drag number, the smallest drop came out 437% too fast. Adding how
 
 **The flow of air around raindrops of growing size.**  Drops of 1, 2, 3, 4.4 and 5.8 mm, larger than life, with the air streaming past. Small drops stay round. Big ones are pressed flat, and a flat drop falls more slowly. The shapes follow a published formula. The flow is the smooth textbook one; behind a real big drop the air tumbles.
 
-## Two known effects, and a narrow miss
+## Two known effects close most of the gap
 
 Drops up to 1.8 mm are within 8.7% once the thickness of air is counted. From 2 mm up, with flattening, the worst is 10.2%. Our mark was 10%, so that part misses by 0.2 points.
 

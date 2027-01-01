@@ -212,7 +212,7 @@ A multiple means nothing without the thing it is measured against.
 - **Real test** Ran on the chip or CPU, and was measured
 - **Illustration** Shows the rule, not a recorded run
 - **Analogy** A mapping, not yet tested
-- **Losses shown** Where the baseline is stronger, the pages say so
+- **Baselines shown** Where the baseline is stronger, the pages say so
 
 ## The full case, in one deck
 

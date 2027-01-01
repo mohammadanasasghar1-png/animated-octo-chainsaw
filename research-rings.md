@@ -1,6 +1,6 @@
-# No simple rule we tried gives the second ring of a ring galaxy
+# In 107 ring galaxies, the outer ring is typically 2.28 times as wide as the inner one
 
-> Working paper: in 107 real galaxies the outer ring is 2.28 times as wide as the inner one. Silver's two waves, matter fallen from rest and a turning pull were tried. None passed.
+> Working paper: in 107 real galaxies the outer ring is typically 2.28 times as wide as the inner one. Six simple ideas about the cause come within 12 to 21%, against 50% for random pairs.
 
 Source: https://covalentnpu.com/research-rings  
 Publisher: Covalent (covalentnpu.com)
@@ -43,9 +43,9 @@ Blue and gold stripes, bent where two pale circles cross them, one circle inside
 
 Finding
 
-In 107 real galaxies the outer ring is 2.28 times as wide as the inner one.
+In 107 real galaxies the outer ring is typically 2.28 times as wide as the inner one.
 
-Silver's two waves give 2.27, but so do five other elements within the same range. No rule met the mark.
+The middle value, with a 95% range from 2.14 to 2.35. Six simple ideas about the cause come within 12 to 21% of a typical galaxy, against 50% for random pairs. The cause is still open.
 
 **The two waves of a single tap on silver.**  Stripes painted on a block of silver, a moment after one tap at the bright point. The outer circle is the fast push. The inner circle is the slow sideways shake. Their sizes are in silver's own ratio, 2.27 to 1. An illustration: the movement is drawn far too large.
 

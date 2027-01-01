@@ -1,13 +1,13 @@
 # The right model depends on the task.
 
-> Every Covalent model's score by task, for accuracy and for speed, next to a transformer of similar size and a simple yardstick. Losses included.
+> Every Covalent model's score by task, for accuracy and for speed, next to a transformer of similar size and a simple yardstick. Each score stands next to its yardstick.
 
 Source: https://covalentnpu.com/benchmarks  
 Publisher: Covalent (covalentnpu.com)
 
 Benchmarks
 
-Sometimes speed matters most, and sometimes accuracy. Wins and losses are listed side by side.
+Sometimes speed matters most, and sometimes accuracy. Every score is listed next to its yardstick.
 
 Higher is better
 

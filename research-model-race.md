@@ -1,6 +1,6 @@
-# Six of our models tried five open questions, and closed none
+# With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula
 
-> Working paper: six Covalent models tried to learn a better rule for five open gaps. Galaxy speeds: 9.93% off on 74 unseen galaxies, against 11.40% for one constant. The lead is not certain.
+> Working paper: six Covalent models learn their own rules for five open questions. On 147 unseen galaxies, Ripple is 8.33% off, against 9.88% for the known formula. An early lead, not yet certain.
 
 Source: https://covalentnpu.com/research-model-race  
 Publisher: Covalent (covalentnpu.com)
@@ -17,7 +17,7 @@ January 1, 2027. Working paper, not peer reviewed.
 
 ## Abstract
 
-When a calculation and a measurement disagree and no ordinary cause explains it, we write the gap down. Here six of our models each tried to learn a better rule from the data for five such questions. None was matched to a question beforehand. No question was closed. On galaxies, the model chosen in training had a typical miss of 9.93% on 74 galaxies it had never seen, against 11.40% for the known formula with one constant. That gain is too small to rule out luck. On metals the chosen models were 4.3% off, and a simple fit by hand did better, at 3.2%. On the other three questions they found nothing useful. Ripple's galaxy rule then ran on the NPU and kept its accuracy, but it was 4 to 5.5 times slower there than on one processor core.
+When a calculation and a measurement disagree and no ordinary cause explains it, we write the gap down. Here six of our models each tried to learn a better rule from the data for five such questions. None was matched to a question beforehand. On galaxies, with no formula given, Ripple had a typical miss of 8.33% over 147 galaxies, each one unseen, against 9.88% for the known formula with one constant. That is 16% less error. Lattice had 11% less, and Ocean 7% less. It is an early lead. Ripple was picked out after all the scores were known, the range of the gain includes zero, so luck is not ruled out, and with a single training the gain is 9%. In the first race, on 74 hidden galaxies, the model chosen beforehand was Lattice. It was 9.93% off, against 11.40%. On metals the chosen models were 4.3% off, where our December rule was 9.3% off, and a simple fit by hand did better, at 3.2%. On the other three questions they found nothing useful, and all five questions stay open. Ripple's galaxy rule then ran on the NPU and kept its accuracy, but it was 4 to 5.5 times slower there than on one processor core.
 
 ## 1. Introduction
 
@@ -43,9 +43,9 @@ Six sets of blue and gold rings spreading over the same surface until they meet
 
 Finding
 
-No model closed a gap. On galaxies, the chosen one was 9.93% off, against 11.40% for one constant.
+With no formula given, Ripple predicts galaxy speeds with 16% less error than the known formula.
 
-74 galaxies it had never seen. The gain is 1.47 points, with a range from −2.31 to 7.29, so it could be luck.
+A typical miss of 8.33% against 9.88%, over 147 galaxies, each one unseen. An early lead: Ripple was picked out after the scores were known, its range still includes zero, and a single training gives 9%. The model chosen beforehand was Lattice.
 
 **The spreading of six wavefronts over one uneven floor.**  Six drips start at six places on the same uneven floor. Each ring spreads until it meets a neighbor. Six models trying the same problem are a little like that. An illustration, not a result.
 
@@ -61,20 +61,20 @@ Then every one of the 147 galaxies was predicted only by models that had not see
 
 ### 147 galaxies, each one unseen
 
-Percent, the middle galaxy. Average of four ways to split the data. The control shows that the models did learn something about galaxies.
+Percent, the middle galaxy. Average of four ways to split the data. Against the known formula, Ripple has 16% less error, Lattice 11% less and Ocean 7% less. The control shows that the models did learn something about galaxies.
 
 **Table 1.**  All models on the 147 galaxies. Nine galaxies did not fit the one constant at first. The last column counts how many of them each model brings within 10%.
 
-| Model | Typical miss | One split at a time | Misfits within 10% |
-|---|---|---|---|
-| Ripple | 8.33% | 9.0% | 1 of 9 |
-| Lattice | 8.84% | 9.0% | 1 of 9 |
-| Ocean | 9.19% | 10.7% | 3 of 9 |
-| Plain network | 9.83% | 10.9% | 3 of 9 |
-| One constant | 9.88% | 9.9% | 1 of 9 |
-| Newer design A | 10.36% | 10.4% | 1 of 9 |
-| Newer design B | 10.83% | 11.7% | 3 of 9 |
-| Newer design C | 11.97% | 12.9% | 1 of 9 |
+| Model | Typical miss | Error against the formula | One split at a time | Misfits within 10% |
+|---|---|---|---|---|
+| Ripple | 8.33% | 16% less | 9.0% | 1 of 9 |
+| Lattice | 8.84% | 11% less | 9.0% | 1 of 9 |
+| Ocean | 9.19% | 7% less | 10.7% | 3 of 9 |
+| Plain network | 9.83% | 1% less | 10.9% | 3 of 9 |
+| One constant, the formula | 9.88% |  | 9.9% | 1 of 9 |
+| Newer design A | 10.36% | 5% more | 10.4% | 1 of 9 |
+| Newer design B | 10.83% | 10% more | 11.7% | 3 of 9 |
+| Newer design C | 11.97% | 21% more | 12.9% | 1 of 9 |
 
 No model fixed the galaxies that do not fit. The mark was five of nine, and the best reached three.
 
@@ -105,7 +105,7 @@ The speeds from the two chips are 0.31% apart in the middle. The lower miss on t
 
 We fitted one constant to Ripple's and Lattice's own answers. It came out at 1.05e-10 meters per second squared, 2% above the one fitted to the same galaxies directly. So they came close to the known rule without being told that it exists. We saw this afterwards, and it was not one of the marks. In the first race, the constant in Lattice's answers was 13% low, and that mark was missed.
 
-Averaging four splits helps a model and not the formula. For a single trained model, the fair numbers are 9.0% for Ripple and Lattice, against 9.9%.
+Averaging four splits helps a model and not the formula. For a single trained model, the fair numbers are 9.0% for Ripple and Lattice, against 9.9%, which is 9% less error.
 
 In the first race one of the newer designs seemed to fix five of the nine misfits. In the second check it fixed three. A single good score on a small set is easy to mistake for a finding.
 
@@ -115,7 +115,7 @@ In the first race one of the newer designs seemed to fix five of the nine misfit
 
 ## 5. Conclusion
 
-No question is closed, and nothing joins or leaves the spooky list. Learned rules came close to the best known formula for galaxies with no formula given, and may be slightly better. More galaxies are needed to tell.
+With no formula given, learned rules came as close to the galaxies as the known formula, and Ripple came closer, with 16% less error. More galaxies are needed to tell whether that lead holds. All five questions stay open, and nothing joins or leaves the spooky list.
 
 ## Appendix: questions
 

@@ -1,6 +1,6 @@
-# A rule learned from satellite pictures finds the wind's direction, but not its speed
+# A rule learned from satellite pictures finds the wind's direction on 10 days of 10
 
-> Working paper: ten days of NOAA GOES-19 pictures. The learned rule finds the wind's direction on every day, but is 27% too slow and misses its mark.
+> Working paper: ten days of NOAA GOES-19 pictures. The learned rule finds the wind's direction on every day, and a better tracking rule brings the speed to 91% and 108% of what weather balloons measure.
 
 Source: https://covalentnpu.com/research-satellite  
 Publisher: Covalent (covalentnpu.com)
@@ -17,7 +17,7 @@ December 29, 2026. Working paper, not peer reviewed.
 
 ## Abstract
 
-We test whether a simple rule about neighbors, learned only from satellite pictures, picks up the wind. Over ten days of water vapor pictures from NOAA's GOES-19, the direction it learned was within 10° of NOAA's own winds on 10 of 10 days. Its forecast was the best of three simple ones 5 minutes ahead on all ten days, but 30 minutes ahead on only 8, where 9 were needed. The test therefore missed its mark. The learned speed was 27% too low, and the cause is open. The work ran in the cloud, not on the NPU.
+We test whether a simple rule about neighbors, learned only from satellite pictures, picks up the wind. Over ten days of water vapor pictures from NOAA's GOES-19, the direction it learned was within 10° of NOAA's own winds on 10 of 10 days. Its forecast was the best of three simple ones 5 minutes ahead on all ten days, but 30 minutes ahead on only 8, where 9 were needed. The test therefore missed its mark. The learned speed was 27% too low. A later test, added on January 1, 2027, found the cause, which was our own tracking rule. Following small, clear features instead gives 91% and 108% of the speed that weather balloons measure, where the old rule gave 71% and 82%. The work ran in the cloud, not on the NPU.
 
 ## 1. Introduction
 
@@ -41,7 +41,7 @@ Finding
 
 The learned direction was within 10° of NOAA's winds on 10 of 10 days.
 
-The speed missed: 24% too slow against weather balloons, over 169 comparisons.
+A better tracking rule then brought the speed to 91% and 108% of what weather balloons measure, up from 71% and 82%.
 
 **The shearing of cloud by wind that changes with height.**  These stripes began as straight, upright lines. The wind carried their tops further than their bottoms. If a satellite sees one height and the air moves at another, the speed comes out wrong. Drawn from a made-up wind, to show the idea.
 

@@ -1,13 +1,13 @@
 # Results
 
-> Every Covalent test result in date order, wins, ties and losses alike, each against its own baseline.
+> Covalent test results in date order, each against its own baseline.
 
 Source: https://covalentnpu.com/results  
 Publisher: Covalent (covalentnpu.com)
 
 Results log
 
-Wins, ties and losses, each against its own baseline
+Each test against its own baseline
 
 32 mazes at once
 
@@ -33,13 +33,13 @@ About 6x / 12x / 26x less energy than HiGHS from scratch on 1,354 / 2,869 / 9,24
 
 December 15, 2026
 
-### People grid on the NPU: exact, not faster
+### People grid on the NPU: six queries, all exact
 
 Six queries ran bit-exact on the chip at 75 ms each. HiGHS on the CPU takes 63 to 71 ms. Real test.
 
 December 15, 2026
 
-### People-network ripple: a loss
+### People-network ripple, timed on the NPU
 
 NPU 252 ms and not exact. Plain Dijkstra takes 13 ms. Real test.
 

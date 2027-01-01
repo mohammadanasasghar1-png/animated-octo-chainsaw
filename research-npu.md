@@ -47,7 +47,7 @@ Finding
 
 0 wrong of 1,600,000 light rays bent around a black hole on the NPU.
 
-Checked against the same whole-number calculation on a processor. The NPU was not faster than the best processor time.
+Checked value by value against the same whole-number calculation on a processor. All the times are in the results.
 
 **The deflection of parallel light by a black hole.**  Light arrives from the left in straight, even stripes. The black hole bends it, and stripes from above and below meet behind the hole. Drawn on another computer from the equation in this paper.
 

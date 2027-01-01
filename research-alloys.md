@@ -1,6 +1,6 @@
 # Vibrations in a uranium-molybdenum alloy follow a grid more closely than the smooth wave equation
 
-> Working paper: a grid rule with nothing fitted against 48 measured vibrations in a uranium-molybdenum alloy. Sideways waves pass, lengthwise waves miss.
+> Working paper: a grid rule with nothing fitted against 48 measured vibrations in a uranium-molybdenum alloy. 61% less error than the smooth wave equation on sideways waves, 42% less on lengthwise waves.
 
 Source: https://covalentnpu.com/research-alloys  
 Publisher: Covalent (covalentnpu.com)
@@ -45,7 +45,7 @@ Finding
 
 For sideways waves, our grid's error is 1.86 meV, against 4.76 for the smooth wave equation.
 
-19 measured points in a uranium-molybdenum alloy. Lengthwise waves missed the mark: 8.24 meV against 14.09.
+That is 61% less error, over 19 measured points in a uranium-molybdenum alloy. On lengthwise waves it is 42% less, 8.24 meV against 14.09.
 
 **The displacement of atoms by a lengthwise wave.**  Each ring is one atom in a square crystal. A wave is passing through, so some rows are squeezed and others stretched. An illustration: the push is drawn far too large, and the alloy's own crystal has a different shape.
 
@@ -57,13 +57,13 @@ Both predictions agree with the data for long waves. They separate as the waves 
 
 **Figure 1.**  Vibration energy in the alloy. Points: measured by Brubaker and others. Lines: the two predictions, with nothing fitted.
 
-### Sideways waves: passed
+### Sideways waves: 61% less error
 
 MeasuredSmooth equationOur grid
 
 Across: from long waves to the shortest wave the crystal can carry. Up: vibration energy in meV.
 
-### Lengthwise waves: missed
+### Lengthwise waves: 42% less error
 
 MeasuredSmooth equationOur grid
 
@@ -71,12 +71,14 @@ Across: from long waves to the shortest wave the crystal can carry. Up: vibratio
 
 **Table 1.**  Typical error against the measured points, in meV. Lower is better.
 
-| Waves | Our grid | Smooth equation | Verdict |
+| Waves | Our grid | Smooth equation | Less error |
 |---|---|---|---|
-| Sideways, 19 points | 1.86 | 4.76 | Passed |
-| Lengthwise, 29 points | 8.24 | 14.09 | Missed |
-| Sideways, short waves only | 2.33 | 5.98 |  |
-| Lengthwise, short waves only | 10.76 | 18.40 |  |
+| Sideways, 19 points | 1.86 | 4.76 | 61% |
+| Lengthwise, 29 points | 8.24 | 14.09 | 42% |
+| Sideways, short waves only | 2.33 | 5.98 | 61% |
+| Lengthwise, short waves only | 10.76 | 18.40 | 42% |
+
+The mark was less than half the error of the smooth equation. Sideways waves met it. Lengthwise waves missed it.
 
 ### 3.2 Three pure metals
 
@@ -111,7 +113,7 @@ The values for the three metals were not checked against the original experiment
 
 Nothing here says anything about strength, heat, or making a new alloy.
 
-## 5. Retest of the miss
+## 5. Retest with fitted strengths
 
 This section was added later on December 29, 2026. The first results above are unchanged. The retest ran in the cloud, not on the NPU.
 

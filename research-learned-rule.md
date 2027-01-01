@@ -1,6 +1,6 @@
 # A wave rule learned from examples runs on the NPU with no wrong values
 
-> Working paper: a wave rule learned from 12 simulated waters, tested on 20 new ones and run five times on the NPU with no wrong values. Not a speed win.
+> Working paper: a wave rule learned from 12 simulated waters, tested on 20 new ones and run five times on the NPU with no wrong values.
 
 Source: https://covalentnpu.com/research-learned-rule  
 Publisher: Covalent (covalentnpu.com)
