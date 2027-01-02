@@ -33,6 +33,36 @@ An open-book test. The table was made with the same laws, so it already holds th
 
 **Einstein's correction** Recovered as 0.9986, where 1 is Einstein and 0 is Newton.
 
+9:21 PM ETReal test · NPU
+
+### [Paired with a route planner, Covalent's Ripple finishes 76% more puzzle-game levels](https://covalentnpu.com/story-2027-01-01-ripple-finishes-76-percent-more-puzzle-game-levels)
+
+On 25 public games that come with no instructions, Ripple and a planner finished 7.4 levels a run, up from Ripple's 4.2 two days earlier. Ripple itself adds about a fifth on top of the planner, and the result holds on the NPU.
+
+#### Levels finished per run, of 183, 25 public puzzle games (higher is better)
+
+Planner + Ripple (Covalent)90 runs
+
+7.4
+
+Planner, no model90 runs
+
+6.3
+
+Planner + image network30 runs
+
+6.2
+
+Ripple, no planner, Dec 3030 runs
+
+4.2
+
+On December 30 Covalent's models could tell what on a screen was worth touching, but not how to get there. Now a planner works out the way, Ripple points at what matters, and together they finish many more levels.
+
+Most of the gain comes from the planner, which is a set of rules and not a model. The score is 0.67, where a person is 100. On the NPU one screen took 4.7 ms, slower than the processor at its best.
+
+[Read the full story · 3 min read →](https://covalentnpu.com/story-2027-01-01-ripple-finishes-76-percent-more-puzzle-game-levels)
+
 9:43 AM ETReal test · one AI PC
 
 ### [Trained on one AI PC, Covalent's Wire Ripple makes 34% less grid error than a transformer](https://covalentnpu.com/story-2027-01-01-wire-ripple-34-percent-less-grid-error)
