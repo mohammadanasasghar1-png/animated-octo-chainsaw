@@ -7,7 +7,7 @@ Publisher: Covalent (covalentnpu.com)
 
 Engineering record
 
-104 dated technical results on models, power grids, batteries and the scheduler. Updated January 1, 2027, 10:39 PM ET
+104 dated technical results on models, power grids, batteries and the scheduler. Updated January 1, 2027, 11:03 PM ET
 
 32 mazes at once
 
@@ -31,7 +31,7 @@ Models on the NPUA small open language model writes a chatbot's answers on the N
 ModelsFinding the piece of a Wikipedia page that answers a question, 3,000 questions from pages never seen, server processor. Added to a plain word search, Ripple misses **37% fewer**  of the right table pieces: it puts 78.6 of 100 first, against 65.9 for the search alone and 70.9 with a small transformer. In paragraphs it misses 12% fewer, 80.3 against 77.7 and 79.4. The mark was 20% fewer on both, so paragraphs missed it. Average of three runs, equal training time. Pointing at the exact answer is still weak: 14 of 100 in paragraphs, 8 in tables. Used in a chatbot on one AI PC, where it must choose among several pages, it found the right text for 25 of 40 questions, against 24 for the search alone, which could be luck. Real testMissed
 - Jan 1
 
-ModelsForecasting the heat of an AI PC for the next 60 seconds, on its processor. In the first live run Ripple was typically 2.89 °C off, **53% closer**  than Newton's cooling rule at 6.16, on only 7 stretches. Guessing "no change" did better than both, 1.42. On 32 older stretches it had not seen, Ripple was 2.50 °C off, against 3.02 for "no change" and 7.54 for Newton's rule; the mark was 2.0, so it missed. We also forecast that one busy core would never reach 64 °C, and it did in 3.0 and 4.7 seconds. Real testMissed
+ModelsForecasting the heat of an AI PC for the next 60 seconds, on its processor. In the first live run Ripple was typically 2.89 °C off, **53% closer**  than Newton's cooling rule at 6.16, on only 7 stretches. Guessing "no change" did better than both, 1.42. On 32 older stretches it had not seen, Ripple was 2.50 °C off, against 3.02 for "no change" and 7.54 for Newton's rule; the mark was 2.0, so it missed. We also forecast that one busy core would never reach 64 °C, and it did in 3.0 and 4.7 seconds. Correction, checked that night: Newton's rule had been set up from older logs where a guard cut the cooling short. Refitted on this run, each stretch scored unseen, it is 1.36 °C off on the six cooling stretches, against 1.91 for Ripple, which was not refitted. Real testMissed
 - Jan 1
 
 Models on the NPUPower flow on PF-Delta, the public 118-bus benchmark, trained on one AI PC for 20 minutes each: Wire Ripple has **34% less error**  than a transformer, 1.86 against 2.84 MVA per bus, average of two runs. Equal time, not equal steps: the transformer got through 3 to 5 times fewer. On the NPU, rewriting one step with the same math brought Wire Ripple from 6.04 to 2.17 MVA, 22% below the transformer there. Speed is a loss: 4.9 ms per case on the NPU, 1.4 ms on the processor. One step of the standard solver reaches 2.0 with no model at all. Real testDone
